@@ -1,0 +1,36 @@
+{
+  "quest_id": "3F3F3174BD9D03BD",
+  "title": "Build and Run a Data Center",
+  "subtitle": "A 7-by-7-by-7 HNN multiblock for trained models",
+  "pages": [
+    [
+      "&lWhy build it?&r",
+      "The Data Center produces your selected loot directly from Self Aware Data Models. It takes Prediction Matrices and Forge Energy and can run up to 25 models at once. Each successful cycle also yields a Generalized Prediction.",
+      "Complete the Loot Fabricator quest first. For your first batch, bring one Self Aware model, one Prediction Matrix, and a power supply."
+    ],
+    [
+      "&lPrepare the blocks&r",
+      "The shell uses 49 Obsidian and 168 Black Stained Glass with one Data Center in the wall. Each Data Center IO Port replaces one of those glass blocks.",
+      "Data Center recipe, top to bottom:\\nEcho Shard | Nether Star | Echo Shard\\nSimulation Chamber | Obsidian | Loot Fabricator\\nObsidian | Obsidian | Obsidian",
+      "Data Center IO Port recipe, top to bottom:\\nIron Ingot | Black Stained Glass | Iron Ingot\\nBlack Stained Glass | Block of Redstone | Black Stained Glass\\nIron Ingot | Black Stained Glass | Iron Ingot"
+    ],
+    [
+      "&lAssemble the shell&r",
+      "Build a 7-by-7 Obsidian floor. Build five rows of Black Stained Glass around its outside edge and finish with a solid 7-by-7 Black Stained Glass ceiling. Keep the 5-by-5-by-5 interior empty.",
+      "Replace a block in the wall row immediately above the floor with the Data Center. Its face points outside. Optional IO Ports can replace Black Stained Glass in the walls or ceiling.",
+      "Layers from bottom to top:\\n1. Solid Obsidian floor.\\n2. Glass perimeter with outward-facing Data Center.\\n3-6. Glass perimeter.\\n7. Solid Black Stained Glass ceiling."
+    ],
+    [
+      "&lRun your first batch&r",
+      "Insert one Self Aware Data Model. Select its reward in the Data Center, insert a Prediction Matrix, supply FE and leave room for the selected loot and its Generalized Prediction.",
+      "Use an empty-hand interaction on a Data Center IO Port to select its service. Set up separate ports for energy, matrices, models and output as needed. Connect your existing power and item transport to the corresponding ports.",
+      "For a measured reference, 25 Cow Data Models at 64 FE/t each used 720,000 FE over a 300-tick batch and produced 800 raw beef and 25 Overworld Predictions. Other models can have different power costs."
+    ],
+    [
+      "&lCheck the result&r",
+      "Watch one Prediction Matrix disappear and both outputs arrive. This quest records the existing component checklist. The first successful batch demonstrates that your assembled machine works.",
+      "If the shell is invalid, check the controller height and facing, the full floor and ceiling, and the empty interior. If production stalls, check model maturity, reward selection, input matrices, power and output space.",
+      "Automate matrix delivery and clear both kinds of output before adding more models. Size the power supply for your actual selection."
+    ]
+  ]
+}

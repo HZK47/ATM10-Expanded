@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:pufferfish",
+  "name_color": "#F2CE71",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.pufferfish",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:pufferfish",
+      "count": 4
+    }
+  ]
+}

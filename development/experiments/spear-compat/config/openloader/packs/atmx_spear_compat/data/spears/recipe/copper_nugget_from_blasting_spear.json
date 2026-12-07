@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": [
+    {
+      "item": "minecraft:copper_spear"
+    }
+  ],
+  "result": {
+    "id": "minecraft:copper_nugget"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_nugget"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:copper_spear"
+    }
+  ]
+}

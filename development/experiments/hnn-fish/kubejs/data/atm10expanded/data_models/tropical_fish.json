@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:tropical_fish",
+  "name_color": "#EAC37C",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.tropical_fish",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:tropical_fish",
+      "count": 8
+    }
+  ]
+}

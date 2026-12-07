@@ -1,0 +1,47 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxactivitylease"
+version="0.11.0"
+displayName="ATM10 Expanded Native Lease Experiment"
+description="Project-owned native ticket lease experiment for isolated verification."
+
+[[dependencies.atmxactivitylease]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxactivitylease]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxactivitylease]]
+modId="mekanism"
+type="required"
+versionRange="[10.7.19]"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.atmxactivitylease]]
+modId="ftbchunks"
+type="required"
+versionRange="[2101.1.24]"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.atmxactivitylease]]
+modId="ftbteams"
+type="required"
+versionRange="[2101.1.12]"
+ordering="AFTER"
+side="SERVER"
+
+[[mixins]]
+config="atmxactivitylease.mixins.json"

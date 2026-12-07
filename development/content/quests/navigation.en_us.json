@@ -1,0 +1,165 @@
+{
+  "group": "ATM10 Expanded Guides",
+  "chapters": [
+    {
+      "key": "progression",
+      "title": "Recommended Progression",
+      "icon": "minecraft:compass",
+      "subtitle": [
+        "Follow milestones from first survival through industrial power and the ATM Star.",
+        "Each link opens the existing quest and shares its progress."
+      ],
+      "targets": [
+        [
+          "mainquestline_part_1",
+          "5CF320E9C4C1B1E1"
+        ],
+        [
+          "basic_power",
+          "42D173B9FF8D16E4"
+        ],
+        [
+          "basic_logistics",
+          "6CD7D99AA102A5C3"
+        ],
+        [
+          "mi_steam",
+          "5CCF92238B23EDC9"
+        ],
+        [
+          "allthemodium",
+          "4B2146C9527C54E7"
+        ],
+        [
+          "chapter_2_the_star",
+          "05850541675B2493"
+        ],
+        [
+          "achapter_2r_6the_atm_star",
+          "5436157FDFC9633E"
+        ]
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "By Technology",
+      "icon": "minecraft:redstone",
+      "subtitle": [
+        "Open an existing technology chapter at a useful starting point.",
+        "Follow the target chapter's prerequisites and completion rules."
+      ],
+      "targets": [
+        [
+          "basic_power",
+          "4AB0DD227471FDBF"
+        ],
+        [
+          "basic_logistics",
+          "6CD7D99AA102A5C3"
+        ],
+        [
+          "mekanism",
+          "08DDE018A804BFE7"
+        ],
+        [
+          "mi_steam",
+          "5CCF92238B23EDC9"
+        ],
+        [
+          "hostile_neural_networks",
+          "3E3CBDCEAB0FF28F"
+        ],
+        [
+          "apothic_enchanting",
+          "1FAFDB20F504688E"
+        ],
+        [
+          "pneumaticcraft",
+          "371A34B297C8A8EF"
+        ],
+        [
+          "mekanism_reactors",
+          "078B69E9362A5496"
+        ]
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "By Objective",
+      "icon": "minecraft:spyglass",
+      "subtitle": [
+        "Jump to a task or tutorial for a specific build or discovery.",
+        "These links leave the original progression checks in place."
+      ],
+      "targets": [
+        [
+          "basic_power",
+          "11D09E918015355C"
+        ],
+        [
+          "basic_logistics",
+          "36836AD948F96B9F"
+        ],
+        [
+          "hostile_neural_networks",
+          "3E3CBDCEAB0FF28F"
+        ],
+        [
+          "hostile_neural_networks",
+          "3F3F3174BD9D03BD"
+        ],
+        [
+          "apothic_enchanting",
+          "6884E25641A1020C"
+        ],
+        [
+          "mekanism_reactors",
+          "7E3C84D7FCEC9D52"
+        ],
+        [
+          "productive_bees",
+          "7B99AA20DC55263C"
+        ]
+      ]
+    },
+    {
+      "key": "reference",
+      "title": "Reference",
+      "icon": "minecraft:lectern",
+      "subtitle": [
+        "Look up power, materials, models and equipment using the existing quest book.",
+        "Use the in-game recipe viewer for the items referenced by each quest."
+      ],
+      "targets": [
+        [
+          "basic_power",
+          "1F81EA5E45424308"
+        ],
+        [
+          "basic_power",
+          "76EA017B12E8F01B"
+        ],
+        [
+          "hostile_neural_networks",
+          "34CD54347E9821B5"
+        ],
+        [
+          "hostile_neural_networks",
+          "14B3542ECB59869C"
+        ],
+        [
+          "apothic_enchanting",
+          "60850E717C747A78"
+        ],
+        [
+          "artifacts",
+          "5CE44C58A470E48E"
+        ],
+        [
+          "relics",
+          "64141B720662B652"
+        ]
+      ]
+    }
+  ]
+}

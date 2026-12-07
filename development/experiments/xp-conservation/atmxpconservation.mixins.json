@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "atm10expanded.xp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "XPObeliskMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

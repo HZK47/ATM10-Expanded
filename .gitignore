@@ -1,0 +1,12 @@
+/downloads/
+/tools/packwiz.exe
+/tools/packwiz-cache/
+/releases/
+/server/runtime/
+/testing/
+/backups/
+/staging/
+/benchmarks/*.log
+/benchmarks/*/*.console.log
+**/__pycache__/
+/server/package/

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxpconservation"
+version="0.1.0"
+displayName="ATM10 Expanded XP Conservation"
+
+[[mixins]]
+config="atmxpconservation.mixins.json"
+
+[[dependencies.atmxpconservation]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpconservation]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpconservation]]
+modId="enderio"
+type="required"
+versionRange="[8.2.13-beta]"
+ordering="AFTER"
+side="BOTH"

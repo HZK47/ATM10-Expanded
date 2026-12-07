@@ -1,0 +1,6 @@
+{
+	force_loading: {
+		force_load_mode: "never"
+		max_force_loaded_chunks: 0
+	}
+}

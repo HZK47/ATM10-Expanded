@@ -1,0 +1,19 @@
+{
+  "entity": "cataclysm:lionfish",
+  "name_color": "#CF782B",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atmxhnn.trivia.wildlife.lionfish",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:lionfish",
+      "count": 4
+    }
+  ]
+}

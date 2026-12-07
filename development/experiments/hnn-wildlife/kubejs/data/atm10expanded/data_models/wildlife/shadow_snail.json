@@ -1,0 +1,23 @@
+{
+  "entity": "eternal_starlight:shadow_snail",
+  "name_color": "#986ABD",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atmxhnn.trivia.wildlife.shadow_snail",
+  "fabricator_drops": [
+    {
+      "id": "eternal_starlight:shadow_snail_meat",
+      "count": 4
+    },
+    {
+      "id": "eternal_starlight:shadow_snail_shell",
+      "count": 2
+    }
+  ]
+}

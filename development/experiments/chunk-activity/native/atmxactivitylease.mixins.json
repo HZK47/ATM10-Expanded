@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "atm10expanded.activity.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["ManagedStabilizerMixin", "ManagedChunkLoaderMixin", "ChunkHoldersAccessor", "DormantDimensionMixin", "MachineryPassMixin", "PaidMachineChunkMixin", "ScopedEntityTickMixin"],
+  "injectors": {"defaultRequire": 1}
+}

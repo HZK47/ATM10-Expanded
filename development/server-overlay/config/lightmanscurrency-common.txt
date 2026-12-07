@@ -1,0 +1,12 @@
+[crafting.coin_mint]
+canMint=false
+canMelt=false
+
+[villagers.modification]
+changeVanillaTrades=false
+changeModdedTrades=false
+changeWanderingTrades=false
+
+[loot.entities]
+allowSpawnedDrops=false
+allowFakePlayerDrops=false

@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="atm10anvils"
+version="0.1.0"
+displayName="ATM10 Expanded Progressive Anvils"
+[[mixins]]
+config="atm10anvils.mixins.json"
+[[dependencies.atm10anvils]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.atm10anvils]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.atm10anvils]]
+modId="apothic_enchanting"
+type="required"
+versionRange="[1.6.4]"
+ordering="AFTER"
+side="BOTH"

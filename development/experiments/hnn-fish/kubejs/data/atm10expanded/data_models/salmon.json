@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:salmon",
+  "name_color": "#E18073",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.salmon",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:salmon",
+      "count": 8
+    }
+  ]
+}

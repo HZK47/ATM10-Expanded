@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "ATM10 Expanded inactive CTOV warehouse compatibility"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "wares",
+        "path": "loot_table/chests/village/(badlands|beach|dark_forest|jungle|mountain|mushroom|swamp)_warehouse\\.json"
+      }
+    ]
+  }
+}

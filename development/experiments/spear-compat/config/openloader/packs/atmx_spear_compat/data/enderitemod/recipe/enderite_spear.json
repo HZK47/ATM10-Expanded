@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "enderitemod:enderite_ingot"
+  },
+  "base": {
+    "item": "minecraft:netherite_spear"
+  },
+  "result": {
+    "count": 1,
+    "id": "enderitemod:enderite_spear"
+  },
+  "template": {
+    "item": "enderitemod:enderite_upgrade_smithing_template"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderitemod:enderite_spear"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderitemod:enderite_upgrade_smithing_template"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:netherite_spear"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "enderitemod:enderite_ingot"
+    }
+  ]
+}

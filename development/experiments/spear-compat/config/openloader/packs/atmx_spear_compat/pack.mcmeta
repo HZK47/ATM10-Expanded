@@ -1,0 +1,46 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "ATM10 Expanded Backported Spears optional compatibility"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^dragonloot$",
+        "path": "^recipe/dragon_spear\\.json$"
+      },
+      {
+        "namespace": "^dragonloot$",
+        "path": "^tags/item/explosion_resistant\\.json$"
+      },
+      {
+        "namespace": "^ender_dragon_loot$",
+        "path": "^recipe/dragon_spear\\.json$"
+      },
+      {
+        "namespace": "^enderitemod$",
+        "path": "^recipe/enderite_spear\\.json$"
+      },
+      {
+        "namespace": "^enderitemod$",
+        "path": "^tags/item/enderite_items\\.json$"
+      },
+      {
+        "namespace": "^oreganized$",
+        "path": "^recipe/electrum_spear\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^recipe/copper_spear\\.json$"
+      },
+      {
+        "namespace": "^spears$",
+        "path": "^recipe/copper_nugget_from_blasting_spear\\.json$"
+      },
+      {
+        "namespace": "^spears$",
+        "path": "^recipe/copper_nugget_from_smelting_spear\\.json$"
+      }
+    ]
+  }
+}

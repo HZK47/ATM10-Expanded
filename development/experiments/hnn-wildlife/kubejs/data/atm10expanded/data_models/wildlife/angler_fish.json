@@ -1,0 +1,19 @@
+{
+  "entity": "deeperdarker:angler_fish",
+  "name_color": "#7771AB",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atmxhnn.trivia.wildlife.angler_fish",
+  "fabricator_drops": [
+    {
+      "id": "deeperdarker:angler_fish",
+      "count": 4
+    }
+  ]
+}

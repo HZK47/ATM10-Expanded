@@ -1,0 +1,32 @@
+{
+  "quest_id": "6B747129A85AA768",
+  "title": "Collect and Store XP With a Router",
+  "subtitle": "Use a Vacuum Module to move experience orbs into an adjacent tank",
+  "pages": [
+    [
+      "&lWhat you are building&r",
+      "A Modular Router can collect XP orbs at a farm and put the selected fluid into storage. This quest tracks the existing XP Vacuum Augment. A successful fill proves the setup works.",
+      "Bring a Modular Router, one Vacuum Module, one XP Vacuum Augment, and an Ender IO Fluid Tank.",
+      "Keep each fluid type in its own tank. The test used one tank for Industrial Foregoing Essence and another for Sophisticated Experience."
+    ],
+    [
+      "&lCraft the parts&r",
+      "Combine a Blank Module, a Hopper and an Eye of Ender in any order for the Vacuum Module.",
+      "Combine an Augment Core and Soul Sand in any order for the XP Vacuum Augment.",
+      "The Modular Router recipe produces four routers. Its three rows are Iron Ingot, Iron Bars, Iron Ingot / Iron Bars, Blank Module, Iron Bars / Iron Ingot, Iron Bars, Iron Ingot.",
+      "The Ender IO Fluid Tank uses the same outside pattern. Put a Glass Block in the center."
+    ],
+    [
+      "&lPlace and configure&r",
+      "Place the router within pickup range of your XP source. Place an empty Fluid Tank directly next to it.",
+      "Open the Vacuum Module settings, install the XP Vacuum Augment, select Industrial Foregoing Essence, and turn on Eject. Then put the configured module in the router.",
+      "For Sophisticated Experience, choose that fluid mode and use a separate empty tank. This setup uses the installed XP conservation module to match Sophisticated Core's conversion rate."
+    ],
+    [
+      "&lCheck the result&r",
+      "Watch an orb disappear and the tank amount rise. The tested router captured a 14-point orb as 280 mB of the chosen fluid. Both tested fluids remained in their tanks after a save and restart.",
+      "If the tank stays empty, check that the module has the augment, a fluid mode is selected, Eject is enabled, the receiver is adjacent and the tank has room for that fluid.",
+      "Keep the farm and the router active when you expect output. Connect a compatible consumer or a larger tank once the one-orb test works."
+    ]
+  ]
+}
