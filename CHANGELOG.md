@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.215
+
+- Applies the FTB claim rule to Oritech Destroyer, Placer and Fertilizer frame cells and to Laser Arm hunter mode.
+- Routes the NuclearCraft fission bomb section swap through the watched native setter so Stellar sector surveys invalidate.
+- Adds a Field Manual entry for the per-slot armor wards and mace socket caps, and an optional guide chapter for the Integrated.214 additions.
+
 ## Integrated.214
 
 - Adds paid smithing refits from Ironwood to Knightmetal Axe and from Iron to Diamond Spear that keep enchantments and sockets.

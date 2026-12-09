@@ -1,0 +1,70 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.215-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "4632884a4a06848617a2575df08a3f69e5e1aab8b5741c6f0f5850169792efd8",
+        "ATM10-Expanded-Server.zip": "3ffbb3141e683381266838d7e6ec80b402e6659253f42f584c6689e9a2347e35"
+      },
+      "locked_server_jars": 818,
+      "shared_lock_sha256": "06a6a805680b218ef87fbd9a26db9c62d5d4dcc52e0db808c2d35206dee6b532"
+    },
+    "0.1.0-dev.integrated.215-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "b318f6670a880ab0b2b26af220cbea21e632efa886e23febb2f73c7e9e26f561",
+        "ATM10-Expanded-Server.zip": "02524ef6c7be3fe79a0bcf6247955541636909936dfbbe226e1707061f23a3a7"
+      },
+      "locked_server_jars": 801,
+      "shared_lock_sha256": "6636df1eaeba59e3efb3d429bcaeb3443ba074d956aa107cb6dd275fc39372a6"
+    },
+    "0.1.0-dev.integrated.215-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "189734a6f50ef71577c65dcd2296981057e30127bc9a7af91fb30377a5a8d94f",
+        "ATM10-Expanded-Server.zip": "28422626d75715f5cfbf6ea1168cb1622053438435dc75c379a04e66dbf7ef8f"
+      },
+      "locked_server_jars": 800,
+      "shared_lock_sha256": "73b1b0cc6818dd85939e6a2ef105f3ea8598a82226709021093e7211fad99731"
+    },
+    "0.1.0-dev.integrated.215": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "a62504cb0ca37b52b94c83ac48688f9ef9700001d9831ff4a0772f2db621a750",
+        "ATM10-Expanded-Server.zip": "0b5a7dc9c2511228ec6ab3785c649ed65828b59c70047864db54f5d0c04ccbc6"
+      },
+      "locked_server_jars": 799,
+      "shared_lock_sha256": "138e9129f8ac9d5671a79ff5a30d3662cef75d23fdd1c95f14ff648a0753b90b"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.215",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.214.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/claude-lead211-defense-guide/README.md": "bd8f03208bd8bcef18600ab921e84798dbfe423f492e21395e7f8c4d00be84b9",
+    "development/experiments/claude-lead211-defense-guide/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/armor_wards_and_mace_sockets.json": "240fb816bfe8dc96c53f33919747287b0912c2ad7b183619c8923fbb941f31f3",
+    "development/experiments/claude-lead211-defense-guide/proposed-plan.json": "cae6734d6b28bd2b71cfcd5e8950d74409cbc032fcc76018387b8f32e40589b3",
+    "development/experiments/claude-lead211-defense-guide/verify.py": "3239aeb5fcdfe9df9b0d678c16fdbe2c3a0e00a80af1794a727430acc65b6124",
+    "development/experiments/claude-lead211-energy-section-writers/README.md": "c99b5f772942a79e9668caf5077795173f98014128a3e0f3639f49a50a35ee50",
+    "development/experiments/claude-lead211-energy-section-writers/build.py": "c1da10fa689d91e833053a32d1ac55876f20e872319705769c007f7eefab9f16",
+    "development/experiments/claude-lead211-energy-section-writers/fission-void-observer/FissionVoidSectionObserverMixin.java": "621a029ea184ed44da9e9b3f7eecbee5f658ce6b614b0b0180be31e3e33b07ba",
+    "development/experiments/claude-lead211-energy-section-writers/fission-void-observer/atmxncvoidobserver.mixins.json": "538a7095104419d7019c4bd3a7ad9bb374986802a080f02881072f0129da3465",
+    "development/experiments/claude-lead211-energy-section-writers/fission-void-observer/neoforge.mods.toml": "aec171fb8177f1fb81833178fb25e1f4bf4714046bb69b391b274d09c5813991",
+    "development/experiments/claude-lead211-energy-section-writers/proposed-plan.json": "2aeb8b80ddaab18d4d62a54916c8a9e0568e599514ebe86deb528842f183efd8",
+    "development/experiments/claude-lead211-energy-section-writers/reviewed.json": "f23d66c173da7503f4b4ce0607bedbb4ff142f5bbcc1ac3e60933062c3493116",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/ClaimBoundary.java": "615e0034ecebb8de107c8f8b3c4554da52307164ca9f513dac12f31b5bae7ddb",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/ClaimRule.java": "735adb6792dd91547d0ac355f78810f58d3389f478a35d930d5c023ad06b86ec",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/README.md": "3a496f7c816740c02ba0b3127d4bdcedb8561b9f63ad08e919defda27dc8acac",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/atmxoritechframeclaims.mixins.json": "90911ee3589a8a71e9c1ae95834107ab9bfa3097d850ffaf80a05fd06a1fdc4e",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/build.py": "5d8da511c246e158e55d9953d93ed3467c62176d8f7a4680098a34e6a121fd98",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/fixture/ClaimRuleFixture.java": "89a65ac03857e628323af7e5dddd8c0e5ff7809641521c1c2fd4ceaddfdb5e8f",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/mixin/FrameWorkClaimMixin.java": "d6974f6b4329c178c0464cb3a0057559ee69b65d78433df5868609e79835278b",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/mixin/LaserHunterClaimMixin.java": "d3fb56d5e59f3ec45f4ae94aab303ce90bfbbe4558abaac595f6c117598e7400",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/neoforge.mods.toml": "dfe37347c425c1931bb666294cf8a30fb5c940eb30fb2994929058fe9a3af668",
+    "development/experiments/claude-lead211-permissions-oritech-frame-claims/proposed-plan.json": "f16e7ef13d230f3482bd53d07759bd65f772f8db5475f7c31efedf1b00c0e58d",
+    "development/experiments/claude-lead211-quests-215/README.md": "0c463fa11f265b7fc7c636939b692a1b4218515240b5b2e292eb2d960bfd92ac",
+    "development/experiments/claude-lead211-quests-215/build.py": "2f65f831cc442b369b0f47f4ca573240870c8dd5cd50e9049605deccd3ff0d77",
+    "development/experiments/claude-lead211-quests-215/component/config/ftbquests/quests/chapters/atmx_lead211_integrated_215_guides.snbt": "57afccd60e0d60ce5f364207242852703d7a48167fe9af7563a67dee8a1bc300",
+    "development/experiments/claude-lead211-quests-215/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_integrated_215_guides.snbt": "8cb21cf11db216476f9fa9d95a3ae1b17f9dfb03d10b99643ea9e808b70c2f27",
+    "development/experiments/claude-lead211-quests-215/proposed-plan.json": "c2986a221b75c8733d46ba6c2060cbbdb0c3197c5ef198da9b72c1ed9abe444a",
+    "development/experiments/claude-lead211-quests-215/verify.py": "ab0bc75599a01060f8ce70706b6601e1c078a78621339aedbb2cf9a21f7be446"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

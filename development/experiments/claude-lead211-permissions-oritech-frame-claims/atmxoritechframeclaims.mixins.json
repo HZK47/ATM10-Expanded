@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.oritechframeclaims.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "FrameWorkClaimMixin",
+    "LaserHunterClaimMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

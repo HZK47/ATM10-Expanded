@@ -1,0 +1,138 @@
+{
+ "AstralSorcery-2.0.3.59.jar::hellfirepvp/astralsorcery/client/util/structure/StructureDisplayStorage$ChunkSection": {
+  "classification": "CLIENT_ONLY",
+  "rationale": "client.util structure preview storage; never part of a ServerLevel."
+ },
+ "ImmersiveEngineering-1.21.1-12.4.2-194.jar::blusunrize/immersiveengineering/common/util/fakeworld/TemplateChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "IE fakeworld template level for manual/multiblock previews; its own chunk objects."
+ },
+ "ImmersiveEngineering-1.21.1-12.4.2-194.jar::blusunrize/immersiveengineering/common/util/fakeworld/TemplateChunkSection": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "IE fakeworld template section."
+ },
+ "NuclearCraft-1.21.1-1.3.14.jar!META-INF/jarjar/ponder-neoforge-1.0.87+mc1.21.1.jar::net/createmod/catnip/levelWrappers/SchematicChunkSource$EmptierChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Ponder schematic level wrapper chunk."
+ },
+ "NuclearCraft-1.21.1-1.3.14.jar::igentuman/nc/entity/PrimedFissionBombEntity": {
+  "classification": "BYPASS_HELD",
+  "rationale": "voidSection replaces an unprotected loaded section with new LevelChunkSection via aastore into getSections(); unobserved. Held by atmx-nc-fission-void-observer, which clears the discarded section through the observed native setter first. Other aastores are local arrays in the same blast code."
+ },
+ "NuclearCraft-1.21.1-1.3.14.jar::igentuman/nc/multiblock/MultiblockWorldInput$Section": {
+  "classification": "COPY_ONLY",
+  "rationale": "Own final field `states` of a multiblock-input snapshot record (constructor putfield on itself); never stored into a live chunk."
+ },
+ "[1.21.1] SecurityCraft v1.10.2.1.jar::net/geforcemods/securitycraft/entity/camera/CameraClientChunkCacheExtension": {
+  "classification": "CLIENT_ONLY",
+  "rationale": "Client chunk cache extension for camera viewing."
+ },
+ "aether-1.21.1-1.5.10-neoforge.jar::com/aetherteam/aether/mixin/mixins/common/accessor/ChunkAccessAccessor": {
+  "classification": "NOT_STORAGE_MIXIN",
+  "rationale": "@Accessor for noiseChunk only."
+ },
+ "blockui-1.0.212-1.21.1-snapshot.jar::com/ldtteam/common/fakelevel/FakeChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "BlockUI/MineColonies fake level for blueprint previews."
+ },
+ "blockui-1.0.212-1.21.1-snapshot.jar::com/ldtteam/common/fakelevel/FakeLevelChunkSection": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "BlockUI fake level section."
+ },
+ "compactmachines-neoforge-7.0.81.jar!META-INF/jarjar/levels-0.2.32.jar::dev/compactmods/gander/level/chunk/VirtualChunkSection": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Gander virtual render level section."
+ },
+ "connectivity-1.21.1-7.7.jar::com/connectivity/mixin/ChunkSectionReadSkipMixin": {
+  "classification": "CLIENT_ONLY",
+  "rationale": "Redirects LevelChunkSection.read inside LevelChunk.replaceWithPacketData, the client packet-apply path; server sections are never rebuilt from packets."
+ },
+ "copycats-3.0.11-mc.1.21.1-neoforge.jar::com/copycatsplus/copycats/mixin/foundation/copycat/ChunkAccessAccessor": {
+  "classification": "NOT_STORAGE_MIXIN",
+  "rationale": "@Accessor for blockEntities only."
+ },
+ "create-1.21.1-6.0.10.jar!META-INF/jarjar/ponder-neoforge-1.0.82+mc1.21.1.jar::net/createmod/catnip/levelWrappers/SchematicChunkSource$EmptierChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Ponder schematic level wrapper chunk."
+ },
+ "create-1.21.1-6.0.10.jar::com/simibubi/create/foundation/utility/BlockHelper": {
+  "classification": "NULL_SECTION_ONLY",
+  "rationale": "placeRailWithoutUpdate creates a section only when getSection returns null (ifnonnull skips), then writes through the observed LevelChunkSection.setBlockState; a null section holds no surveyed cell."
+ },
+ "create-1.21.1-6.0.10.jar::com/simibubi/create/foundation/virtualWorld/VirtualChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Create virtual render/schematic world chunk."
+ },
+ "create-1.21.1-6.0.10.jar::com/simibubi/create/foundation/virtualWorld/VirtualChunkSection": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Create virtual world section."
+ },
+ "eternalstarlight-0.9.1+1.21.1+neoforge.jar::cn/leolezury/eternalstarlight/common/mixin/LevelChunkMixin": {
+  "classification": "NOT_STORAGE_WRITE",
+  "rationale": "WrapOperation of Logger.warn in promotePendingBlockEntity (log suppression); aastores are varargs."
+ },
+ "evilcraft-1.21.1-neoforge-1.2.100.jar::org/cyclops/evilcraft/entity/item/EntityBiomeExtract": {
+  "classification": "READ_ONLY",
+  "rationale": "getfield ChunkAccess.sections only (no putfield) to rewrite biomes; block states untouched."
+ },
+ "ferritecore-7.0.3-neoforge.jar::malte0811/ferritecore/mixin/threaddetec/PalettedContainerMixin": {
+  "classification": "OBSERVER_PRESERVED",
+  "rationale": "@Inject into constructors plus @Overwrite of acquire/release (threading detector) and a @Mutable detector field; getAndSet/set/read untouched."
+ },
+ "guideme-21.1.22.jar::guideme/scene/level/GuidebookChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "GuideME guidebook scene level."
+ },
+ "journeymap-neoforge-1.21.1-6.0.9.jar::journeymap/client/model/chunk/SnapshotChunkMD": {
+  "classification": "CLIENT_ONLY",
+  "rationale": "JourneyMap client map snapshot."
+ },
+ "journeymap-neoforge-1.21.1-6.0.9.jar::journeymap/common/chunk/JMChunkSnapshot": {
+  "classification": "COPY_ONLY",
+  "rationale": "Builds detached snapshot sections into its own array for mapping; never stores into a live LevelChunk."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/bugfix/missing_block_entities/LevelChunkMixin": {
+  "classification": "READ_ONLY",
+  "rationale": "getfield sections only, to scan for missing block entities; @Inject."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/core/PalettedContainerMixin": {
+  "classification": "READ_ONLY",
+  "rationale": "getfield data only (mfix$getPalette accessor)."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/feature/blockentity_incorrect_thread/ChunkAccessMixin": {
+  "classification": "NOT_STORAGE_WRITE",
+  "rationale": "@Mutable blockEntities wrapped in a concurrency detector at <init> RETURN."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/perf/compact_bit_storage/PalettedContainerMixin": {
+  "classification": "OBSERVER_PRESERVED",
+  "rationale": "putfield data only inside an @Inject in read(FriendlyByteBuf); the observer's HEAD hook on read has already marked the section changing."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/perf/compact_imposterprotochunks/ChunkAccessMixin": {
+  "classification": "SHARES_LIVE_SECTIONS",
+  "rationale": "@Mutable shadow of sections used by ImposterProtoChunkMixin."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/perf/compact_imposterprotochunks/ImposterProtoChunkMixin": {
+  "classification": "SHARES_LIVE_SECTIONS",
+  "rationale": "At ImposterProtoChunk <init> replaces the imposter's copied array with the wrapped LevelChunk's own array: the same live section objects and bound palettes; no live section is replaced."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/common/mixin/perf/ticking_chunk_alloc/ChunkAccessMixin": {
+  "classification": "NOT_STORAGE_WRITE",
+  "rationale": "@Overwrite getAllReferences (structure references view); no block storage."
+ },
+ "modernfix-neoforge-5.27.27+mc1.21.1.jar::org/embeddedt/modernfix/world/gen/PrefetchingBlockColumn": {
+  "classification": "READ_ONLY",
+  "rationale": "Stores a reference to a chunk's section array in its own field for worldgen prefetch reads; no store into chunk storage."
+ },
+ "ponderjs-neoforge-1.21.1-2.4.0.jar!META-INF/jarjar/ponder-neoforge-1.0.81+mc1.21.1.jar::net/createmod/catnip/levelWrappers/SchematicChunkSource$EmptierChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Ponder schematic level wrapper chunk."
+ },
+ "productivemetalworks-1.21.1-1.15.1.jar!META-INF/jarjar/ponder-neoforge-1.0.81+mc1.21.1.jar::net/createmod/catnip/levelWrappers/SchematicChunkSource$EmptierChunk": {
+  "classification": "VIRTUAL_OR_PREVIEW_LEVEL",
+  "rationale": "Ponder schematic level wrapper chunk."
+ },
+ "the_bumblezone-7.17.3+1.21.1-neoforge.jar::com/telepathicgrunt/the_bumblezone/mixin/logging/LevelChunkMixin": {
+  "classification": "NOT_STORAGE_WRITE",
+  "rationale": "WrapOperation of Logger.warn in setBlockEntity/promotePendingBlockEntity (log level)."
+ }
+}

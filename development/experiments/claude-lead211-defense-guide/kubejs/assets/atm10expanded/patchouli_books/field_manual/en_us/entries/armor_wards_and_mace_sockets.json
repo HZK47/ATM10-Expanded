@@ -1,0 +1,43 @@
+{
+  "name": "Armor Wards and Mace Sockets",
+  "icon": "minecraft:netherite_leggings",
+  "category": "atm10expanded:operations",
+  "sortnum": 72,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "One ward per piece",
+      "text": "Each ward is a single-rank book. Craft the book, then apply it to the named native piece in an Iron Anvil or higher and pay the displayed XP. Helmet: Radiation Attenuation and Corrosion Ward. Chestplate: Arcane Ward. Elytra: Impact Ward. Leggings: Shock Ward. Boots: Frost Ward. Elytra and chestplate share the chest slot, so only one of those two wards is worn at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Helmet: hazmat pair",
+      "text": "Both helmet enchantments fit on one Netherite Helmet. Radiation Attenuation only lowers new ambient radiation dose; see its own entry. Corrosion Ward I adds six protection points against Goety, Immersive Engineering, NuclearCraft and TFMG acid and PneumaticCraft etching acid. Acid rain and poison are not covered. A Turtle Scute reveals the book recipe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chest slot",
+      "text": "Arcane Ward I on a Netherite Chestplate adds four protection points against magic and indirect magic damage, such as Evoker Fangs and Harming. A Totem of Undying reveals its recipe. Impact Ward I on Elytra adds six protection points against wall collisions; see its own entry."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Leggings: Shock Ward",
+      "text": "Shock Ward I on Netherite Leggings adds six protection points against lightning bolts, modded lightning, dragon and mob electricity, and industrial shocks such as Immersive Engineering wires, Railcraft electric track and the Create tesla coil. Player base defenses and Iron's Spellbooks lightning spells are not covered. Picking up a Trident reveals the book recipe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Boots: Frost Ward",
+      "text": "Frost Ward I on Netherite Boots adds six protection points against freezing, the Twilight Forest Ice Bomb freeze and the Snow Queen's chilling breath. Alpha Yeti Fur reveals the book recipe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Protection limits",
+      "text": "Ward points share the 85% enchantment protection cap with Protection. Six points can prevent up to 15 percentage points of a warded hit, and four points up to 10. Enchantment protection alone always leaves part of a warded hit. Each ward has no exclusive set, so Protection, Mending and Unbreaking stay compatible."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mace sockets",
+      "text": "The Allthemodium, Vibranium and Unobtainium Maces take a Sigil of Socketing like the swords of their tier: up to four, six and eight sockets. Leave the Smithing Table template slot empty. The vanilla Mace keeps two. Upgrading a mace at the Smithing Table keeps its sockets and gems, and each tier's limit is at least the previous one."
+    }
+  ]
+}

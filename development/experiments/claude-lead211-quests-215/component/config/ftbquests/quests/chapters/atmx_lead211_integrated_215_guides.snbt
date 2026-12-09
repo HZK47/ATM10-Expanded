@@ -1,0 +1,174 @@
+{
+  filename: "atmx_lead211_integrated_215_guides"
+  group: "7151F58F79E0DD2D"
+  id: "397A06EECF75C2E5"
+  icon: { id: "minecraft:diamond_spear" }
+  order_index: 204
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "6E4892097BDB83EA", linked_quest: "22B8D57337944D9C", x: 0.0d, y: 3.0d }
+    { id: "40E6C7086C43DF93", linked_quest: "7E3C84D7FCEC9D52", x: 0.0d, y: 9.0d }
+    { id: "2FA7C51E2E19E6F8", linked_quest: "2748ACEAB96A5F60", x: 0.0d, y: 12.0d }
+    { id: "0A8FFB704B428D34", linked_quest: "44D5EDB8711EC7A0", x: 0.0d, y: 15.0d }
+    { id: "5E1ACA2D724BAACB", linked_quest: "68E6AE1B9EBCEFFF", x: 0.0d, y: 18.0d }
+    { id: "3A6B9F1F4AD6D0F4", linked_quest: "0A9D5C5D2F4CDCC3", x: 0.0d, y: 21.0d }
+  ]
+  quests: [
+    {
+      id: "02A53188CA4B84D9"
+      icon: { id: "minecraft:iron_spear" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "7C241F2C4AC130B5", type: "item", item: { id: "minecraft:iron_spear" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "40D936EE2B5731F3", type: "item", item: { id: "immersiveengineering:component_steel" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "0FFD737D8F20454A", type: "item", item: { id: "minecraft:diamond" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "7A378DBA778AEBD8"
+      icon: { id: "minecraft:diamond_spear" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["02A53188CA4B84D9"]
+      tasks: [
+        { id: "6EC2BEF0AEA79692", type: "item", item: { id: "minecraft:diamond_spear" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "6F42624C1EC93223"
+      icon: { id: "immersiveengineering:arc_furnace" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["22B8D57337944D9C"]
+      tasks: [
+        { id: "5C526EB988D75123", type: "item", item: { id: "immersiveengineering:arc_furnace" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "6C78FB4B47CD62E3", type: "item", item: { id: "modern_industrialization:titanium_hot_ingot" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "622EF3685E544E3B", type: "checkmark" }
+      ]
+    }
+    {
+      id: "33B995ADF19ECB2F"
+      icon: { id: "modern_industrialization:titanium_ingot" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["6F42624C1EC93223"]
+      tasks: [
+        { id: "064E892D2FE8FE76", type: "item", item: { id: "pneumaticcraft:heat_frame" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "15411CDD3D3D100B", type: "item", item: { id: "modern_industrialization:titanium_ingot" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "237DAEFCE8FFED62"
+      icon: { id: "ad_astra:tier_1_rocket" }
+      x: 3.0d
+      y: 6.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "269BE8E9689FCDA9", type: "item", item: { id: "ad_astra:tier_1_rocket" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "08FA23BE1D917251", type: "checkmark" }
+      ]
+    }
+    {
+      id: "278021FDA4BF42AC"
+      icon: { id: "endrem:black_eye" }
+      x: 6.0d
+      y: 6.0d
+      optional: true
+      dependencies: ["237DAEFCE8FFED62"]
+      tasks: [
+        { id: "33C7E4A6298D19E7", type: "item", item: { id: "endrem:black_eye" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "1036C720FFC7CC8A"
+      icon: { id: "mekanismgenerators:fission_reactor_casing" }
+      x: 3.0d
+      y: 9.0d
+      optional: true
+      dependencies: ["7E3C84D7FCEC9D52"]
+      tasks: [
+        { id: "742BA2A028E54CDF", type: "checkmark" }
+      ]
+    }
+    {
+      id: "7AE533D64325AD54"
+      icon: { id: "minecraft:amethyst_shard" }
+      x: 3.0d
+      y: 12.0d
+      optional: true
+      dependencies: ["2748ACEAB96A5F60"]
+      tasks: [
+        { id: "49281F1C4814B8EC", type: "checkmark" }
+      ]
+    }
+    {
+      id: "4B0802081C6D85D7"
+      icon: { id: "allthemodium:allthemodium_mace" }
+      x: 3.0d
+      y: 15.0d
+      optional: true
+      dependencies: ["44D5EDB8711EC7A0"]
+      tasks: [
+        { id: "4E5814370D869974", type: "item", item: { id: "allthemodium:allthemodium_mace" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "054E91DCFF2A1A68", type: "checkmark" }
+      ]
+    }
+    {
+      id: "6D290E6AF23B7473"
+      icon: { id: "allthemodium:vibranium_mace" }
+      x: 3.0d
+      y: 18.0d
+      optional: true
+      dependencies: ["68E6AE1B9EBCEFFF"]
+      tasks: [
+        { id: "4C4D5084630B097F", type: "item", item: { id: "allthemodium:vibranium_mace" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "0AFBC838F34AA642", type: "checkmark" }
+      ]
+    }
+    {
+      id: "2C18964BF78EE8C4"
+      icon: { id: "allthemodium:unobtainium_mace" }
+      x: 3.0d
+      y: 21.0d
+      optional: true
+      dependencies: ["0A9D5C5D2F4CDCC3"]
+      tasks: [
+        { id: "38E52D73E26E667B", type: "item", item: { id: "allthemodium:unobtainium_mace" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "1554DB62071C4A8B", type: "checkmark" }
+      ]
+    }
+    {
+      id: "09C2D7D59221E5A9"
+      icon: { id: "minecraft:turtle_scute" }
+      x: 3.0d
+      y: 24.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "0DCF9744A8DF872E", type: "item", item: { id: "minecraft:book" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "5BE10DB7E51B8F84", type: "item", item: { id: "minecraft:honeycomb" }, count: 2L, consume_items: false, only_from_crafting: false }
+        { id: "0797926B2562E995", type: "item", item: { id: "minecraft:turtle_scute" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "5854BF5C3AFB3CA9", type: "item", item: { id: "minecraft:netherite_scrap" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "43F8C75E804FB75C"
+      icon: { id: "minecraft:netherite_helmet" }
+      x: 6.0d
+      y: 24.0d
+      optional: true
+      dependencies: ["09C2D7D59221E5A9"]
+      tasks: [
+        { id: "44F0C41A93C5A466", type: "item", item: { id: "minecraft:netherite_helmet" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "78DCF06B03416B6E", type: "checkmark" }
+      ]
+    }
+  ]
+}

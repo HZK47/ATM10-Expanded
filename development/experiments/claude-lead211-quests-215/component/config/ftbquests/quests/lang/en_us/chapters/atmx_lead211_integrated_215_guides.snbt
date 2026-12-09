@@ -1,0 +1,103 @@
+{
+  chapter.397A06EECF75C2E5.title: "Integrated.215 Guides"
+  chapter.397A06EECF75C2E5.chapter_subtitle: ["Optional guides to the Diamond Spear refit, the titanium Arc Furnace route, the Moon village Black Eye, the fission meltdown hold, the Amethyst fuel hold, the mace socket tiers and Corrosion Ward."]
+  quest.02A53188CA4B84D9.title: "Refit an Iron Spear"
+  quest.02A53188CA4B84D9.quest_subtitle: "Smithing Table upgrade"
+  quest.02A53188CA4B84D9.quest_desc: [
+    "At a vanilla Smithing Table, put an Immersive Engineering Steel Mechanical Component in the template slot, your Iron Spear in the base slot and one Diamond in the addition slot. All three are consumed and you receive a Diamond Spear."
+    "The refit costs more than crafting a fresh Diamond Spear. You pay that premium to keep the donor spear's enchantments, wear, name and repair cost. The fresh recipe and the Netherite and Electrum upgrades are unchanged."
+  ]
+  task.7C241F2C4AC130B5.title: "Have an Iron Spear"
+  task.40D936EE2B5731F3.title: "Have a Steel Mechanical Component"
+  task.0FFD737D8F20454A.title: "Have a Diamond"
+  quest.7A378DBA778AEBD8.title: "Hold the Diamond Spear"
+  quest.7A378DBA778AEBD8.quest_subtitle: "Keep your enchantments"
+  quest.7A378DBA778AEBD8.quest_desc: [
+    "Take the finished spear from the Smithing Table. Wear carries over, so a badly worn Iron Spear becomes a Diamond Spear with the same damage out of 1561. A fresh craft is cheaper if the donor is nearly spent."
+  ]
+  task.6EC2BEF0AEA79692.title: "Have a Diamond Spear"
+  quest.6F42624C1EC93223.title: "Melt Titanium in an Arc Furnace"
+  quest.6F42624C1EC93223.quest_subtitle: "Second route to the hot ingot"
+  quest.6F42624C1EC93223.quest_desc: [
+    "An Immersive Engineering Arc Furnace now melts one Raw Titanium with one Coal Coke Dust additive into a Titanium Hot Ingot and slag. It takes 400 ticks at 1,024 RF/t and wears the electrodes."
+    "The Modern Industrialization Electric Blast Furnace route is unchanged and still yields more ingots per Raw Titanium. Tick the checkmark once an arc melt has produced a hot ingot."
+  ]
+  task.5C526EB988D75123.title: "Have an Arc Furnace"
+  task.6C78FB4B47CD62E3.title: "Have a Titanium Hot Ingot"
+  task.622EF3685E544E3B.title: "Arc melt completed"
+  quest.33B995ADF19ECB2F.title: "Quench Under a Heat Frame"
+  quest.33B995ADF19ECB2F.quest_subtitle: "Cool the hot ingot"
+  quest.33B995ADF19ECB2F.quest_desc: [
+    "Put the hot ingot in an inventory with a PneumaticCraft Heat Frame below 273 K to cool it into a Titanium Ingot, one for one with no bonus. Each ingot adds heat, so keep the frame refrigerated with ice, a Heat Sink or a Vortex Tube."
+    "A Vacuum Freezer or Heat Exchanger still works, and the two stages mix freely."
+  ]
+  task.064E892D2FE8FE76.title: "Have a Heat Frame"
+  task.15411CDD3D3D100B.title: "Have a Titanium Ingot"
+  quest.237DAEFCE8FFED62.title: "Visit a Lunarian Village"
+  quest.237DAEFCE8FFED62.quest_subtitle: "Moon surface structures"
+  quest.237DAEFCE8FFED62.quest_desc: [
+    "A Tier 1 rocket reaches the Moon. Lunarian villages and the Lunar Tower have blacksmith chests that can now roll an End Remastered Black Eye, a 5% roll like the Overworld shipwreck. Only chests in the Moon dimension use this roll."
+    "The twelve distinct eyes needed for the End are unchanged, and no player has to visit the Moon. Tick the checkmark once you have opened a village blacksmith chest."
+  ]
+  task.269BE8E9689FCDA9.title: "Have a Tier 1 Rocket"
+  task.08FA23BE1D917251.title: "Opened a Moon village blacksmith chest"
+  quest.278021FDA4BF42AC.title: "Hold a Black Eye"
+  quest.278021FDA4BF42AC.quest_subtitle: "Optional eye route"
+  quest.278021FDA4BF42AC.quest_desc: [
+    "If a chest gave you a Black Eye, hold it here. Buried treasure, shipwreck treasure and the heated press workshop still give the same eye. An eye you already have counts the same."
+  ]
+  task.33C7E4A6298D19E7.title: "Have a Black Eye"
+  quest.1036C720FFC7CC8A.title: "Fission Reactors Do Not Explode"
+  quest.1036C720FFC7CC8A.quest_subtitle: "Meltdowns are off"
+  quest.1036C720FFC7CC8A.quest_desc: [
+    "Mekanism Fission Reactor meltdowns are disabled. An over-limit reactor now force-shuts itself off and cannot restart until its damage is back to safe levels, instead of blowing up the land around it."
+    "Reactor construction, burn, heat, coolant and waste rules are unchanged. Existing reactors keep running. This does not change Mekanism's separate radiation from waste items. Tick the checkmark once you have read this."
+  ]
+  task.742BA2A028E54CDF.title: "Understood"
+  quest.7AE533D64325AD54.title: "Amethyst Is Not Generator Fuel"
+  quest.7AE533D64325AD54.quest_subtitle: "Iron Furnaces hold"
+  quest.7AE533D64325AD54.quest_desc: [
+    "An Amethyst Shard no longer burns in an Iron Furnaces Blasting Generator. At 40,000 FE per shard, a Budding Amethyst or an Amethyst Golem could otherwise grow free fuel from a one-time stock."
+    "Amethyst crafting, Tinted Glass and the other eleven generator fuels are unchanged. Fuel already inside a generator keeps its saved burn. Tick the checkmark once you have read this."
+  ]
+  task.49281F1C4814B8EC.title: "Understood"
+  quest.4B0802081C6D85D7.title: "Allthemodium Mace: Four Sockets"
+  quest.4B0802081C6D85D7.quest_subtitle: "Mace socket tiers"
+  quest.4B0802081C6D85D7.quest_desc: [
+    "The Allthemodium Mace now takes the Allthemodium weapon socket tier, so the ordinary Sigil of Socketing raises it from two sockets to four. The vanilla mace keeps two. Upgrades keep stored sockets and gems."
+  ]
+  task.4E5814370D869974.title: "Have an Allthemodium Mace"
+  task.054E91DCFF2A1A68.title: "Four sockets reached"
+  quest.6D290E6AF23B7473.title: "Vibranium Mace: Six Sockets"
+  quest.6D290E6AF23B7473.quest_subtitle: "Mace socket tiers"
+  quest.6D290E6AF23B7473.quest_desc: [
+    "The Vibranium Mace takes the Vibranium weapon tier, so the Sigil of Socketing raises it to six sockets. Gems stay recoverable with the Sigil of Withdrawal."
+  ]
+  task.4C4D5084630B097F.title: "Have a Vibranium Mace"
+  task.0AFBC838F34AA642.title: "Six sockets reached"
+  quest.2C18964BF78EE8C4.title: "Unobtainium Mace: Eight Sockets"
+  quest.2C18964BF78EE8C4.quest_subtitle: "Mace socket tiers"
+  quest.2C18964BF78EE8C4.quest_desc: [
+    "The Unobtainium Mace takes the Unobtainium weapon tier, so the Sigil of Socketing raises it to eight sockets, the same as the sword."
+  ]
+  task.38E52D73E26E667B.title: "Have an Unobtainium Mace"
+  task.1554DB62071C4A8B.title: "Eight sockets reached"
+  quest.09C2D7D59221E5A9.title: "Craft a Corrosion Ward Book"
+  quest.09C2D7D59221E5A9.quest_subtitle: "Acid protection for Netherite Helmets"
+  quest.09C2D7D59221E5A9.quest_desc: [
+    "Craft the book from one Book, two Honeycomb, one Turtle Scute and one Netherite Scrap. Put the Honeycomb above and below the book, the Scute on the left and the Scrap on the right. All five items are consumed."
+    "Turtle Scutes drop when baby turtles grow up."
+  ]
+  task.0DCF9744A8DF872E.title: "Have a Book"
+  task.5BE10DB7E51B8F84.title: "Have two Honeycomb"
+  task.0797926B2562E995.title: "Have a Turtle Scute"
+  task.5854BF5C3AFB3CA9.title: "Have a Netherite Scrap"
+  quest.43F8C75E804FB75C.title: "Ward Your Helmet"
+  quest.43F8C75E804FB75C.quest_subtitle: "Corrosion Ward I"
+  quest.43F8C75E804FB75C.quest_desc: [
+    "Apply the book to a Netherite Helmet in an Iron Anvil or better and pay the XP quote. Rank I is the only rank. It adds protection against acid damage from Goety, Immersive Engineering, NuclearCraft, PneumaticCraft and TFMG."
+    "It stacks normally with Radiation Attenuation and Shock Ward. Tick the checkmark once the helmet carries it."
+  ]
+  task.44F0C41A93C5A466.title: "Have a Netherite Helmet"
+  task.78DCF06B03416B6E.title: "Corrosion Ward I applied"
+}
