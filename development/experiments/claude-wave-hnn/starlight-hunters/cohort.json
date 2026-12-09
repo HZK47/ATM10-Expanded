@@ -1,0 +1,51 @@
+[
+  {
+    "entity": "eternal_starlight:lonestar_skeleton",
+    "outputs": ["minecraft:bone", "eternal_starlight:deepsilver_nugget"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#B8C4E0",
+    "trivia": "Lonestar Skeletons roam most Starlight biomes at night. A successful prediction gives either a Bone or a Deepsilver Nugget."
+  },
+  {
+    "entity": "eternal_starlight:nightfall_spider",
+    "outputs": ["minecraft:string"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#5B4F8C",
+    "trivia": "Nightfall Spiders hunt across the Starlight. Its eye drops only from a real player kill, so the model yields String."
+  },
+  {
+    "entity": "eternal_starlight:crystallized_moth",
+    "outputs": ["eternal_starlight:red_starlight_crystal_shard", "eternal_starlight:blue_starlight_crystal_shard"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#E07A9C",
+    "trivia": "Crystallized Moths flutter over the Crystallized Desert. Each prediction gives one red or blue Starlight Crystal Shard."
+  },
+  {
+    "entity": "eternal_starlight:twilight_gaze",
+    "outputs": ["eternal_starlight:seeking_eye"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#3F8FA8",
+    "trivia": "Twilight Gazes swim in schools through The Abyss. Each successful prediction gives one Seeking Eye."
+  },
+  {
+    "entity": "eternal_starlight:zombified_ratlin",
+    "outputs": ["minecraft:leather", "minecraft:rotten_flesh"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#6F7D4A",
+    "trivia": "Zombified Ratlins shamble through the Dark Swamp. A successful prediction gives Leather or Rotten Flesh."
+  },
+  {
+    "entity": "eternal_starlight:yeti",
+    "outputs": ["minecraft:string"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#E8EEF2",
+    "trivia": "Starlight Yetis live on Permafrost Peaks. Their fur depends on the living Yeti's state, so the model yields String."
+  },
+  {
+    "entity": "deeperdarker:sculk_centipede",
+    "outputs": ["minecraft:string"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#1F5A63",
+    "trivia": "Sculk Centipedes crawl through the Otherside Deeplands. A successful prediction gives one String."
+  }
+]

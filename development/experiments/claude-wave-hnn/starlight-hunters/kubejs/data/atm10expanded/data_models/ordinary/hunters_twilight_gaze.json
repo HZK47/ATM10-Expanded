@@ -1,0 +1,19 @@
+{
+  "entity": "eternal_starlight:twilight_gaze",
+  "name_color": "#3F8FA8",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_twilight_gaze",
+  "fabricator_drops": [
+    {
+      "id": "eternal_starlight:seeking_eye",
+      "count": 1
+    }
+  ]
+}

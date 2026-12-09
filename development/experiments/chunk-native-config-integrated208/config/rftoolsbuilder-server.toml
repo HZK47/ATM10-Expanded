@@ -1,0 +1,4 @@
+# ATM10 Expanded CHUNK-01 hold. Let the Builder quarry work in loaded chunks and
+# suspend when the target chunk is unavailable.
+[builder]
+	quarryChunkloads = false

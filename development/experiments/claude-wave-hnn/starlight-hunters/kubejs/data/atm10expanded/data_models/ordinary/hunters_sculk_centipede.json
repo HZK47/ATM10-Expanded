@@ -1,0 +1,19 @@
+{
+  "entity": "deeperdarker:sculk_centipede",
+  "name_color": "#1F5A63",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_sculk_centipede",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:string",
+      "count": 1
+    }
+  ]
+}

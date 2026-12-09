@@ -1,0 +1,4 @@
+# ATM10 Expanded CHUNK-01 hold. Sanguine Crafter chunk loading is outside the paid
+# chunk-activity budget. Native validation retires saved crafter tickets at the next start.
+[sanguine_crafter]
+	chunk_loading = false

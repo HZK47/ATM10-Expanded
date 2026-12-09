@@ -1,0 +1,41 @@
+{
+	"chapter.7220060EE11A491A.title": "Leviathan Abyssal Trial"
+	"chapter.7220060EE11A491A.chapter_subtitle": ["An optional dedicated-server rematch after your native Leviathan victory and the first world ATM Star. Also linked from Optional Projects After the ATM Star and the Field Manual's Boss Routes."]
+	"quest.4BCA4711B55DADDB.title": "Defeat the Leviathan Yourself"
+	"task.DF262C7D0E342DF9.title": "Earn Cataclysm's A Multidimensional Predator advancement"
+	"quest.4BCA4711B55DADDB.quest_desc": [
+		"The optional dedicated-server trial requires the world's verified first conventional ATM Star and your own paid Sunken City Leviathan victory. This step completes when someone on your team earns Cataclysm's native Leviathan kill advancement. The trial command still checks your personal paid record, so run /atmxleviathan status in authenticated Survival before you pay for a rematch."
+		"For that first victory, pay your own Abyssal Sacrifice at the original Altar of Abyss. Finish the Leviathan inside the same city using your own direct melee strike, arrow, or thrown trident. A kill without your own payment advances this quest but does not unlock the trial."
+		"Bring gear you have used against the normal fight. Agree with your team who will pay. A teammate can finish after dealing their own direct damage during the enhanced phase. Your personal trial uses your own prior victory record."
+	]
+	"quest.3D6B76B315518E9C.title": "Summon and Arm a Paid Rematch"
+	"task.32EB8239EEC52306.title": "Carry one Abyssal Sacrifice for the rematch"
+	"quest.3D6B76B315518E9C.quest_desc": [
+		"Craft one Abyssal Sacrifice with either native recipe linked above: a Nautilus Shell, an Athame, Crystallized Coral or a Coral Chunk, a Heart of the Sea, and one block each of diamond, emerald, iron, amethyst and gold. This step only checks your inventory and does not consume the Sacrifice."
+		"Use it on the original Altar of Abyss within your team's editable Sunken City claim. Wait for the native Leviathan to finish summoning. Before anyone damages the boss, stand within six blocks of the altar and enter /atmxleviathanchallenge arm X Y Z in your Survival chat. Substitute the three coordinates of the original altar. Keep the already-loaded altar, boss, and payer in the same city and team territory."
+		"If the command refuses, check that you paid this original summoning, the boss is at full health, your own earlier victory is recorded, and the world Star and current claim are valid."
+	]
+	"quest.47A593436F872877.title": "Play the Earlier Enhanced Phase"
+	"task.3EC9DCA26EA4BEC4.title": "Confirm the native earlier phase began and its warning animation completed"
+	"quest.47A593436F872877.quest_desc": [
+		"In the armed trial the standard phase animation can begin at 60% health once the current native move finishes. Ease the boss through 60% and stay above 50% until the warning animation begins. Watch the boss and give the normal animation time to resolve."
+		"The phase uses the usual native attacks and movement. Give allies room to move and coordinate sustained direct damage during openings. A teammate needs a qualifying hit before the final strike to finish on the payer's behalf. Plan a safe retreat path in the claim before the fight."
+		"A burst past half health before the early phase starts can still allow a normal clear. The Abyssal bonus requires the earlier phase to start and the native transition to finish. No game event marks this moment, so tick this checkmark yourself after you see it."
+	]
+	"quest.00D7AEB22E63C90F.title": "Earn the Abyssal Trial Payout"
+	"task.C7919DC6D15A6AE7.title": "Earn the personal Abyssal Trial Victory advancement"
+	"quest.00D7AEB22E63C90F.quest_desc": [
+		"After the enhanced phase completes its transition, the payer or a teammate who already dealt direct phase damage can land the final melee, arrow or thrown-trident hit. Keep the payer online and everyone fighting in the original approved Sunken City and team territory."
+		"A qualifying finish adds one Heart of the Sea alongside the native boss drops. That Heart can pay its part of a later Abyssal Sacrifice. Prepare the other eight native ingredients for any repeat you choose to run."
+		"A player with their own paid Sunken City victory earns a personal step by landing the qualifying final hit or dealing at least 5% of the boss's maximum health during the enhanced phase. Use /atmxleviathanchallenge status to check your own record. Quest Book progress can be shared by the team."
+	]
+	"quest.62B0CDF2C78E4FA9.title": "Return to the Abyss"
+	"task.FB951DECF36BC476.title": "Earn your personal Return to the Abyss record"
+	"quest.62B0CDF2C78E4FA9.quest_desc": ["Complete another qualifying Abyssal Trial. Each committed fight can advance your personal record by one step."]
+	"quest.68385C15B6A8C80E.title": "Abyssal Mastery"
+	"task.A3CDC9BEDD06912C.title": "Earn your personal Abyssal Mastery record"
+	"quest.68385C15B6A8C80E.quest_desc": ["Complete a third qualifying trial on your own record. Abyssal Mastery opens the optional Deep Trial."]
+	"quest.2F19C513166A1CD7.title": "Deep Trial"
+	"task.D8D74814D8FF1E42.title": "Earn your personal Deep Trial victory"
+	"quest.2F19C513166A1CD7.quest_desc": ["Pay for a fresh native summon and arm it with /atmxleviathanchallenge deep X Y Z. The enhanced phase can begin at 75% health. A qualifying Deep Trial adds one Cataclysm loot roll alongside the trial Heart of the Sea. Your personal Deep Trial record needs mastery earned on an earlier fight."]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Starlight and Otherside Hunters",
+  "icon": "hostilenetworks:blank_data_model",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Find a wild specimen",
+      "text": "Use a Blank Data Model on a living wild specimen. Lonestar Skeletons and Nightfall Spiders roam the Starlight. Look for Crystallized Moths in the Crystallized Desert, Twilight Gazes in the Abyss, Zombified Ratlins in the Dark Swamp, and Yetis near the permafrost. Sculk Centipedes live in the Otherside Deeplands."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Produce one drop at a time",
+      "text": "Train the model through the standard tiers and supply one Prediction Matrix per simulation. The Simulation Chamber uses 64 FE/t for Ratlins and Yetis or 128 FE/t for the other five models. A successful prediction lets you choose one of its listed drops in the Loot Fabricator. Twilight Gaze predictions can yield a Seeking Eye."
+    }
+  ]
+}

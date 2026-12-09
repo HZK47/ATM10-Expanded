@@ -1,0 +1,14 @@
+{
+  "parent": "atmxleviathantrial:abyssal_victory",
+  "display": {
+    "icon": {"id": "minecraft:nautilus_shell"},
+    "title": {"text": "Return to the Abyss"},
+    "description": {"text": "Earn a second personal step in a paid Abyssal Trial by fighting its enhanced phase or landing the final hit."},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "witnessed": {"trigger": "minecraft:impossible"}
+  }
+}

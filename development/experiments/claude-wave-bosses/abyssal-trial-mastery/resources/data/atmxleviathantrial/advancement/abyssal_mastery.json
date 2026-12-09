@@ -1,0 +1,14 @@
+{
+  "parent": "atmxleviathantrial:abyssal_return",
+  "display": {
+    "icon": {"id": "cataclysm:tidal_claws"},
+    "title": {"text": "Abyssal Mastery"},
+    "description": {"text": "Complete a third paid Abyssal Trial. The Deep Trial is now open to you: /atmxleviathanchallenge deep <altar>."},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "witnessed": {"trigger": "minecraft:impossible"}
+  }
+}

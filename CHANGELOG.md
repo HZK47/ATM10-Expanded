@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.209
+
+- Adds durable Abyssal Trial replay protection, personal mastery milestones and a bounded Deep loot path.
+- Adds seven naturally attuned HNN models with paid drops and extends native Furnace discoveries to Cracked Nether Bricks and Sponge.
+- Applies five native chunk settings to fresh profiles and corrects exact audit resolution of locked publisher artifacts. Existing worlds need an effective settings and saved ticket check before migration.
+
 ## Integrated.208
 
 - Extends the native Quest Book with continuity links and adds the Ambrosium Apiary.

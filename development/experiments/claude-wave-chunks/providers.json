@@ -1,0 +1,460 @@
+{
+  "version": "0.1.0-dev.integrated.205",
+  "providers": [
+    {
+      "artifact": "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar",
+      "class": "com/yogpc/qp/machine/misc/QuarryChunkLoader$Load",
+      "classification": "MANAGED",
+      "owner": "quarry-vanilla-ticket-guard",
+      "note": "Native enableChunkLoader=false plus legacy Load guard."
+    },
+    {
+      "artifact": "AdvancedPeripherals-1.21.1-0.8.2a.jar",
+      "class": "de/srendi/advancedperipherals/common/util/ChunkManager",
+      "classification": "MANAGED",
+      "owner": "chunky-turtle-ticket-admission",
+      "note": "Chunky turtle admission."
+    },
+    {
+      "artifact": "BrandonsCore-1.21.1-3.2.1.309.jar",
+      "class": "com/brandon3055/brandonscore/command/CommandTPX",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Operator teleport command; temporary region ticket."
+    },
+    {
+      "artifact": "Draconic-Evolution-1.21.1-3.1.4.633.jar",
+      "class": "com/brandon3055/draconicevolution/entity/guardian/GuardianFightManager",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Chaos Guardian boss fight arena ticket; added and removed by the fight."
+    },
+    {
+      "artifact": "FluxNetworks-1.21.1-8.0.0.jar",
+      "class": "sonar/fluxnetworks/common/device/TileFluxDevice",
+      "classification": "NATIVE_DISABLED",
+      "owner": "upstream fluxnetworks-server.toml",
+      "note": "Upstream enableChunkLoading=false."
+    },
+    {
+      "artifact": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+      "class": "blusunrize/immersiveengineering/common/blocks/multiblocks/logic/ChunkLoaderLogic",
+      "classification": "MANAGED",
+      "owner": "resonanz-observer-ticket-hold",
+      "note": "IE Resonanz Observer hold."
+    },
+    {
+      "artifact": "Mekanism-1.21.1-10.7.19.85.jar",
+      "class": "mekanism/common/entity/EntityRobit",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Robit teleport-follow region ticket; transient."
+    },
+    {
+      "artifact": "Mekanism-1.21.1-10.7.19.85.jar",
+      "class": "mekanism/common/tile/component/TileComponentChunkLoader",
+      "classification": "MANAGED",
+      "owner": "paid-chunk-activity / persistent-ticket-admission",
+      "note": "Mekanism Dimensional Stabilizer and Anchor Upgrade via the paid stabilizer system."
+    },
+    {
+      "artifact": "Mekanism-1.21.1-10.7.19.85.jar",
+      "class": "mekanism/common/tile/component/TileComponentChunkLoader$ChunkValidationCallback",
+      "classification": "MANAGED",
+      "owner": "paid-chunk-activity / persistent-ticket-admission",
+      "note": "Mekanism Dimensional Stabilizer and Anchor Upgrade via the paid stabilizer system."
+    },
+    {
+      "artifact": "NaturesAura-41.10.jar",
+      "class": "de/ellpeck/naturesaura/blocks/tiles/BlockEntityChunkLoader",
+      "classification": "HELD_BY_CLAUDE_WAVE_CHUNKS",
+      "owner": "native-config-holds: naturesaura-common.toml [features] chunkLoader=false",
+      "note": "Aura-paid vanilla force flag; out of budget."
+    },
+    {
+      "artifact": "NuclearCraft-1.21.1-1.3.14.jar",
+      "class": "igentuman/nc/block_entity/bomb/Pu239BombBE",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Bomb detonation keeps its chunk during the explosion sequence."
+    },
+    {
+      "artifact": "NuclearCraft-1.21.1-1.3.14.jar",
+      "class": "igentuman/nc/entity/PrimedFissionBombEntity",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Primed bomb entity; transient."
+    },
+    {
+      "artifact": "NuclearCraft-1.21.1-1.3.14.jar",
+      "class": "igentuman/nc/item/MultitoolItem",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Item interaction; inspect before treating as persistent (see gaps)."
+    },
+    {
+      "artifact": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "class": "com/yungnickyoung/minecraft/betterendisland/mixin/EndDragonFightMixin",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Vanilla dragon fight arena ticket, YUNG variant."
+    },
+    {
+      "artifact": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "class": "net/geforcemods/securitycraft/blockentities/SecurityCameraBlockEntity",
+      "classification": "VIEWER_BOUND",
+      "owner": "",
+      "note": "Camera view and frame feeds; driven by an actual viewing player. frame_feed_forceloading_limit default -1 (unlimited) is a lead decision."
+    },
+    {
+      "artifact": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "class": "net/geforcemods/securitycraft/blocks/SecurityCameraBlock",
+      "classification": "VIEWER_BOUND",
+      "owner": "",
+      "note": "Camera view and frame feeds; driven by an actual viewing player. frame_feed_forceloading_limit default -1 (unlimited) is a lead decision."
+    },
+    {
+      "artifact": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "class": "net/geforcemods/securitycraft/entity/camera/SecurityCamera",
+      "classification": "VIEWER_BOUND",
+      "owner": "",
+      "note": "Camera view and frame feeds; driven by an actual viewing player. frame_feed_forceloading_limit default -1 (unlimited) is a lead decision."
+    },
+    {
+      "artifact": "adastra-1.21.1-1.16.26-neoforge.jar",
+      "class": "earth/terrarium/adastra/common/network/packets/ServerboundConstructSpaceStationPacket$Type",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Space station construction; transient generation ticket."
+    },
+    {
+      "artifact": "adastraplanets-1.21.1-1.0.1.jar",
+      "class": "com/adastraplanets/debug/StructureVerifier",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Debug structure verifier."
+    },
+    {
+      "artifact": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+      "class": "uk/co/hexeption/aeinfinitybooster/gametest/CardGameTests",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Game test."
+    },
+    {
+      "artifact": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+      "class": "uk/co/hexeption/aeinfinitybooster/mixins/MixinWirelessBlockEntity",
+      "classification": "HELD_BY_CLAUDE_WAVE_CHUNKS",
+      "owner": "native-config-holds: aeinfinitybooster-common.toml [general] chunkLoadingEnabled=false",
+      "note": "Dimension/Infinity Card in a Wireless Access Point forces the vanilla flag; out of budget."
+    },
+    {
+      "artifact": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "class": "dev/uncandango/alltheleaks/feature/common/mods/minecraft/SaveWithLoadedChunks",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "AllTheLeaks diagnostic chunk restore; check before enabling its feature."
+    },
+    {
+      "artifact": "appliedenergistics2-19.2.19.jar",
+      "class": "appeng/server/services/ChunkLoadState",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "AE2 Spatial Anchor: AE-powered, whole-grid footprint, no native switch. Needs a hold adapter."
+    },
+    {
+      "artifact": "appliedenergistics2-19.2.19.jar",
+      "class": "appeng/server/services/ChunkLoadingService",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "AE2 Spatial Anchor: AE-powered, whole-grid footprint, no native switch. Needs a hold adapter."
+    },
+    {
+      "artifact": "appliedenergistics2-19.2.19.jar",
+      "class": "appeng/server/testworld/GameTestPlotAdapter",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Test world."
+    },
+    {
+      "artifact": "ars_additions-1.21.1-21.3.0.jar",
+      "class": "com/github/jarva/arsadditions/server/storage/ChunkLoadingData",
+      "classification": "OWNER_ONLINE_BOUNDED_OPEN",
+      "owner": "",
+      "note": "Ritual of Arcane Permanence: source-paid, require_online=true, max_rituals>=1. Out of budget; needs a hold adapter like the Pylon hold."
+    },
+    {
+      "artifact": "ars_controle-1.21.1-1.6.16.jar",
+      "class": "dev/qther/ars_controle/block/WarpingSpellPrismBlock",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Warp prism teleport; transient."
+    },
+    {
+      "artifact": "ars_nouveau-1.21.1-5.13.5.jar",
+      "class": "com/hollingsworth/arsnouveau/api/camera/ICameraMountable",
+      "classification": "VIEWER_BOUND",
+      "owner": "",
+      "note": "Scryer camera mount; viewer-bound."
+    },
+    {
+      "artifact": "ars_nouveau-1.21.1-5.13.5.jar",
+      "class": "com/hollingsworth/arsnouveau/common/block/tile/PlanariumTile$DimManager",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Planarium pocket dimension forced while the Planarium is placed; footprint inside a project-irrelevant dimension, needs measurement."
+    },
+    {
+      "artifact": "ars_nouveau-1.21.1-5.13.5.jar",
+      "class": "com/hollingsworth/arsnouveau/common/block/tile/PortalTile",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Warp portal travel."
+    },
+    {
+      "artifact": "ars_nouveau-1.21.1-5.13.5.jar",
+      "class": "com/hollingsworth/arsnouveau/common/entity/ScryerCamera",
+      "classification": "VIEWER_BOUND",
+      "owner": "",
+      "note": "Scryer camera entity; viewer-bound."
+    },
+    {
+      "artifact": "ars_nouveau-1.21.1-5.13.5.jar",
+      "class": "com/hollingsworth/arsnouveau/gametest/StorageLecternTests",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Game test."
+    },
+    {
+      "artifact": "atm10-native-lease-experiment-0.11.2.jar",
+      "class": "atm10expanded/activity/NativeRegionLease",
+      "classification": "PROJECT_OWNED",
+      "owner": "paid-chunk-activity",
+      "note": "Project paid lease."
+    },
+    {
+      "artifact": "atmx-railcraft-world-spike-ticket-hold-0.1.0.jar",
+      "class": "dev/atmx/railspikehold/mixin/WorldSpikeCartHold",
+      "classification": "PROJECT_OWNED",
+      "owner": "railcraft-world-spike-ticket-hold",
+      "note": "Project hold releases saved cart tickets."
+    },
+    {
+      "artifact": "compactmachines-neoforge-7.0.81.jar",
+      "class": "dev/compactmods/machines/room/upgrade/example/ChunkLoaderUpgradeComponent$AppliedHandler",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Compact Machines room chunk-loader upgrade: persistent, no native switch. Needs a hold adapter."
+    },
+    {
+      "artifact": "compactmachines-neoforge-7.0.81.jar",
+      "class": "dev/compactmods/machines/room/upgrade/example/ChunkLoaderUpgradeComponent$RemovedHandler",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Compact Machines room chunk-loader upgrade: persistent, no native switch. Needs a hold adapter."
+    },
+    {
+      "artifact": "eidolon_repraised-1.21.1-0.5.0.9.jar",
+      "class": "alexthw/eidolon_repraised/util/ChunkUtil",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Eidolon setChunkForced helper; call sites unaudited."
+    },
+    {
+      "artifact": "eternalstarlight-0.9.1+1.21.1+neoforge.jar",
+      "class": "cn/leolezury/eternalstarlight/common/entity/projectile/SoulitSpectator",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Projectile spectator; transient."
+    },
+    {
+      "artifact": "ftb-chunks-neoforge-2101.1.24.jar",
+      "class": "dev/ftb/mods/ftbchunks/neoforge/FTBChunksExpectedImpl",
+      "classification": "MANAGED",
+      "owner": "ftbchunks-world.snbt + ftb-force-load-migration",
+      "note": "FTB player force-loading disabled; claims preserved."
+    },
+    {
+      "artifact": "ftb-chunks-neoforge-2101.1.24.jar",
+      "class": "dev/ftb/mods/ftbchunks/neoforge/ForceLoading",
+      "classification": "MANAGED",
+      "owner": "ftbchunks-world.snbt + ftb-force-load-migration",
+      "note": "FTB ticket validation."
+    },
+    {
+      "artifact": "goety-3.2.3.jar",
+      "class": "com/Polarice3/Goety/api/entities/IChunkLoader",
+      "classification": "OWNER_ONLINE_BOUNDED_OPEN",
+      "owner": "",
+      "note": "Servant and Black Beast chunk-loading; MobsConfig flags default true; owner-tied entities."
+    },
+    {
+      "artifact": "goety-3.2.3.jar",
+      "class": "com/Polarice3/Goety/common/events/ModEvents",
+      "classification": "OWNER_ONLINE_BOUNDED_OPEN",
+      "owner": "",
+      "note": "Goety event-side ticket management."
+    },
+    {
+      "artifact": "iceandfire-2.0-beta.17.jar",
+      "class": "com/iafenvoy/iceandfire/item/SummoningCrystalItem",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Dragon summoning crystal; vanilla force flag around the summoned dragon; inspect release."
+    },
+    {
+      "artifact": "justdirethings-1.5.7.jar",
+      "class": "com/direwolf20/justdirethings/common/entities/PortalEntity",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Portal gun travel."
+    },
+    {
+      "artifact": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "class": "noobanidus/mods/lootr/common/command/CustomConvertJob",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Operator conversion command."
+    },
+    {
+      "artifact": "mahoutsukai-1.21.1-v1.36.31.jar",
+      "class": "stepsword/mahoutsukai/entity/FamiliarEntity",
+      "classification": "HELD_BY_CLAUDE_WAVE_CHUNKS",
+      "owner": "native-config-holds: mahoutsukai-server.toml FAMILIAR_CHUNKLOADS=false",
+      "note": "Familiar carries a region ticket; unmetered remote loader."
+    },
+    {
+      "artifact": "mahoutsukai-1.21.1-v1.36.31.jar",
+      "class": "stepsword/mahoutsukai/tile/displacement/EquivalentDisplacementMahoujinTileEntity",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Displacement circle swaps blocks between two loaded areas; region ticket during the swap."
+    },
+    {
+      "artifact": "minecolonies-1.1.1420-1.21.1-snapshot.jar",
+      "class": "com/minecolonies/core/colony/Colony",
+      "classification": "OWNER_ONLINE_BOUNDED_OPEN",
+      "owner": "",
+      "note": "forceloadcolony=true keeps colony building chunks loaded while members are online. CITY-01 lane decision."
+    },
+    {
+      "artifact": "minecolonies-1.1.1420-1.21.1-snapshot.jar",
+      "class": "com/minecolonies/core/commands/generalcommands/CommandUnloadForcedChunks",
+      "classification": "NON_GAMEPLAY",
+      "owner": "",
+      "note": "Operator cleanup command."
+    },
+    {
+      "artifact": "minecolonies-1.1.1420-1.21.1-snapshot.jar",
+      "class": "com/minecolonies/core/util/TeleportHelper",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Colony teleport."
+    },
+    {
+      "artifact": "modular_machinery_reborn-1.21.1-3.0.27.jar",
+      "class": "es/degrassi/mmreborn/common/util/Chunkloader",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Modular Machinery chunkloader hatch; only active for machines that use it. Inspect the installed machine definitions."
+    },
+    {
+      "artifact": "neovitae-1.21.1-1.1.53.jar",
+      "class": "com/breakinblocks/neovitae/common/world/BoundTreasureLeases$Lease",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Bound treasure lease; inspect lifetime."
+    },
+    {
+      "artifact": "neovitae-1.21.1-1.1.53.jar",
+      "class": "com/breakinblocks/neovitae/common/world/SanguineCrafterChunkLoader",
+      "classification": "HELD_BY_CLAUDE_WAVE_CHUNKS",
+      "owner": "native-config-holds: neovitae-server.toml [sanguine_crafter] chunk_loading=false",
+      "note": "Native validation drops saved tickets when disabled."
+    },
+    {
+      "artifact": "neovitae-1.21.1-1.1.53.jar",
+      "class": "com/breakinblocks/neovitae/structures/DungeonStructure",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Dungeon generation."
+    },
+    {
+      "artifact": "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar",
+      "class": "me/desht/pneumaticcraft/common/util/chunkloading/DynamicChunkLoader",
+      "classification": "OWNER_ONLINE_BOUNDED_OPEN",
+      "owner": "",
+      "note": "Drone and Programmable Controller chunkloader upgrade; owner online + chunkload_offline_time=300 s."
+    },
+    {
+      "artifact": "pylons-1.21.1-5.4.2.jar",
+      "class": "net/permutated/pylons/util/ChunkManager",
+      "classification": "MANAGED",
+      "owner": "infusion-pylon-native-ticket-hold",
+      "note": "Infusion Pylon hold."
+    },
+    {
+      "artifact": "railcraft-reborn-1.21.1-1.2.17.jar",
+      "class": "mods/railcraft/world/entity/vehicle/WorldSpikeMinecart",
+      "classification": "MANAGED",
+      "owner": "railcraft-world-spike-ticket-hold",
+      "note": "World Spike cart hold."
+    },
+    {
+      "artifact": "railcraft-reborn-1.21.1-1.2.17.jar",
+      "class": "mods/railcraft/world/level/block/worldspike/WorldSpikeBlock",
+      "classification": "MANAGED",
+      "owner": "railcraft-world-spike-ticket-hold",
+      "note": "World Spike block hold."
+    },
+    {
+      "artifact": "railways-0.2.1+neoforge-mc1.21.1.jar",
+      "class": "com/railwayteam/railways/content/conductor/ConductorEntity",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Steam 'n' Rails conductor travel."
+    },
+    {
+      "artifact": "rftoolsbuilder-1.21-7.0.8.jar",
+      "class": "mcjty/rftoolsbuilder/modules/builder/blocks/BuilderTileEntity",
+      "classification": "HELD_BY_CLAUDE_WAVE_CHUNKS",
+      "owner": "native-config-holds: rftoolsbuilder-server.toml [builder] quarryChunkloads=false",
+      "note": "Builder suspends instead of loading the next mined chunk."
+    },
+    {
+      "artifact": "stevescarts-1.21-1.2.18-neoforge.jar",
+      "class": "vswe/stevescarts/entities/EntityMinecartModular",
+      "classification": "UNMANAGED_OPEN",
+      "owner": "",
+      "note": "Steve's Carts chunk loader module; persistent moving loader, no native switch. Needs a hold adapter."
+    },
+    {
+      "artifact": "tempad-1.21.1-3.0.4-all.jar",
+      "class": "earth/terrarium/tempad/common/entity/TimedoorEntity",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Tempad timedoor travel."
+    },
+    {
+      "artifact": "the_bumblezone-7.17.3+1.21.1-neoforge.jar",
+      "class": "com/telepathicgrunt/the_bumblezone/entities/teleportation/BzWorldSavedData",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Bumblezone teleport."
+    },
+    {
+      "artifact": "tombstone-neoforge-1.21.1-9.5.6.jar",
+      "class": "ovh/corail/tombstone/helper/Helper",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Tombstone teleport."
+    },
+    {
+      "artifact": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "class": "twilightforest/world/TFTeleporter",
+      "classification": "TRANSIENT_ESSENTIAL",
+      "owner": "",
+      "note": "Twilight Forest portal."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "After the Star: Abyssal Trial",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "atm10expanded:boss_routes",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "A harder Leviathan",
+      "text": "After the world's first ATM Star, challenge Cataclysm's Leviathan again on the dedicated server. The enhanced phase starts earlier in the Sunken City. Native health, damage and attacks stay the same. This route is optional. Open the Leviathan Abyssal Trial chapter for its steps."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Win the first fight",
+      "text": "Craft an Abyssal Sacrifice from a Nautilus Shell, an Athame, Crystallized Coral or a Coral Chunk, a Heart of the Sea, and one block each of diamond, emerald, iron, amethyst and gold. Use your own Sacrifice on the Altar of Abyss. Land the final melee, arrow or thrown-trident hit yourself. Check the record with $(bold)/atmxleviathan status$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arm the trial",
+      "text": "Claim the Sunken City for your team. Pay another Sacrifice at the same altar and let the summon finish. Before anyone hits the boss, stand within six blocks of the altar and run $(bold)/atmxleviathanchallenge arm X Y Z$(). If it refuses, check the claim, the payment, the boss's full health and your first-victory record."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fight the early phase",
+      "text": "An armed Leviathan begins its phase animation at 60% health, once its current move ends. Normally this happens at 50%. Push it under 60% but keep it above 50% until the animation starts. If you burst past half health first, the fight ends as a normal clear without the bonus."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Collect the payout",
+      "text": "Once the native transition finishes, the payer or a teammate with an earlier direct hit during the enhanced phase can land the final strike. Keep the payer online and all participants within the approved fight area. A qualifying clear adds one Heart of the Sea alongside the native drops."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Earn Abyssal Mastery",
+      "text": "A qualifying player needs their own paid Sunken City victory and either a qualifying final hit or phase damage equal to 5% of the Leviathan's maximum health. Earn one personal step per fight through Abyssal Victory, Return to the Abyss and Abyssal Mastery. Check progress with $(bold)/atmxleviathanchallenge status$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arm the Deep Trial",
+      "text": "Abyssal Mastery opens the Deep Trial. Pay for a fresh native summon and enter $(bold)/atmxleviathanchallenge deep X Y Z$() near its altar. The enhanced phase can begin at 75% health. A qualifying clear adds the Heart of the Sea and one extra Cataclysm loot roll. Earn Mastery in a previous fight to record your own Deep Trial victory."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Other repeat fights",
+      "text": "These rematches do not need the Star: $(l:atm10expanded:cataclysm_rematch_supplies)Cataclysm rematch Eyes$(/l), $(l:atm10expanded:dead_king_rematch)Dead King Phylacteries$(/l) and fresh Burning Ashes for $(l:atm10expanded:boss_route_ignis)Ignis$(/l). Return to $(l:atm10expanded:boss_route_overview)the route choice$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Paid Ignis rematch",
+      "text": "On a dedicated server, after your paid Ignis victory and your own Ignitium Chestplate craft, hold an attuned Ignis data model in your off hand. Look at an empty Altar of Fire in your team's claimed Burning Arena and run $(bold)/atmxignisrematch enroll$(). Then pay Burning Ashes at that altar. Use $(bold)/atmxignisrematch status$() to check it."
+    }
+  ]
+}

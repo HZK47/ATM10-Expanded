@@ -1,0 +1,4 @@
+# ATM10 Expanded CHUNK-01 hold. The aura-powered Chunk Loader sets the shared vanilla
+# force-load flag outside the paid chunk-activity budget. Other keys use native defaults.
+[features]
+	chunkLoader = false

@@ -1,0 +1,19 @@
+{
+  "entity": "eternal_starlight:yeti",
+  "name_color": "#E8EEF2",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_yeti",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:string",
+      "count": 1
+    }
+  ]
+}

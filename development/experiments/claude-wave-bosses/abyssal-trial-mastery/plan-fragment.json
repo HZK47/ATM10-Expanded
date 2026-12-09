@@ -1,0 +1,31 @@
+{
+  "component_replacements": {
+    "leviathan-abyssal-trial": {
+      "definition": {
+        "requires": {
+          "cataclysm": "3.33",
+          "lionfishapi": "3.1",
+          "ftbchunks": "2101.1.24",
+          "ftblibrary": "2101.1.39",
+          "ftbteams": "2101.1.12"
+        },
+        "depends_on": [
+          "leviathan-sunken-city-mastery",
+          "star-fabrication",
+          "progression-provenance"
+        ],
+        "compiled": [
+          {
+            "mod_id": "atmxleviathantrial",
+            "version": "0.1.2",
+            "side": "server",
+            "path": "testing/claude-wave-bosses/abyssal-trial-mastery/atmx-leviathan-abyssal-trial-0.1.2.jar",
+            "sha256": "b8f4b41073dcc49001f753093995531497e4b3bfa89924c664184e6ab2290818",
+            "source": "development/experiments/claude-wave-bosses/abyssal-trial-mastery"
+          }
+        ]
+      },
+      "previous_sha256": "6ce22bf2e510ab0657fe12719170bf32e1a05ace3f37f3b7da7e68583bd0202b"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+ "proposal_note": "Proposed by lane claude-wave-hnn for the lead. Not a live plan; copy the component into a candidate plan to compose it. Overlays from development/experiments stay unpinned, as build_candidate.overlay_files requires; review hashes are listed separately.",
+ "baseline": "0.1.0-dev.integrated.205",
+ "components": {
+  "hnn-starlight-hunters": {
+   "requires": {
+    "hostilenetworks": "6.6.0",
+    "eternal_starlight": "0.9.1+1.21.1+neoforge",
+    "deeperdarker": "1.4.1",
+    "kubejs": "2101.7.2-build.381"
+   },
+   "depends_on": [
+    "hnn-wildlife"
+   ],
+   "overlays": [
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/assets/atm10expanded_starlight_hunters/lang/en_us.json",
+     "destination": "kubejs/assets/atm10expanded_starlight_hunters/lang/en_us.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_crystallized_moth.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_crystallized_moth.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_lonestar_skeleton.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_lonestar_skeleton.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_nightfall_spider.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_nightfall_spider.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_sculk_centipede.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_sculk_centipede.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_twilight_gaze.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_twilight_gaze.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_yeti.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_yeti.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_zombified_ratlin.json",
+     "destination": "kubejs/data/atm10expanded/data_models/ordinary/hunters_zombified_ratlin.json"
+    },
+    {
+     "source": "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/server_scripts/atmx_hnn_starlight_hunters.js",
+     "destination": "kubejs/server_scripts/atmx_hnn_starlight_hunters.js"
+    }
+   ]
+  }
+ },
+ "review_source_sha256": {
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/assets/atm10expanded_starlight_hunters/lang/en_us.json": "7778cde0a7422c4c7550a8f55923ee5195b726246a918f588517fd2dae6c4d3d",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_crystallized_moth.json": "c09fb5e336b9f9a11a79968dd097d44285a419ff43e2f6e266c079817125ac0c",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_lonestar_skeleton.json": "a57c48f4e67378d21bb7c56d35573f96ef9ae5a4acf067f0bd8cc91bfa9939ab",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_nightfall_spider.json": "43c49e2937ac95027f33d7e400b048415a57bba124809f3481ab85984f0104c6",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_sculk_centipede.json": "cfe66fdec4ca4bb071daf07d2bcb46c318d1691ec585ca7eae54e86bc8ccec8d",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_twilight_gaze.json": "bb718c2bb7c5f58ac02404122e212137e64ab1427490b5c8d569e89dac4240b8",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_yeti.json": "c7a433acbdff6eb9d1c104ccc1426310ec888c7bae0572dcc59aa4d566929393",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_zombified_ratlin.json": "fd88258655c15b26ff53139051bc19ab0045d093ccc93d91d5901b5b3d65f2d3",
+  "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/server_scripts/atmx_hnn_starlight_hunters.js": "cf234cebf09b3f0262b80d91344406b04696ad3bc208240bdc9d18d6f98dab3a"
+ }
+}

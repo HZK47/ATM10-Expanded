@@ -1,0 +1,23 @@
+{
+  "entity": "eternal_starlight:zombified_ratlin",
+  "name_color": "#6F7D4A",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_zombified_ratlin",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 1
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 1
+    }
+  ]
+}

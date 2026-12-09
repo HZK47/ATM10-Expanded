@@ -1,0 +1,103 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.209": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "6856eb355909340e2235cacb6f2023bf05da46acf478018123c53e92f4dcea6f",
+        "ATM10-Expanded-Server.zip": "ede209c78f0ce974bed27c058dc1469f8c26e72b4b5d91ac4267ca2265b53f9b"
+      },
+      "locked_server_jars": 784,
+      "shared_lock_sha256": "17cc585751e62998ad68ac5886ea1a647e28260fc36c270932918a105706d7ef"
+    },
+    "0.1.0-dev.integrated.209-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "432ebc39b461edb449a40542d32d2999f6dc93d3c2232a56de6d1d113ca90e87",
+        "ATM10-Expanded-Server.zip": "d921589772f7b5bf93b8d4d47a0aee82a20a1bea48173d9752f86ea8dd366aa1"
+      },
+      "locked_server_jars": 802,
+      "shared_lock_sha256": "832ec2bb1dc94b04943831d65c93cc1b9d8b5ec0774718977c2c64216bef9e60"
+    },
+    "0.1.0-dev.integrated.209-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "1d52df65cba22abf283308ccdd0bfbcf83ceef566165678d89a04443fb897397",
+        "ATM10-Expanded-Server.zip": "35034592ddc99a9c3e5437baaae075c1b4bf4ade2c956c0c2146c59a9d7fcb62"
+      },
+      "locked_server_jars": 786,
+      "shared_lock_sha256": "512463e59dc3677ce8fcbfaf1a06a52956f9de09addc63ca6df26a0fc731d49c"
+    },
+    "0.1.0-dev.integrated.209-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "df13d512b7d24f260c86999886825783aa257a5c5e5230eba0b77c5a6e428a74",
+        "ATM10-Expanded-Server.zip": "f9e5cd6510f021be196f5d1894dad13d2e01957253b79fbbd44f4262d0a01ed8"
+      },
+      "locked_server_jars": 785,
+      "shared_lock_sha256": "0816aaa4ad3b5e5bc15407d0d7694236cd7377fd6f1f8e9a9744f4a45ba5bd01"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.209",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.208.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/chunk-native-config-integrated208/README.md": "147366b2934b206c84e4f222597b214328fc73e0dc010fdcd81c414ce9c9aab1",
+    "development/experiments/chunk-native-config-integrated208/build.py": "659444ba73eb653e27c8d4a53f149ab749c5cbfa90ed0802a3bff16a955e294e",
+    "development/experiments/chunk-native-config-integrated208/check_existing_world.py": "c0ee365f62254b752729c29a007026b0d766376dfb7e779b2f896740dd61d157",
+    "development/experiments/chunk-native-config-integrated208/config/aeinfinitybooster-common.toml": "f54ac6cbb71867aa3834342590a6159afae51bddddb340205e10d80c83c35cfd",
+    "development/experiments/chunk-native-config-integrated208/config/naturesaura-common.toml": "0ad8447023ebfb36acd6257b38b486ebed46591b8264ad929b69d29ea276ed22",
+    "development/experiments/chunk-native-config-integrated208/config/neovitae-server.toml": "8742f25ee1911bd1d74bb9adac7c9f5ca5cf3d3c46a2a6120386c8bf832d7e28",
+    "development/experiments/chunk-native-config-integrated208/config/rftoolsbuilder-server.toml": "1b7e52975380a797cf4da804607db6ae01b1ccebafc834cfff90717d0c2c34a1",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/AbyssalTrial.java": "64b841401f138d417d188223ce1f3f44fa91d94f582a657ef8d28c6555a7c53f",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/README.md": "d0c93b9a02ac81d28b454007af1566fb392c89d9f81343a11b6d41577052ee3a",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/TrialCompletion.java": "46c519a3a442b0a58884f31ce4778bbf760f1e57ec541a49bb3ab48a24200ef9",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/TrialMasteryFixture.java": "bb1b768e2067b7fce4367144fe942e41392942ed8fa64b16da16419cee5c5702",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/TrialParty.java": "371413e4367154fe74b50de6acb8683bfa1c6485ef75a66882446563ea2edb38",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/TrialPhase.java": "899265bfaa6cbfb72b826db30fdcd62d1bbd98f0bf6c0dfd8f72bf58ca817dc2",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/build.py": "21869f2599f282e980a0ff66691ed5433f2c40a2a4b998b8437518daaf4557ce",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/make_plan_fragment.py": "a1c6d2c577b0e5fe56a07ae05ed645aa4ef36178079362fd57997d72fdfd6ba1",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/plan-fragment.json": "ea9e7bdfa9f48e8a7be933df5e0459b2920c1ac89870a54d24d3d881db427f00",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/resources/data/atmxleviathantrial/advancement/abyssal_mastery.json": "21912ec523a477ad373e0d9720f0f2421b1c21f77728c71ab950fe5764db7a00",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/resources/data/atmxleviathantrial/advancement/abyssal_return.json": "821548fda7c55f35547ffb9ee536f33c69e16fbc0208c9ace3e05c9e2324ce24",
+    "development/experiments/claude-wave-bosses/abyssal-trial-mastery/resources/data/atmxleviathantrial/advancement/deep_victory.json": "7e085cc199a63a94118d8ac4ca99134a98b071c4bbb33e6d11febfc9895e7db3",
+    "development/experiments/claude-wave-chunks/native-config-holds/build.py": "f8fdde22a9cccd29da6441d431e6f0484cb613786697c3a7f9c57aa72a0c2851",
+    "development/experiments/claude-wave-chunks/provider_inventory.py": "316ec434ad099c6dbab1cd96e1b6d76aaadcc4ab24e25b0a116fb135fc6e1955",
+    "development/experiments/claude-wave-chunks/providers.json": "26cbb95f4ee9db4f0ed609c3dc5a9ef83ddcba1c735167402baff4e8f8efe3e3",
+    "development/experiments/claude-wave-hnn/coverage_audit.py": "08b2ebc487ef2a0af355fe438afd5a47f957014e3a60036e5ba9600a5fc81379",
+    "development/experiments/claude-wave-hnn/starlight-hunters/README.md": "69eced1560dfac6637f9265631620a671c4357d28f5629fcb53c7cca117e4615",
+    "development/experiments/claude-wave-hnn/starlight-hunters/build.py": "3fb6c8f531b4316b288924041f63c1b32949eb12b22693f7848aa270eb9fc324",
+    "development/experiments/claude-wave-hnn/starlight-hunters/cohort.json": "d3cee755656af2b23c74f91fd96d9e86635a389eadf12b8cf4ccf8307cc4dcce",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/assets/atm10expanded_starlight_hunters/lang/en_us.json": "7778cde0a7422c4c7550a8f55923ee5195b726246a918f588517fd2dae6c4d3d",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_crystallized_moth.json": "c09fb5e336b9f9a11a79968dd097d44285a419ff43e2f6e266c079817125ac0c",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_lonestar_skeleton.json": "a57c48f4e67378d21bb7c56d35573f96ef9ae5a4acf067f0bd8cc91bfa9939ab",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_nightfall_spider.json": "43c49e2937ac95027f33d7e400b048415a57bba124809f3481ab85984f0104c6",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_sculk_centipede.json": "cfe66fdec4ca4bb071daf07d2bcb46c318d1691ec585ca7eae54e86bc8ccec8d",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_twilight_gaze.json": "bb718c2bb7c5f58ac02404122e212137e64ab1427490b5c8d569e89dac4240b8",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_yeti.json": "c7a433acbdff6eb9d1c104ccc1426310ec888c7bae0572dcc59aa4d566929393",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/data/atm10expanded/data_models/ordinary/hunters_zombified_ratlin.json": "fd88258655c15b26ff53139051bc19ab0045d093ccc93d91d5901b5b3d65f2d3",
+    "development/experiments/claude-wave-hnn/starlight-hunters/kubejs/server_scripts/atmx_hnn_starlight_hunters.js": "cf234cebf09b3f0262b80d91344406b04696ad3bc208240bdc9d18d6f98dab3a",
+    "development/experiments/claude-wave-hnn/starlight-hunters/plan-proposal.json": "a3fc8aba44ee2f1cb047f0df41a3cf080efd2d1fc669c119ad030d566b3444f5",
+    "development/experiments/claude-wave-replication/furnace-completion/build.py": "0219311026140d8b8456ad83f4383bf3da5e2867e0a8a891385911606032004c",
+    "development/experiments/claude-wave-replication/furnace-completion/catalog.json": "1b2480f18c3197800709677b0c42e8c52c811ba8af38d2a2ca136dbf80031ea1",
+    "development/experiments/claude-wave-replication/furnace-completion/proposed-quotes.json": "d84f2655b76672dd5c20678912f588dddf479c117ab56c0b2fd6479b5140f02d",
+    "development/experiments/hnn-coverage-next/audit.py": "b7926f39c8f43dd7b0f211a241594b2d01ce61b8aae7e117ba6b1789fc76884d",
+    "development/experiments/leviathan-trial-durable-mastery/AbyssalTrial.java": "4d8159692713ecc120318186bc7657860a3a5b22d901d82c6a595e66dfe05f91",
+    "development/experiments/leviathan-trial-durable-mastery/DeepTrialLoot.java": "674fa363f09ad609dde18e1d26151b23c3375e9ed20c56e113712d212eeac73b",
+    "development/experiments/leviathan-trial-durable-mastery/DurableTrialFixture.java": "fcbde0692285aca3e9827b88a5c95b77d9061695bb34190659103142ca266af0",
+    "development/experiments/leviathan-trial-durable-mastery/README.md": "b745e00f77135b51b694832446bbb66ee225c9d04291aa63ebba558378a19e62",
+    "development/experiments/leviathan-trial-durable-mastery/TrialEncounterJournal.java": "aa673bdec9be74b51be87d9efc4340ceb09ae2da012cb286c33de6241f4221e5",
+    "development/experiments/leviathan-trial-durable-mastery/TrialParty.java": "2076ec567cf848be85cda110d16f7e001b3bb275a0a8cbd3130b37b62ea28bb0",
+    "development/experiments/leviathan-trial-durable-mastery/build.py": "92510336b627833b2c07531ae7b4810e2c72ef5afb19c07445cb520196e32d0a",
+    "development/experiments/post-star-leviathan-mastery-integration/README.md": "93d0c0732f4089f5690890813012ee8febeb70b5868f6b290a1758fbced0fe1d",
+    "development/experiments/post-star-leviathan-mastery-integration/build.py": "5cd17288cb749fb5b3f317906412f46587c4f82f48d12f6294ef32cf872c9235",
+    "development/experiments/post-star-leviathan-mastery-integration/config/ftbquests/quests/chapters/atmx_leviathan_abyssal_trial.snbt": "2a133684450f350d5d7b58ece3dd2383e838d885a535c45e29da3e92957e70b5",
+    "development/experiments/post-star-leviathan-mastery-integration/config/ftbquests/quests/lang/en_us/chapters/atmx_leviathan_abyssal_trial.snbt": "7c3aa748ce0f8338ec645fd4b67184d1fa9015aca8d856c07d8ec431dec442ef",
+    "development/experiments/post-star-leviathan-mastery-integration/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_post_star.json": "8771149594a384bcac73c71118e959f8931d5001b34a4bba1fd8fce9de99e910",
+    "development/experiments/replication-furnace-guide-integrated208/guide.json": "e43b8ecde61375c23e1f21fff1dce44515d8708e1ab05d5d3029979131f11e71",
+    "development/experiments/replication-furnace-integrated208-compat/README.md": "24315475c890dd138a54f457cf5ce8d8947302004841ca18b3d4e820d5b97025",
+    "development/experiments/replication-furnace-integrated208-compat/build.py": "2ad5aa8abbd5b308411c8ebb241a9bf433aac864eef133923076bb11eae6bb83",
+    "development/experiments/replication-furnace-integrated208-compat/recovery_bounds.py": "0867264cf45d7ced93651b9c97046bbb8ea3e158f6e1089d9773b5b74ea8f3fe",
+    "development/experiments/starlight-hunters-integrated208/README.md": "c45d0ea81cfc6e1780738610aa08a3df9075441fbf3bf62ca2b1a57f98e2a262",
+    "development/experiments/starlight-hunters-integrated208/build.py": "e6060adb59ce9a2d166d4ef4d07940a826a7fafc1961beb2e239526ede4ec8b3",
+    "development/experiments/starlight-hunters-integrated208/hnn_starlight_hunters.json": "855ad039b5001f16c0565089a076ed7d7a6a1ee2a08f89f136a245848a4ba278",
+    "development/tools/audit_candidate_chunk_tickets.py": "0f366c9cc7831afa3bef35705534222d3b6bbedd0e6fe9d220204c7573195ef4"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

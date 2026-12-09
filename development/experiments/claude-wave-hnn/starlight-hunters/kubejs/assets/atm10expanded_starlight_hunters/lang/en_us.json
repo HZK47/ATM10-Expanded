@@ -1,0 +1,9 @@
+{
+  "atm10expanded.hnn.trivia.ordinary.hunters_crystallized_moth": "Crystallized Moths flutter over the Crystallized Desert. Each prediction gives one red or blue Starlight Crystal Shard.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_lonestar_skeleton": "Lonestar Skeletons roam most Starlight biomes at night. A successful prediction gives either a Bone or a Deepsilver Nugget.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_nightfall_spider": "Nightfall Spiders hunt across the Starlight. Its eye drops only from a real player kill, so the model yields String.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_sculk_centipede": "Sculk Centipedes crawl through the Otherside Deeplands. A successful prediction gives one String.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_twilight_gaze": "Twilight Gazes swim in schools through The Abyss. Each successful prediction gives one Seeking Eye.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_yeti": "Starlight Yetis live on Permafrost Peaks. Their fur depends on the living Yeti's state, so the model yields String.",
+  "atm10expanded.hnn.trivia.ordinary.hunters_zombified_ratlin": "Zombified Ratlins shamble through the Dark Swamp. A successful prediction gives Leather or Rotten Flesh."
+}

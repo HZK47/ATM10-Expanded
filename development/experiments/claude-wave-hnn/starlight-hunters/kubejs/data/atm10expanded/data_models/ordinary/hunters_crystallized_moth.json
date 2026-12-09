@@ -1,0 +1,23 @@
+{
+  "entity": "eternal_starlight:crystallized_moth",
+  "name_color": "#E07A9C",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_crystallized_moth",
+  "fabricator_drops": [
+    {
+      "id": "eternal_starlight:red_starlight_crystal_shard",
+      "count": 1
+    },
+    {
+      "id": "eternal_starlight:blue_starlight_crystal_shard",
+      "count": 1
+    }
+  ]
+}

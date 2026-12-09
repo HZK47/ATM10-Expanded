@@ -1,0 +1,14 @@
+{
+  "parent": "atmxleviathantrial:abyssal_mastery",
+  "display": {
+    "icon": {"id": "cataclysm:abyssal_egg"},
+    "title": {"text": "Deep Trial Victory"},
+    "description": {"text": "As an Abyssal Master, finish a paid Deep Trial whose enhanced phase began at 75% health."},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "witnessed": {"trigger": "minecraft:impossible"}
+  }
+}

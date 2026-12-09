@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "premium_earth": 8,
+  "rows": [
+    {"recipe": "minecraft:cracked_nether_bricks", "output": "minecraft:cracked_nether_bricks",
+     "inputs": ["minecraft:nether_bricks"]},
+    {"recipe": "minecraft:sponge", "output": "minecraft:sponge",
+     "inputs": ["minecraft:wet_sponge"]}
+  ]
+}

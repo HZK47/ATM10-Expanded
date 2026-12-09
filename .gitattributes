@@ -28,3 +28,8 @@ development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/productiveb
 development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/bee_conversion/zanite.json -text whitespace=cr-at-eol
 development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/bee_produce/zanite.json -text whitespace=cr-at-eol
 development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/centrifuge/zanite.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-bosses/abyssal-trial-mastery/README.md -text whitespace=cr-at-eol
+development/experiments/claude-wave-bosses/abyssal-trial-mastery/plan-fragment.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-hnn/coverage_audit.py -text whitespace=cr-at-eol
+development/experiments/claude-wave-hnn/starlight-hunters/plan-proposal.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-replication/furnace-completion/proposed-quotes.json -text whitespace=cr-at-eol

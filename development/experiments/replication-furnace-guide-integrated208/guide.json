@@ -1,0 +1,32 @@
+{
+  "name": "Discover Furnace-Cracked Stonework",
+  "icon": "minecraft:cracked_deepslate_bricks",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Use an ordinary Furnace",
+      "text": "Set an ordinary Furnace in a loaded FTB claim your current team can edit. Begin with an empty output slot. Fire one plain Stone Bricks block to make one Cracked Stone Bricks block."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fire three other grades",
+      "text": "Fire one plain Deepslate Bricks, Deepslate Tiles, or Polished Blackstone Bricks block to get its matching cracked grade. Each of the four native recipes spends one source block."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Nether Bricks and Sponge",
+      "text": "Use the same ordinary Furnace to cook a Nether Bricks block into Cracked Nether Bricks or dry a Wet Sponge into Sponge. Pick up each result yourself. The direct orders require 64 Earth for Cracked Nether Bricks or 72 Earth for Sponge, plus the Replicator fee."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Collect your result",
+      "text": "As a signed-in Survival player, take the freshly cooked block with a normal left-click and empty cursor. The native burn and complete personal pickup record the discovery."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Start a paid order",
+      "text": "Present one plain copy of the same grade at your enrolled local Replicator and run /atmxreplication quote. The exact price depends on the grade and your installed payment rates."
+    }
+  ]
+}

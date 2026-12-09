@@ -1,0 +1,23 @@
+{
+  "entity": "eternal_starlight:lonestar_skeleton",
+  "name_color": "#B8C4E0",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.hunters_lonestar_skeleton",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:bone",
+      "count": 1
+    },
+    {
+      "id": "eternal_starlight:deepsilver_nugget",
+      "count": 1
+    }
+  ]
+}
