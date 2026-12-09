@@ -1,0 +1,42 @@
+{
+  "name": "ATM10 Expanded Corrosion Ward (PROPOSED, claude-lead211-enchanting)",
+  "note": "Proposal for the lead. Data-only OpenLoader pack, both sides. Verified offline against all four Integrated.211 pairs by build.py; no Mixin, no compiled JAR, no saved-data schema. Shares the Netherite Helmet with the packaged Radiation Attenuation and is compatible with the proposed Shock Ward.",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead211-enchanting-corrosion-ward": {
+      "requires": {
+        "openloader": "21.1.5",
+        "apothic_enchanting": "1.6.4"
+      },
+      "depends_on": [
+        "enchantment-source-progression"
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-enchanting-corrosion-ward/pack/data/atmxcorrosionward/advancement/recipes/equipment/corrosion_ward_book.json",
+          "destination": "config/openloader/packs/atmx_corrosion_ward/data/atmxcorrosionward/advancement/recipes/equipment/corrosion_ward_book.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-enchanting-corrosion-ward/pack/data/atmxcorrosionward/enchantment/corrosion_ward.json",
+          "destination": "config/openloader/packs/atmx_corrosion_ward/data/atmxcorrosionward/enchantment/corrosion_ward.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-enchanting-corrosion-ward/pack/data/atmxcorrosionward/recipe/corrosion_ward_book.json",
+          "destination": "config/openloader/packs/atmx_corrosion_ward/data/atmxcorrosionward/recipe/corrosion_ward_book.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-enchanting-corrosion-ward/pack/data/atmxcorrosionward/tags/damage_type/warded_corrosion.json",
+          "destination": "config/openloader/packs/atmx_corrosion_ward/data/atmxcorrosionward/tags/damage_type/warded_corrosion.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-enchanting-corrosion-ward/pack/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_corrosion_ward/pack.mcmeta"
+        }
+      ]
+    }
+  }
+}

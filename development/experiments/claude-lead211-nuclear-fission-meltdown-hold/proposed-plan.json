@@ -1,0 +1,23 @@
+{
+  "name": "ATM10 Expanded Fission Meltdown Hold",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "fission-meltdown-hold": {
+      "requires": {
+        "mekanismgenerators": "10.7.19"
+      },
+      "overlays": [
+        {
+          "source": "testing/claude-lead211-nuclear/config/Mekanism/generators.toml",
+          "destination": "config/Mekanism/generators.toml",
+          "sha256": "3fbc57abddeda37b6c767fb3a0959bd5f2faabc403eed2b3714f582e3d9fe16d",
+          "upstream_sha256": "8e732ae6ab7114f6b06ddd5b5ebca8f98c110637cfb581ebbe4f510f508c945a"
+        }
+      ]
+    }
+  }
+}

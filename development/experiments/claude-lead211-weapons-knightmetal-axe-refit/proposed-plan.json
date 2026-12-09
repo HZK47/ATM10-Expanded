@@ -1,0 +1,33 @@
+{
+  "name": "ATM10 Expanded Knightmetal Axe Refit",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead211-weapons-knightmetal-axe-refit": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "twilightforest": "4.8.3345",
+        "openloader": "21.1.5"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-weapons-knightmetal-axe-refit/config/openloader/packs/atmx_knightmetal_axe_refit/data/atmx_knightmetal_axe/recipe/refit_ironwood_axe.json",
+          "destination": "config/openloader/packs/atmx_knightmetal_axe_refit/data/atmx_knightmetal_axe/recipe/refit_ironwood_axe.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-weapons-knightmetal-axe-refit/config/openloader/packs/atmx_knightmetal_axe_refit/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_knightmetal_axe_refit/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-lead211-weapons-knightmetal-axe-refit/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/knightmetal_axe_refit.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/knightmetal_axe_refit.json"
+        }
+      ]
+    }
+  }
+}

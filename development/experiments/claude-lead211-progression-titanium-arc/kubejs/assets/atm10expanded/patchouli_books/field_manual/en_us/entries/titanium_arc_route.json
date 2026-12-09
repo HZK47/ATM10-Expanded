@@ -1,0 +1,22 @@
+{
+  "name": "Titanium by Arc and Frost",
+  "icon": "modern_industrialization:titanium_ingot",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Two ways to titanium",
+      "text": "Titanium must still be melted and then cooled. Modern Industrialization uses the Electric Blast Furnace, then a Vacuum Freezer or Heat Exchanger. A second route runs through Immersive Engineering and PneumaticCraft. Use whichever factory you have already built."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arc Furnace melt",
+      "text": "Put Raw Titanium in a powered Arc Furnace with one Coke Dust as the additive. Each one makes a Titanium Hot Ingot and Slag in 400 ticks for 409,600 RF, and wears the electrodes. The Blast Furnace acid route still gives four hot ingots for three Raw Titanium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Heat Frame quench",
+      "text": "Store hot ingots in a chest with a Heat Frame on it. Below 0 °C (273 K) the frame cools one at a time into Titanium Ingots, and each one warms the frame. Keep it cold with ice, a Heat Sink or a Vortex Tube. There is no bonus output. Hot ingots from either furnace work."
+    }
+  ]
+}

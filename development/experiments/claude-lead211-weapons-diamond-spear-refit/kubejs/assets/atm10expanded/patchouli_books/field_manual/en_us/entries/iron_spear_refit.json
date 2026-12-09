@@ -1,0 +1,16 @@
+{
+  "name": "Iron Spear Refit",
+  "icon": "minecraft:diamond_spear",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make an Iron Spear from one iron ingot and two sticks. To keep its enchantments and wear, refit it at the Smithing Table. Put a Steel Mechanical Component from Immersive Engineering on the left, your Iron Spear in the middle and one Diamond on the right. The table consumes all three. A fresh Diamond Spear still has its usual recipe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reach and Charge",
+      "text": "The Diamond Spear hits harder per jab and lasts much longer than the Iron Spear. It works like any other spear, with the same reach, charge attack and Lunge enchantment. Upgrading it to Netherite still needs the usual upgrade template."
+    }
+  ]
+}

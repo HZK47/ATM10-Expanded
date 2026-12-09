@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goety:acid",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:acid",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:acid",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:etching_acid",
+      "required": false
+    },
+    {
+      "id": "tfmg:acid",
+      "required": false
+    }
+  ]
+}

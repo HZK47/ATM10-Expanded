@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.oritechlaserclaims.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "LaserArmClaimMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

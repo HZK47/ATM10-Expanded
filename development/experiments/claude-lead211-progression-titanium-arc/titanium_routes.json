@@ -1,0 +1,36 @@
+{
+  "scope": "PROG-01 route model for finished titanium in Integrated.211. Titanium gates the Modern Industrialization highly advanced tier: titanium rotors, gears, tanks and casings for the Plasma Turbine, Large Diesel Generator, Quantum Tank and highly advanced hatches and hull. Before this component, every finished titanium ingot below the NuclearCraft target chamber came from the Modern Industrialization Electric Blast Furnace at 128 EU/t (kanthal coils), then a Vacuum Freezer or Heat Exchanger. Recipe IDs are read from the pinned jars and the component's own overlay. Reachability only: rates and play time are unwitnessed.",
+  "scenarios": [
+    {
+      "scenario": "titanium_parallel_routes",
+      "assumptions": [
+        {"id": "first_industrial_fe", "note": "Handoff from the S05-01 early graph: Heat Generator, Starter Furnator or Alternator FE."},
+        {"id": "raw_titanium_source", "note": "Modern Industrialization Titanium Ore, or the paid Mystical Agriculture route atm10expanded:titanium_essence (8 essence to 1 Raw Titanium)."},
+        {"id": "coal_supply", "note": "Vanilla coal ore or charcoal for coke."},
+        {"id": "minecraft:chest", "note": "Early graph node."},
+        {"id": "ie_steel_works", "note": "Immersive Engineering Coke Oven, Blast Furnace steel, Crusher, Squeezer and Bottling Machine, with their native recipes immersiveengineering:cokeoven/coke, crusher/coke, squeezer/graphite_dust and bottling/graphite_electrode."},
+        {"id": "pnc_compressed_iron", "note": "PneumaticCraft compressed iron, for pneumaticcraft:heat_frame (Furnace plus compressed iron)."},
+        {"id": "cold_source", "note": "Ice, packed ice, a Heat Sink in a cold place, or a powered Vortex Tube that keeps the Heat Frame below 273 K."},
+        {"id": "mi_kanthal_blast_furnace", "note": "Modern Industrialization Electric Blast Furnace with coils that allow 128 EU/t."},
+        {"id": "manganese_sulfuric_solution", "note": "Modern Industrialization chemistry for modern_industrialization:materials/blast_furnace/titanium_from_raw."},
+        {"id": "mi_hot_ingot_cooling", "note": "Modern Industrialization Vacuum Freezer, or Heat Exchanger with cryofluid."}
+      ],
+      "targets": [
+        "modern_industrialization:titanium_hot_ingot",
+        "modern_industrialization:titanium_ingot",
+        "mi_highly_advanced_titanium_parts"
+      ],
+      "routes": [
+        {"id": "ie_coke_dust", "requires": ["ie_steel_works", "coal_supply"], "grants": "coke_dust", "note": "immersiveengineering:cokeoven/coke, then immersiveengineering:crusher/coke. Modern Industrialization and TFMG coke dust also satisfy c:dusts/coal_coke."},
+        {"id": "ie_graphite_electrode", "requires": ["ie_steel_works", "coke_dust"], "grants": "immersiveengineering:graphite_electrode", "note": "immersiveengineering:squeezer/graphite_dust (8 coke dust), then immersiveengineering:bottling/graphite_electrode with a rod mold and creosote."},
+        {"id": "ie_arc_furnace_online", "requires": ["ie_steel_works", "immersiveengineering:graphite_electrode", "first_industrial_fe"], "grants": "ie_arc_furnace", "note": "Native Immersive Engineering Arc Furnace multiblock with three electrodes and about 1,024 RF/t for this recipe."},
+        {"id": "arc_melt_raw_titanium", "requires": ["ie_arc_furnace", "raw_titanium_source", "coke_dust"], "grants": "modern_industrialization:titanium_hot_ingot", "note": "NEW atmx_titanium_arc_route:arc_furnace/titanium_hot_ingot_from_raw. One Raw Titanium and one coke dust give one hot ingot and slag. 400 ticks, 409,600 RF."},
+        {"id": "mi_blast_raw_titanium", "requires": ["mi_kanthal_blast_furnace", "raw_titanium_source", "manganese_sulfuric_solution"], "grants": "modern_industrialization:titanium_hot_ingot", "note": "Native modern_industrialization:materials/blast_furnace/titanium_from_raw: three Raw Titanium give four hot ingots."},
+        {"id": "pnc_heat_frame", "requires": ["pnc_compressed_iron"], "grants": "pneumaticcraft:heat_frame", "note": "Native pneumaticcraft:heat_frame."},
+        {"id": "heat_frame_quench", "requires": ["modern_industrialization:titanium_hot_ingot", "pneumaticcraft:heat_frame", "cold_source", "minecraft:chest"], "grants": "modern_industrialization:titanium_ingot", "note": "NEW atmx_titanium_arc_route:heat_frame_cooling/titanium_hot_ingot. One hot ingot gives one ingot. No bonus output."},
+        {"id": "mi_freezer_quench", "requires": ["modern_industrialization:titanium_hot_ingot", "mi_hot_ingot_cooling"], "grants": "modern_industrialization:titanium_ingot", "note": "Native modern_industrialization:materials/titanium/vacuum_freezer/hot_ingot or heat_exchanger/hot_ingot."},
+        {"id": "mi_titanium_parts", "requires": ["modern_industrialization:titanium_ingot"], "grants": "mi_highly_advanced_titanium_parts", "note": "Native Modern Industrialization titanium plate, rotor, gear and tank recipes. The highly advanced machines still need their other native inputs."}
+      ]
+    }
+  ]
+}

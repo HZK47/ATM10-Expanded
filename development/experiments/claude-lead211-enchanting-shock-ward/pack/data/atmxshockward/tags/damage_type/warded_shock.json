@@ -1,0 +1,50 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:is_lightning",
+    {
+      "id": "iceandfire:dragon_lightning",
+      "required": false
+    },
+    {
+      "id": "goety:lightning",
+      "required": false
+    },
+    {
+      "id": "goety:shock",
+      "required": false
+    },
+    {
+      "id": "goety:direct_shock",
+      "required": false
+    },
+    {
+      "id": "goety:indirect_shock",
+      "required": false
+    },
+    {
+      "id": "aether:thunder_crystal",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:electric_shock",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wire_shock",
+      "required": false
+    },
+    {
+      "id": "railcraft:electric",
+      "required": false
+    },
+    {
+      "id": "railcraft:track_electric",
+      "required": false
+    },
+    {
+      "id": "createaddition:tesla_coil",
+      "required": false
+    }
+  ]
+}

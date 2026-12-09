@@ -1,0 +1,64 @@
+{
+  chapter.6BC4F9754DCE71B3.title: "Integrated.214 Guides"
+  chapter.6BC4F9754DCE71B3.chapter_subtitle: ["Optional guides to the Knightmetal Axe refit, Shock Ward, the CraftOS stress monitor and the boss Masher guards."]
+  quest.5928276FB5CC5031.title: "Refit an Ironwood Axe"
+  quest.5928276FB5CC5031.quest_subtitle: "Smithing Table upgrade"
+  quest.5928276FB5CC5031.quest_desc: [
+    "At a Smithing Table, put an Armor Shard Cluster in the template slot, your Ironwood Axe in the base slot and one Knightmetal Loop in the addition slot. All three are consumed and you receive a Knightmetal Axe."
+    "The refit costs five Knightmetal ingot-equivalents plus the donor axe, two more than crafting a fresh axe. You pay that premium to keep the donor's existing work. Nine Armor Shards make a cluster, and four Knightmetal Ingots make a Loop."
+  ]
+  task.198C6C1F3315929E.title: "Have an Ironwood Axe"
+  task.2A362B43B143D4DF.title: "Have an Armor Shard Cluster"
+  task.535548583D9E2B46.title: "Have a Knightmetal Loop"
+  quest.0876DECB99C00117.title: "Hold the Knightmetal Axe"
+  quest.0876DECB99C00117.quest_subtitle: "Mid-tier heavy weapon"
+  quest.0876DECB99C00117.quest_desc: [
+    "Take the finished axe from the Smithing Table. The ordinary Knightmetal Axe craft and the Loop's other uses are unchanged."
+  ]
+  task.3AE4CDAC38B6A1E2.title: "Have a Knightmetal Axe"
+  quest.0C5EA269351A5A1B.title: "Craft a Shock Ward Book"
+  quest.0C5EA269351A5A1B.quest_subtitle: "Energy protection for Netherite Leggings"
+  quest.0C5EA269351A5A1B.quest_desc: [
+    "Craft the book from one Book, one Trident, two Lightning Rods and one Netherite Scrap. Put the rods above and below the book, the Trident on the left and the Scrap on the right. All five items are consumed."
+    "Tridents drop from Drowned equipment. Any Trident matches, including an enchanted one, so use a spare."
+  ]
+  task.6FE6FD8431D2FBBA.title: "Have a Trident"
+  task.42F7DA8EB53B83D9.title: "Have two Lightning Rods"
+  task.0D464734B6BB0A58.title: "Have a Netherite Scrap"
+  quest.0E2324B54793BBE0.title: "Ward Your Leggings"
+  quest.0E2324B54793BBE0.quest_subtitle: "Shock Ward I"
+  quest.0E2324B54793BBE0.quest_desc: [
+    "Apply the book to Netherite Leggings in an Iron Anvil or better and pay the XP quote. Rank I is the only rank. Protection, Blast Protection, Mending and Unbreaking stay compatible."
+    "Worn on the legs, it adds protection against lightning and other warded shock damage. Tick the checkmark once the leggings carry it."
+  ]
+  task.018291D8110118C1.title: "Have Netherite Leggings"
+  task.31DDDEA794159296.title: "Shock Ward I applied"
+  quest.4C558E707BA1D318.title: "Attach a Stressometer to a Computer"
+  quest.4C558E707BA1D318.quest_subtitle: "CraftOS monitor"
+  quest.4C558E707BA1D318.quest_desc: [
+    "Place a Computer next to a Create Stressometer on your kinetic network. A Speedometer is optional. Attach at most one of each, using a Wired Modem if they are not adjacent."
+  ]
+  task.7E4E2EDA5FE3F795.title: "Have a Stressometer"
+  task.62A372B7AE47B326.title: "Gauge attached to a computer"
+  quest.267E2C4041B7FCB8.title: "Run the Stress Monitor"
+  quest.267E2C4041B7FCB8.quest_subtitle: "atmx_create_stress"
+  quest.267E2C4041B7FCB8.quest_desc: [
+    "Run atmx_create_stress back 90 on the computer. It prints the stress and speed readout, raises a redstone signal on its back side at 90% load and drops it at 85%. Use none instead of a side to read without an alarm."
+    "It only reads Create. An unreadable gauge turns the alarm on, and Ctrl+T drops it. Tick the checkmark once it runs."
+  ]
+  task.7C30A0B8D4CF6277.title: "Monitor running"
+  quest.7622ADFDCB5BED0C.title: "Bosses Cannot Be Swabbed"
+  quest.7622ADFDCB5BED0C.quest_subtitle: "Mob Masher guard"
+  quest.7622ADFDCB5BED0C.quest_desc: [
+    "Bosses in the common boss tag can no longer be swabbed with a Mob Swab or spawned from an Entity Spawner, and earlier swabs of them are refused too. That keeps a Mob Masher with Looting from reproducing boss drops without a fight."
+    "Ordinary mobs are unchanged. Tick the checkmark once you have read this."
+  ]
+  task.48E85D917892F76E.title: "Understood"
+  quest.2007C4777705DB88.title: "Bosses Cannot Be Duplicated"
+  quest.2007C4777705DB88.quest_subtitle: "Industrial Foregoing guard"
+  quest.2007C4777705DB88.quest_desc: [
+    "The Mob Imprisonment Tool already refuses bosses. The Mob Duplicator now also refuses any stored boss, even one that reached a tool by another route."
+    "Ordinary mobs are unchanged. Tick the checkmark once you have read this."
+  ]
+  task.349418A01AE917A4.title: "Understood"
+}

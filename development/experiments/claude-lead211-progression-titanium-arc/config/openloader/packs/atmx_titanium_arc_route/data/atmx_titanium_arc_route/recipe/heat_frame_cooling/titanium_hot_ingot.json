@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "pneumaticcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "pneumaticcraft:heat_frame_cooling",
+  "bonusLimit": 0.0,
+  "bonusMultiplier": 0.0,
+  "input": {
+    "item": "modern_industrialization:titanium_hot_ingot"
+  },
+  "output": {
+    "count": 1,
+    "id": "modern_industrialization:titanium_ingot"
+  },
+  "temperature": 273
+}

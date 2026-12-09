@@ -1,0 +1,111 @@
+{
+  filename: "atmx_lead211_integrated_214_guides"
+  group: "7151F58F79E0DD2D"
+  id: "6BC4F9754DCE71B3"
+  icon: { id: "twilightforest:knightmetal_axe" }
+  order_index: 203
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "7BB47996C9416BCE", linked_quest: "607D592CE102C82E", x: 0.0d, y: 0.0d }
+    { id: "779DEB4E96B89B70", linked_quest: "074EC1E636CD6605", x: 0.0d, y: 3.0d }
+    { id: "59CF51F40473FEA6", linked_quest: "48BE7DAC5082044D", x: 0.0d, y: 6.0d }
+    { id: "42799C70031B7211", linked_quest: "39E822440E7D2E04", x: 0.0d, y: 9.0d }
+    { id: "64F5260C392F3D30", linked_quest: "15551AC6C68E12E0", x: 0.0d, y: 12.0d }
+  ]
+  quests: [
+    {
+      id: "5928276FB5CC5031"
+      icon: { id: "twilightforest:knightmetal_ring" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["607D592CE102C82E"]
+      tasks: [
+        { id: "198C6C1F3315929E", type: "item", item: { id: "twilightforest:ironwood_axe" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "2A362B43B143D4DF", type: "item", item: { id: "twilightforest:armor_shard_cluster" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "535548583D9E2B46", type: "item", item: { id: "twilightforest:knightmetal_ring" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "0876DECB99C00117"
+      icon: { id: "twilightforest:knightmetal_axe" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["5928276FB5CC5031"]
+      tasks: [
+        { id: "3AE4CDAC38B6A1E2", type: "item", item: { id: "twilightforest:knightmetal_axe" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "0C5EA269351A5A1B"
+      icon: { id: "minecraft:lightning_rod" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["074EC1E636CD6605"]
+      tasks: [
+        { id: "6FE6FD8431D2FBBA", type: "item", item: { id: "minecraft:trident" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "42F7DA8EB53B83D9", type: "item", item: { id: "minecraft:lightning_rod" }, count: 2L, consume_items: false, only_from_crafting: false }
+        { id: "0D464734B6BB0A58", type: "item", item: { id: "minecraft:netherite_scrap" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "0E2324B54793BBE0"
+      icon: { id: "minecraft:netherite_leggings" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["0C5EA269351A5A1B"]
+      tasks: [
+        { id: "018291D8110118C1", type: "item", item: { id: "minecraft:netherite_leggings" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "31DDDEA794159296", type: "checkmark" }
+      ]
+    }
+    {
+      id: "4C558E707BA1D318"
+      icon: { id: "create:stressometer" }
+      x: 3.0d
+      y: 6.0d
+      optional: true
+      dependencies: ["48BE7DAC5082044D"]
+      tasks: [
+        { id: "7E4E2EDA5FE3F795", type: "item", item: { id: "create:stressometer" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "62A372B7AE47B326", type: "checkmark" }
+      ]
+    }
+    {
+      id: "267E2C4041B7FCB8"
+      icon: { id: "computercraft:computer_normal" }
+      x: 6.0d
+      y: 6.0d
+      optional: true
+      dependencies: ["4C558E707BA1D318"]
+      tasks: [
+        { id: "7C30A0B8D4CF6277", type: "checkmark" }
+      ]
+    }
+    {
+      id: "7622ADFDCB5BED0C"
+      icon: { id: "mob_grinding_utils:entity_spawner" }
+      x: 3.0d
+      y: 9.0d
+      optional: true
+      dependencies: ["39E822440E7D2E04"]
+      tasks: [
+        { id: "48E85D917892F76E", type: "checkmark" }
+      ]
+    }
+    {
+      id: "2007C4777705DB88"
+      icon: { id: "industrialforegoing:mob_duplicator" }
+      x: 3.0d
+      y: 12.0d
+      optional: true
+      dependencies: ["15551AC6C68E12E0"]
+      tasks: [
+        { id: "349418A01AE917A4", type: "checkmark" }
+      ]
+    }
+  ]
+}

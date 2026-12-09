@@ -1,0 +1,22 @@
+{
+  "name": "Watch Create Stress from CraftOS",
+  "icon": "create:stressometer",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Attach the Gauges",
+      "text": "Place a Computer next to a Create Stressometer on your kinetic network. A Speedometer is optional. Attach at most one of each. Use a Wired Modem if they are not adjacent. Create supplies the peripherals, so no claim or grant is needed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Run the Monitor",
+      "text": "$(thing)atmx_create_stress back 90$() prints stress, capacity and speed once per second when they change. It raises a redstone signal on the back side at 90% load and drops it at 85%. Use $(thing)none$() to read without an alarm. The warning level can be 50 to 100."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Safe Defaults",
+      "text": "The program only reads Create and never changes the network. If the gauge cannot be read or is detached, the alarm turns on. Hold Ctrl+T to stop it, which drops the alarm. Wire the signal to a lamp or a speaker and keep your own shutoff, because the alarm only warns."
+    }
+  ]
+}

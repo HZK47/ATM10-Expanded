@@ -1,0 +1,26 @@
+{
+  "name": "ATM10 Expanded Allthemodium mace socket tiers (lead211 defense lane, proposed)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "atm-mace-socket-tiers": {
+      "depends_on": [
+        "apotheosis-socket-progression"
+      ],
+      "requires": {
+        "apotheosis": "8.9.0",
+        "allthemodium": "3.2.1",
+        "kubejs": "2101.7.2-build.381"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-defense-mace-sockets/kubejs",
+          "destination": "kubejs"
+        }
+      ]
+    }
+  }
+}

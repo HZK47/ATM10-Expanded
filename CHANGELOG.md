@@ -1,5 +1,13 @@
 # Source checkpoints
 
+## Integrated.214
+
+- Adds paid smithing refits from Ironwood to Knightmetal Axe and from Iron to Diamond Spear that keep enchantments and sockets.
+- Adds Shock Ward and Corrosion Ward protection enchantments and enrolls the Allthemodium, Vibranium and Unobtainium maces in socket tiers 4, 6 and 8.
+- Applies the FTB claim rule to the Oritech Laser Arm, disables Mekanism fission meltdowns and keeps Industrial Foregoing from duplicating bosses.
+- Holds the free Iron Furnaces Amethyst Shard fuel loop and adds a read-only CraftOS Create stress monitor.
+- Adds an optional Arc Furnace and Heat Frame titanium route, a 5% Moon village Black Eye route and a guide chapter.
+
 ## Integrated.213
 
 - Adds optional guide chapters for Plague weapon routes, Goety Arcane Brews and the closed free chunk loaders.

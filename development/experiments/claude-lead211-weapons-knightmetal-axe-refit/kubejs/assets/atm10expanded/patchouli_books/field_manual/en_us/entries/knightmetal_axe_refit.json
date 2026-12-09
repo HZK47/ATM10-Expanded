@@ -1,0 +1,17 @@
+{
+  "name": "Knightmetal Axe Refit",
+  "icon": "twilightforest:knightmetal_axe",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Forge a Knightmetal Loop",
+      "text": "Goblin Knights and Helmet Crabs in the Twilight Forest can drop Armor Shards. Nine shards make an Armor Shard Cluster, and a smelted cluster gives one Knightmetal Ingot. Arrange four ingots in a ring to craft a Knightmetal Loop."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Refit your Ironwood Axe",
+      "text": "At a Smithing Table, put a cluster in the template slot, an Ironwood Axe in the middle and the Loop in the last slot. The table consumes all three. Your axe keeps its wear and enchantments. This costs more Knightmetal than a fresh axe, which still has its usual recipe. The Knightmetal Axe deals extra damage to targets with no armor."
+    }
+  ]
+}

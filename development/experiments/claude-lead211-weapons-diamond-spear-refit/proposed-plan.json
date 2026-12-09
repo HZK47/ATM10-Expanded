@@ -1,0 +1,39 @@
+{
+  "name": "ATM10 Expanded Iron Spear Refit",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead211-weapons-diamond-spear-refit": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "immersiveengineering": "12.4.2-194",
+        "openloader": "21.1.5"
+      },
+      "requires_inherited_publishers": {
+        "spears": {
+          "version": "1.8.1",
+          "sha256": "10dddc3060b15b2e5fdb7a068cb6b16b7e3a054573fc04f41722505af3438002"
+        }
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-weapons-diamond-spear-refit/config/openloader/packs/atmx_spear_refit/data/atmx_spear_refit/recipe/refit_iron_spear.json",
+          "destination": "config/openloader/packs/atmx_spear_refit/data/atmx_spear_refit/recipe/refit_iron_spear.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-weapons-diamond-spear-refit/config/openloader/packs/atmx_spear_refit/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_spear_refit/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-lead211-weapons-diamond-spear-refit/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/iron_spear_refit.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/iron_spear_refit.json"
+        }
+      ]
+    }
+  }
+}

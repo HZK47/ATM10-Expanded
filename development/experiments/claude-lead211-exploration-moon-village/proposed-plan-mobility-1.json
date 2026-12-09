@@ -1,0 +1,117 @@
+{
+  "name": "ATM10 Expanded Moon village Black Eye route (proposed, 211-mobility-1)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-211-mobility-1"
+  ],
+  "component_replacements": {
+    "end-progression": {
+      "previous_sha256": "75f58e160d76a69dbfc990a3785f0a4009209b80ebca81b85a41b194440b35ea",
+      "definition": {
+        "integrate_end_quests": true,
+        "requires": {
+          "betterstrongholds": "1.21.1-NeoForge-5.1.3",
+          "betterdeserttemples": "1.21.1-NeoForge-4.1.5",
+          "betterjungletemples": "1.21.1-NeoForge-3.1.2",
+          "betterfortresses": "1.21.1-NeoForge-3.1.5",
+          "betterendisland": "1.21.1-NeoForge-3.1.2",
+          "nullscape": "1.2.14",
+          "aether": "1.5.10",
+          "ftbquests": "2101.1.38",
+          "ftbquestslangsplitter": "1.0.7",
+          "oritech": "1.2.13",
+          "waystones": "21.1.46",
+          "openloader": "21.1.5",
+          "twilightforest": "4.8.3345",
+          "undergarden": "0.9.6",
+          "deeperdarker": "1.4.1",
+          "ad_astra": "1.16.26"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxendaccess",
+            "version": "0.1.0",
+            "path": "testing/end-access-gate-build/atmx-end-access-0.1.0.jar",
+            "sha256": "6afb2425a6a06c39fe9ae16082e44772bde778999cb701ace5ec75f6265130a3"
+          }
+        ],
+        "publishers": [
+          {
+            "lock": "development/experiments/end-progression/publisher-locks/endrem.json",
+            "filename": "endrem-neoforge-1.21.1-6.3.0.jar"
+          },
+          {
+            "lock": "development/experiments/end-progression/publisher-locks/endrem_additions.json",
+            "filename": "endrem_additions-neoforge-1.2.0.jar"
+          }
+        ],
+        "overlays": [
+          {
+            "source": "development/experiments/end-progression/config/betterstrongholds-neoforge-1_21.toml",
+            "destination": "config/betterstrongholds-neoforge-1_21.toml"
+          },
+          {
+            "source": "development/experiments/end-progression/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/nether_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/nether_eye.json"
+          },
+          {
+            "source": "development/experiments/end-progression/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/old_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/old_eye.json"
+          },
+          {
+            "source": "development/experiments/end-progression/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/rogue_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/end_progression/rogue_eye.json"
+          },
+          {
+            "source": "development/experiments/end-progression/config/openloader/packs/atmx_end_exploration/pack.mcmeta",
+            "destination": "config/openloader/packs/atmx_end_exploration/pack.mcmeta"
+          },
+          {
+            "source": "testing/end-progression-quest-assets/root.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/endrem/advancement/main/root.json",
+            "sha256": "bf9cddad5f31059717355d72811c0172b6fbc990567d8c9e26af3d36b3ed5db6"
+          },
+          {
+            "source": "testing/exploration-loot-integrated208-build/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/mars_temple_old_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/mars_temple_old_eye.json",
+            "sha256": "92831d3d2f5d9f726e3abce3c7c7fb1b23109dc0bc515c85cc5e77ac091b01da"
+          },
+          {
+            "source": "testing/exploration-loot-integrated208-build/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/moon_dungeon_cold_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/moon_dungeon_cold_eye.json",
+            "sha256": "77c90bfb1849572b311aed73e6a95031755d5dabbe1d6a2900f25a6e3f4fdb49"
+          },
+          {
+            "source": "testing/exploration-loot-integrated208-build/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/otherside_ancient_temple_sculk_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/otherside_ancient_temple_sculk_eye.json",
+            "sha256": "0c4e00d837319da4f0c831f8e8dd5f3dc1616f8b7302dee886e675e7f2871afb"
+          },
+          {
+            "source": "testing/exploration-loot-integrated208-build/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/twilight_lich_tower_magical_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/twilight_lich_tower_magical_eye.json",
+            "sha256": "7d4a4d62258c829254790455cfc0a78449ec79627b72a5d68279d78b77afd971"
+          },
+          {
+            "source": "testing/exploration-loot-integrated208-build/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/undergarden_catacombs_undead_soul.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/undergarden_catacombs_undead_soul.json",
+            "sha256": "c6b0780e6385bd45fc687b57bf916c8d55a8742034c76579d4a2bc5d166fdc11"
+          },
+          {
+            "source": "testing/claude-lead211-exploration/overlay/config/openloader/packs/atmx_end_exploration/data/neoforge/loot_modifiers/global_loot_modifiers.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/neoforge/loot_modifiers/global_loot_modifiers.json",
+            "sha256": "b4589b891e08be91a3c8d58ddc7df48a4a0a7d7867e9c99739759338419895d9"
+          },
+          {
+            "source": "testing/claude-lead211-exploration/overlay/config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/moon_village_black_eye.json",
+            "destination": "config/openloader/packs/atmx_end_exploration/data/atm10expanded/loot_modifiers/dimensional_eye_routes/moon_village_black_eye.json",
+            "sha256": "a40de7ec136669e012aae05a0568b9d638095a282e6649525fbb8297255719de"
+          }
+        ]
+      }
+    }
+  }
+}
