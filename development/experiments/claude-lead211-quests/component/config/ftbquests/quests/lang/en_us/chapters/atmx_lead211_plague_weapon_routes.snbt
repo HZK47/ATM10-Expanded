@@ -1,0 +1,42 @@
+{
+  chapter.5A6CCAEDE110845A.title: "Plague Bringer Weapon Routes"
+  chapter.5A6CCAEDE110845A.chapter_subtitle: ["Optional guide to the Seeker Bow, Wyvern Bow and Cataclysm Laser Gatling delivery rules."]
+  quest.56495CBE04246158.title: "Refit a Plague Seeker Bow"
+  quest.56495CBE04246158.quest_subtitle: "Twilight Forest Seeker Bow"
+  quest.56495CBE04246158.quest_desc: [
+    "Take the native Seeker Bow from a Snow Queen, or refit your Triple Bow at a Smithing Table with an Ice Bomb and Alpha Yeti Fur. Then apply Plague Bringer through the normal supported bow enchanting path."
+    "Triple, Ice and Ender bows keep their previous Plague behavior. Tick the checkmark once the Seeker Bow carries Plague Bringer."
+  ]
+  task.13EF42B391DB9640.title: "Have a Seeker Bow"
+  task.64070D6CCF57913F.title: "Plague Bringer applied"
+  quest.6E339BFFDDC111F1.title: "Draw Fully, Then Fire"
+  quest.6E339BFFDDC111F1.quest_subtitle: "One use per eligible arrow"
+  quest.6E339BFFDDC111F1.quest_desc: [
+    "Hold the bow in the main hand and draw it for at least 20 ticks, then fire a regular arrow from your inventory or the offhand ammunition slot. The first accepted direct hit from that arrow can use Plague Bringer once."
+    "Short draws, offhand weapon releases, unpaid Infinity arrows, tipped or spectral arrows and fake players do not qualify. An arrow that is unloaded loses its eligibility, and reconnecting does not transfer it. Tick the checkmark when you have fired one."
+  ]
+  task.169BF48452C75FC9.title: "Fire a fully drawn arrow"
+  quest.3F48B088370D0D1E.title: "Plague on a Wyvern Bow"
+  quest.3F48B088370D0D1E.quest_subtitle: "Draconic Evolution Wyvern Bow"
+  quest.3F48B088370D0D1E.quest_desc: [
+    "Apply a legitimately obtained Plague Bringer book to a Wyvern Bow at a suitable anvil. Supply arrows and charge the bow normally."
+    "Other bow tiers keep their current rules. Tick the checkmark when the book is on the bow."
+  ]
+  task.50E238382BE4CA0D.title: "Have a Wyvern Bow"
+  task.2FA1081B043C0C50.title: "Plague Bringer applied"
+  quest.7FB3EF3E5AFCFD74.title: "Release It Yourself"
+  quest.7FB3EF3E5AFCFD74.quest_subtitle: "Pays the normal energy cost"
+  quest.7FB3EF3E5AFCFD74.quest_desc: [
+    "Hold the bow in the main hand, draw it to its current native charge time and release it yourself. The firing stack pays the ordinary energy cost, and the first accepted Wyvern Arrow hit that lowers a target's health can run Plague Bringer."
+    "An arrow that pierces several targets cannot repeat the effect. Early releases, auto-fire and arrows reloaded after a restart only do ordinary damage. Tick the checkmark after a charged shot."
+  ]
+  task.454EC626F12F3689.title: "Fire a fully charged shot"
+  quest.0B3B57C4D1919D10.title: "Lasers Do Not Borrow Plague"
+  quest.0B3B57C4D1919D10.quest_subtitle: "Cataclysm Laser Gatling"
+  quest.0B3B57C4D1919D10.quest_desc: [
+    "The Laser Gatling beam is owned by you and lands later. Switching to a Plague Bringer weapon after firing no longer lets that beam apply Plague Bringer."
+    "The beam's own hit, damage, fire and other enchantments are unchanged, and ordinary melee hits and the mace route keep their rules. Tick the checkmark once you have read this."
+  ]
+  task.3EADEBD8FE68BEA9.title: "Have a Laser Gatling"
+  task.3F67C3F24400D612.title: "Understood"
+}

@@ -1,0 +1,73 @@
+{
+  filename: "atmx_lead211_plague_weapon_routes"
+  group: "7151F58F79E0DD2D"
+  id: "5A6CCAEDE110845A"
+  icon: { id: "twilightforest:seeker_bow" }
+  order_index: 200
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "1AC7E7C986539B62", linked_quest: "7509E4093010EA4C", x: 0.0d, y: 0.0d }
+    { id: "531A8F5132326918", linked_quest: "0AE930BA037DC565", x: 0.0d, y: 3.0d }
+    { id: "764B2B4BD95DB0BC", linked_quest: "5EDB5A2D744CE415", x: 0.0d, y: 6.0d }
+  ]
+  quests: [
+    {
+      id: "56495CBE04246158"
+      icon: { id: "twilightforest:seeker_bow" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["7509E4093010EA4C"]
+      tasks: [
+        { id: "13EF42B391DB9640", type: "item", item: { id: "twilightforest:seeker_bow" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "64070D6CCF57913F", type: "checkmark" }
+      ]
+    }
+    {
+      id: "6E339BFFDDC111F1"
+      icon: { id: "minecraft:arrow" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["56495CBE04246158"]
+      tasks: [
+        { id: "169BF48452C75FC9", type: "checkmark" }
+      ]
+    }
+    {
+      id: "3F48B088370D0D1E"
+      icon: { id: "draconicevolution:wyvern_bow" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["0AE930BA037DC565"]
+      tasks: [
+        { id: "50E238382BE4CA0D", type: "item", item: { id: "draconicevolution:wyvern_bow" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "2FA1081B043C0C50", type: "checkmark" }
+      ]
+    }
+    {
+      id: "7FB3EF3E5AFCFD74"
+      icon: { id: "minecraft:spectral_arrow" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["3F48B088370D0D1E"]
+      tasks: [
+        { id: "454EC626F12F3689", type: "checkmark" }
+      ]
+    }
+    {
+      id: "0B3B57C4D1919D10"
+      icon: { id: "cataclysm:laser_gatling" }
+      x: 3.0d
+      y: 6.0d
+      optional: true
+      dependencies: ["5EDB5A2D744CE415"]
+      tasks: [
+        { id: "3EADEBD8FE68BEA9", type: "item", item: { id: "cataclysm:laser_gatling" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "3F67C3F24400D612", type: "checkmark" }
+      ]
+    }
+  ]
+}

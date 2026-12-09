@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.213
+
+- Adds optional guide chapters for Plague weapon routes, Goety Arcane Brews and the closed free chunk loaders.
+- Enables ModernFix faster GUI item rendering, adds the Eidolon Crucible Trailblazer Draught and aligns the Powah Hardened cell with its Domestic class rate.
+- Stops Mob Grinding Utils from swabbing or spawning bosses tagged #c:bosses.
+
 ## Integrated.212
 
 - Closes the remaining free native chunk-ticket providers: AE2 Spatial Anchor, Compact Machines chunkloader upgrade, Steve's Carts loader module, Ars Additions Arcane Permanence, NuclearCraft, four Goety block loaders, stationary Goety servants and PneumaticCraft drones and controllers. Saved tickets of validator-less controllers retire at startup.

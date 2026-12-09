@@ -1,0 +1,70 @@
+{
+  filename: "atmx_lead211_goety_arcane_brews"
+  group: "7151F58F79E0DD2D"
+  id: "6C0FF8AA11D83A64"
+  icon: { id: "ars_nouveau:magebloom" }
+  order_index: 201
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "2E55437028DBEEF9", linked_quest: "64D0E66CB4FBEC82", x: 0.0d, y: 0.0d }
+    { id: "03654860234274F9", linked_quest: "09D18512037386C1", x: 12.0d, y: 3.0d }
+  ]
+  quests: [
+    {
+      id: "17787F49BCE0C6A3"
+      icon: { id: "ars_nouveau:sourceberry_bush" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["64D0E66CB4FBEC82"]
+      tasks: [
+        { id: "17BEF7E0CD057261", type: "item", item: { id: "ars_nouveau:sourceberry_bush" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "12225D37D44679F8", type: "item", item: { id: "ars_nouveau:magebloom" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "28579EE638BE412B"
+      icon: { id: "goety:witch_cauldron" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["17787F49BCE0C6A3"]
+      tasks: [
+        { id: "13DD157BA8F21F33", type: "item", item: { id: "goety:witch_cauldron" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "2DA8D5DE11A4DE3B"
+      icon: { id: "ars_nouveau:sourceberry_bush" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["28579EE638BE412B"]
+      tasks: [
+        { id: "35DD374F72BA689D", type: "checkmark" }
+      ]
+    }
+    {
+      id: "5A91A4CFA630079E"
+      icon: { id: "ars_nouveau:magebloom" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["28579EE638BE412B"]
+      tasks: [
+        { id: "4B7A78F334506262", type: "checkmark" }
+      ]
+    }
+    {
+      id: "64EF7E39F7E293C9"
+      icon: { id: "minecraft:clock" }
+      x: 9.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["2DA8D5DE11A4DE3B", "5A91A4CFA630079E"]
+      tasks: [
+        { id: "0FAEE82BC7D78A47", type: "checkmark" }
+      ]
+    }
+  ]
+}

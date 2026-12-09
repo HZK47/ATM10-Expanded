@@ -1,0 +1,24 @@
+{
+  "name": "ATM10 Expanded GRID-03 domestic cell rate (proposed by lead211 grid lane)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "powah-domestic-cell-rate": {
+      "depends_on": [],
+      "requires": {
+        "powah": "6.2.10"
+      },
+      "overlays": [
+        {
+          "source": "testing/claude-lead211-grid/overlay/config/powah.json5",
+          "destination": "config/powah.json5",
+          "sha256": "7d34ba7c479d824b286333839f85c0a9e59f4344ee4bfc33dec1f64fd17c77a9",
+          "upstream_sha256": "86ce790be32ba88cbf25425886585a00c4b6be0278ee9cc37c936bcab0195dd3"
+        }
+      ]
+    }
+  }
+}

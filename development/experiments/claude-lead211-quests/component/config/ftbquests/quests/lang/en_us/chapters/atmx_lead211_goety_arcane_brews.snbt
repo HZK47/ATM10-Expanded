@@ -1,0 +1,39 @@
+{
+  chapter.6C0FF8AA11D83A64.title: "Goety Arcane Brews"
+  chapter.6C0FF8AA11D83A64.chapter_subtitle: ["Optional soul-powered Mana Regeneration and Spell Damage bottles from Ars Nouveau plants."]
+  quest.17787F49BCE0C6A3.title: "Gather Ars Plants"
+  quest.17787F49BCE0C6A3.quest_subtitle: "Sourceberry and Magebloom"
+  quest.17787F49BCE0C6A3.quest_desc: [
+    "Goety's Witch's Cauldron can brew with two Ars Nouveau plants. Sourceberry Bush gives Mana Regeneration and Magebloom gives Spell Damage."
+    "Collect at least one of each to try both recipes."
+  ]
+  task.17BEF7E0CD057261.title: "Have a Sourceberry Bush"
+  task.12225D37D44679F8.title: "Have a Magebloom"
+  quest.28579EE638BE412B.title: "Heat a Witch's Cauldron"
+  quest.28579EE638BE412B.quest_subtitle: "Goety brewing"
+  quest.28579EE638BE412B.quest_desc: [
+    "Use a heated Goety Witch's Cauldron (the Brew Cauldron). The recipes spend soul energy on top of the plant. The Ars Brewing Stand recipes are unchanged."
+  ]
+  task.13DD157BA8F21F33.title: "Have a Witch's Cauldron"
+  quest.2DA8D5DE11A4DE3B.title: "Brew Mana Regeneration"
+  quest.2DA8D5DE11A4DE3B.quest_subtitle: "Sourceberry Bush"
+  quest.2DA8D5DE11A4DE3B.quest_desc: [
+    "A Sourceberry Bush adds three minutes of Mana Regeneration for 25 extra souls and no extra capacity. Longer brews can reach eight minutes at level I."
+    "Tick the checkmark after you have bottled one."
+  ]
+  task.35DD374F72BA689D.title: "Bottle Mana Regeneration"
+  quest.5A91A4CFA630079E.title: "Brew Spell Damage"
+  quest.5A91A4CFA630079E.quest_subtitle: "Magebloom"
+  quest.5A91A4CFA630079E.quest_desc: [
+    "Magebloom adds 90 seconds of Spell Damage for 50 extra souls and two capacity."
+    "Tick the checkmark after you have bottled one."
+  ]
+  task.4B7A78F334506262.title: "Bottle Spell Damage"
+  quest.64EF7E39F7E293C9.title: "Know the Strength Limits"
+  quest.64EF7E39F7E293C9.quest_subtitle: "Level II and duration ceilings"
+  quest.64EF7E39F7E293C9.quest_desc: [
+    "These two effects stay within the Ars limits when bottled by Goety. Level I lasts up to 9,600 ticks and level II up to 3,600 ticks. One strength augment gives level II."
+    "Further augments can still strengthen other effects in a mixed bottle, and the Pylons potion filter keeps its usual limits."
+  ]
+  task.0FAEE82BC7D78A47.title: "Understood"
+}

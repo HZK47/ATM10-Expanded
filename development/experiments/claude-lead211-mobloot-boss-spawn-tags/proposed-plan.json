@@ -1,0 +1,32 @@
+{
+  "name": "ATM10 Expanded Boss Swab and Spawner Guard",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "boss-masher-spawn-guard": {
+      "requires": {
+        "mob_grinding_utils": "1.1.10+mc1.21.1"
+      },
+      "depends_on": [
+        "dimensional-bosses"
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_boss_masher_guard/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_swab.json",
+          "destination": "config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_swab.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_spawn.json",
+          "destination": "config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_spawn.json"
+        }
+      ]
+    }
+  }
+}

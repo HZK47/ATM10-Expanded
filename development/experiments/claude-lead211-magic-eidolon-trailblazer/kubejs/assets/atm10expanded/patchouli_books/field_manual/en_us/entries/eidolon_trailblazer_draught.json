@@ -1,0 +1,22 @@
+{
+  "name": "Trailblazer Draught",
+  "icon": "minecraft:potion",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Use the native Crucible",
+      "text": "Set an Eidolon Crucible over a lit Campfire. Fill it with one bucket of water and wait for the native boil. Use one standard drinkable Potion of Swiftness in the first phase."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Add the ash and stir twice",
+      "text": "At the next phase, add one Eidolon Enchanted Ash and use an empty hand to stir twice, allowing the normal gap between stirs. Add one standard Potion of Leaping in the last phase."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Collect and drink",
+      "text": "Pick up the one resulting Trailblazer Draught in the ordinary Crucible work area. It combines 55 seconds of Speed I and 45 seconds of Jump Boost I. Both effects are below the Pylons infusion threshold."
+    }
+  ]
+}

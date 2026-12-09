@@ -1,0 +1,73 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.213-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "5a4ab5adeb608adb467b2ac1aad92d109e8763e53b2050fd4247c5834b430818",
+        "ATM10-Expanded-Server.zip": "25d2ebdfed2780856f9d090b2f4eac44d69f2be059fd6fb38fd842f9373723b4"
+      },
+      "locked_server_jars": 815,
+      "shared_lock_sha256": "7edc4f98cf5ad579aa37f7a8b2346059f861c538d161350e858e6357eb0f8bd0"
+    },
+    "0.1.0-dev.integrated.213-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "da2e264f7c2d182fc471c9ec1176898414a3c65542c3fc7ec751ca25e8918a8c",
+        "ATM10-Expanded-Server.zip": "7abd079566cd97414a58b23d9346fbe6136d3c2e9ca91aac19a36bf0cdb7be79"
+      },
+      "locked_server_jars": 798,
+      "shared_lock_sha256": "70f1e5db435874f9000302912d61e78286e0217ac33374e06a7f8205f3ae1f57"
+    },
+    "0.1.0-dev.integrated.213-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "5b7a7e3780427adc7060aa04369e7dfcb06894e26d0f01e36f811d28a0497d0e",
+        "ATM10-Expanded-Server.zip": "d5cc406f5f7424643ad91929dbfe25aa477f77e76728a614c7407b86e30c1a89"
+      },
+      "locked_server_jars": 797,
+      "shared_lock_sha256": "1099fca5561685d7188b063e1c5e26ade491c2bff815f6b053e664bab128cc36"
+    },
+    "0.1.0-dev.integrated.213": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "48457dbb044b29eb885faf303da896e8b0decc6ca15a2020734dafe03c5f9f82",
+        "ATM10-Expanded-Server.zip": "9e140364e64ecd862dcaed742766a6d10816f72929263bfb4a99dce9b12a3fb9"
+      },
+      "locked_server_jars": 796,
+      "shared_lock_sha256": "d0187b052cb570dc34014525f13445ad5c5a4188bb31ef4308ae3ec7c545a742"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.213",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.212.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/claude-lead211-grid-domestic-cell/README.md": "216394a1f1d80081b8435bfe98bded32c52bc7128f0c22cd8fa5d9bd0cf83894",
+    "development/experiments/claude-lead211-grid-domestic-cell/build_overlay.py": "94e4aa1a68bd3043660a3124bf6156bd335593aa8ffaa4e4d274088292c6cc8e",
+    "development/experiments/claude-lead211-grid-domestic-cell/proposed-plan.json": "751bb376cca1c4f8541f503d0b27018c7d22c125e415fc6f60f5e19fa3299c99",
+    "development/experiments/claude-lead211-grid-domestic-cell/verify.py": "a65755f4afbf366aedcd4f6cf6b3b6e8fef9ec6eeb8b4d646a0cba07d561ccbd",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/README.md": "1f8cb2898735968fdbd7e38c9dd603f057653a4062064c37f99e88bb0b00bf8b",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/config/openloader/packs/atmx_eidolon_trailblazer/data/atmx_eidolon_trailblazer/recipe/trailblazer_draught.json": "5760f4b4440dafcfa02162805203c16a7beb061911d0a854ce9df1d97028fd64",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/config/openloader/packs/atmx_eidolon_trailblazer/pack.mcmeta": "09fefb915230b5c9df1c156c9928c947f6c452d82b1f4988e34dab56a388d46a",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/eidolon_trailblazer_draught.json": "95d28b66724370b8f68fce2b53a2c463a55cfbeea995264a26d89443e8a2eec7",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/proposed-plan.json": "5afc3f80593058e1361e61077a301de0337e1d2b755d3bb8b757987bdfa0bcaf",
+    "development/experiments/claude-lead211-magic-eidolon-trailblazer/verify.py": "a269ed9de013c4fac10d912cf23723caf89b87a98c8042aba01de0002b08acc1",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/README.md": "e2f68d3a9da0734c9112054292eac75e1b34763b26b299e060c552ee5d1190ec",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_spawn.json": "2d780c7e22bf8c8a97d4315943a7a34c0dac7a87ce2a73aa1682468a815e3d8b",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/data/mob_grinding_utils/tags/entity_type/no_swab.json": "2d780c7e22bf8c8a97d4315943a7a34c0dac7a87ce2a73aa1682468a815e3d8b",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/config/openloader/packs/atmx_boss_masher_guard/pack.mcmeta": "1a6552369de5b452b8377532309af770a863096d25a5785bbc9799f48f840421",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/proposed-plan.json": "d5f029f13921479776b37108284eefd124ace027486158fd80cbb170aedee9d3",
+    "development/experiments/claude-lead211-mobloot-boss-spawn-tags/verify.py": "c14a515443821e719281f5cdea9891c4b1bf996353a1e1dd8c0ddfa33fec87a7",
+    "development/experiments/claude-lead211-performance-modernfix-item-render/README.md": "cc4f7a4191fc5e498ed5d78151145fbfcf0c35a4636ca3bb70d84daf1ba44f2b",
+    "development/experiments/claude-lead211-performance-modernfix-item-render/config/modernfix-mixins.properties": "17c681e300de42caccaefe83b03610b70001dd7f960b1feb7bcff906279821c6",
+    "development/experiments/claude-lead211-performance-modernfix-item-render/proposed-plan.json": "5797c89082b7631c2fb14bed0dd3aeabae36f59dc2d38a6e7fad40ccd3aca29c",
+    "development/experiments/claude-lead211-performance-modernfix-item-render/verify.py": "648eebf3b53b659f71b59667269bf6d8744e51066e07b6c99c5855e04f7b2869",
+    "development/experiments/claude-lead211-quests/README.md": "d6a792b69a24c79aac09cf274525a3bcc25b2fa76e9361ce842edadb9b3483c1",
+    "development/experiments/claude-lead211-quests/build.py": "69e20bb0f65a8f1de2c42a6833a168dcae45061232d70ed2a0c587b67630abfa",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_free_chunk_loaders_closed.snbt": "a8229a29a6c59e7ade86c2ec127586b0e71921c4ba38c503706bae33b84bb416",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_goety_arcane_brews.snbt": "2b5eba13c343bb5f08f2be671a80a84fa054f8c899298b1af7788e028fc7d107",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_plague_weapon_routes.snbt": "5413892949c0ab9656bf4a4d0b7e7c17c0a811a9a01a1d87f3718300b216101f",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_free_chunk_loaders_closed.snbt": "5dbfac446303a75f98da5ccf2ae49b7eccc1c9926853e83931cfc0f13e5b071c",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_goety_arcane_brews.snbt": "d3e8d2eb044b43ba2911a45bcdf85b46bbc6a57286e016fc677bffbe264b3c63",
+    "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_plague_weapon_routes.snbt": "2576ec6892984aa9e8a947db0c165976dc3106b73356ffdda3709638bf3238b7",
+    "development/experiments/claude-lead211-quests/proposed-plan.json": "cafcd280c19a6f14ba39a0c7aefd4baac37f8f5ed0c32497afef17b33ffcd60a",
+    "development/experiments/claude-lead211-quests/verify.py": "9b600f3ae4508b2c4fc7603880b3599f2ccf455e9934fd31615241a1b5cd7805"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

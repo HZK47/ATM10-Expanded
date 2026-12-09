@@ -1,0 +1,20 @@
+{
+  "name": "ATM10 Expanded Client ModernFix Faster Item Rendering",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "modernfix-item-render": {
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-performance-modernfix-item-render/config/modernfix-mixins.properties",
+          "destination": "config/modernfix-mixins.properties",
+          "sha256": "17c681e300de42caccaefe83b03610b70001dd7f960b1feb7bcff906279821c6",
+          "upstream_sha256": "7ba37bcbc8fc3158038f83cdf34be14c71246602f45f4b80b8900b85ea11a859"
+        }
+      ]
+    }
+  }
+}

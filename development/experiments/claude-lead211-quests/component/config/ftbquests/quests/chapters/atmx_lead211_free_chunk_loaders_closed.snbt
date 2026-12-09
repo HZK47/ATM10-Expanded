@@ -1,0 +1,90 @@
+{
+  filename: "atmx_lead211_free_chunk_loaders_closed"
+  group: "7151F58F79E0DD2D"
+  id: "2B51AFB16A7C2FCF"
+  icon: { id: "mekanism:dimensional_stabilizer" }
+  order_index: 202
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "7E781381C63AA495", linked_quest: "4A361B5203F6604C", x: 12.0d, y: 0.0d }
+  ]
+  quests: [
+    {
+      id: "0436D710277CEF3C"
+      icon: { id: "ae2:spatial_anchor" }
+      x: 0.0d
+      y: 0.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "4B35286F3BCD9981", type: "checkmark" }
+      ]
+    }
+    {
+      id: "18A35A8D05315E65"
+      icon: { id: "minecraft:ender_chest" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "7B6FC9211F91C2AC", type: "checkmark" }
+      ]
+    }
+    {
+      id: "3CCC49D5B1131946"
+      icon: { id: "stevescarts:module_chunk_loader" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "3092B00D973DBD60", type: "checkmark" }
+      ]
+    }
+    {
+      id: "5038A59EF6F99EC6"
+      icon: { id: "minecraft:lodestone" }
+      x: 0.0d
+      y: 3.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "34C198AEF04F0419", type: "checkmark" }
+      ]
+    }
+    {
+      id: "2CF7B8E0CEB5A9DC"
+      icon: { id: "goety:arca" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "3B7375E0648CFBBF", type: "checkmark" }
+      ]
+    }
+    {
+      id: "15D7FB13130F7978"
+      icon: { id: "pneumaticcraft:chunkloader_upgrade" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "444B5F31CD01141C", type: "checkmark" }
+      ]
+    }
+    {
+      id: "2BC1D48010711902"
+      icon: { id: "mekanism:dimensional_stabilizer" }
+      x: 9.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["0436D710277CEF3C", "18A35A8D05315E65", "3CCC49D5B1131946", "5038A59EF6F99EC6", "2CF7B8E0CEB5A9DC", "15D7FB13130F7978"]
+      tasks: [
+        { id: "2B3FD5C8DECC396E", type: "checkmark" }
+      ]
+    }
+  ]
+}

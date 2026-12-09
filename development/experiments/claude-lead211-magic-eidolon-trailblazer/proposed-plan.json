@@ -1,0 +1,35 @@
+{
+  "name": "ATM10 Expanded Eidolon Trailblazer Draught",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "eidolon-trailblazer-draught": {
+      "depends_on": [
+        "eidolon-ritual-utility",
+        "field-manual"
+      ],
+      "requires": {
+        "curios": "9.5.1+1.21.1",
+        "openloader": "21.1.5",
+        "kubejs": "2101.7.2-build.381"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-magic-eidolon-trailblazer/config/openloader/packs/atmx_eidolon_trailblazer/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_eidolon_trailblazer/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-lead211-magic-eidolon-trailblazer/config/openloader/packs/atmx_eidolon_trailblazer/data/atmx_eidolon_trailblazer/recipe/trailblazer_draught.json",
+          "destination": "config/openloader/packs/atmx_eidolon_trailblazer/data/atmx_eidolon_trailblazer/recipe/trailblazer_draught.json"
+        },
+        {
+          "source": "development/experiments/claude-lead211-magic-eidolon-trailblazer/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/eidolon_trailblazer_draught.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/eidolon_trailblazer_draught.json"
+        }
+      ]
+    }
+  }
+}

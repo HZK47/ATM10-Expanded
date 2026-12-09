@@ -1,0 +1,53 @@
+{
+  chapter.2B51AFB16A7C2FCF.title: "Free Chunk Loaders Are Closed"
+  chapter.2B51AFB16A7C2FCF.chapter_subtitle: ["Optional guide to loaders that no longer force-load, and the paid Stabilizer that replaces them."]
+  quest.0436D710277CEF3C.title: "AE2 Spatial Anchors"
+  quest.0436D710277CEF3C.quest_subtitle: "No longer force-loads"
+  quest.0436D710277CEF3C.quest_desc: [
+    "An AE2 Spatial Anchor no longer force-loads the chunks of its grid, and it no longer holds them ticking for its power cost."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.4B35286F3BCD9981.title: "Spatial Anchor understood"
+  quest.18A35A8D05315E65.title: "Compact Machines Chunkloader Upgrade"
+  quest.18A35A8D05315E65.quest_subtitle: "No longer force-loads"
+  quest.18A35A8D05315E65.quest_desc: [
+    "The Compact Machines room chunkloader upgrade no longer force-loads the room's chunks, either when inserted or when the server starts."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.7B6FC9211F91C2AC.title: "Chunkloader Upgrade understood"
+  quest.3CCC49D5B1131946.title: "Steve's Carts Chunk Loader"
+  quest.3CCC49D5B1131946.quest_subtitle: "No longer force-loads"
+  quest.3CCC49D5B1131946.quest_desc: [
+    "A cart carrying the Chunk Loader module no longer force-loads the area around it, and stale saved cart tickets no longer reattach at start."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.3092B00D973DBD60.title: "Chunk Loader module understood"
+  quest.5038A59EF6F99EC6.title: "Ars Additions Arcane Permanence"
+  quest.5038A59EF6F99EC6.quest_subtitle: "No longer force-loads"
+  quest.5038A59EF6F99EC6.quest_desc: [
+    "The Ritual of Arcane Permanence no longer force-loads chunks around its brazier while you are online."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.34C198AEF04F0419.title: "Arcane Permanence understood"
+  quest.2CF7B8E0CEB5A9DC.title: "Goety Block Loaders"
+  quest.2CF7B8E0CEB5A9DC.quest_subtitle: "No longer force-loads"
+  quest.2CF7B8E0CEB5A9DC.quest_desc: [
+    "Goety block chunk loaders, such as the Arca, no longer force-load chunks. Servants follow their own settings, and the Pithos trap keeps its trigger-only behaviour."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.3B7375E0648CFBBF.title: "Goety block loaders understood"
+  quest.15D7FB13130F7978.title: "PneumaticCraft Drone Chunkloading"
+  quest.15D7FB13130F7978.quest_subtitle: "No longer force-loads"
+  quest.15D7FB13130F7978.quest_desc: [
+    "PneumaticCraft Drones and Programmable Controllers with the Chunkloader upgrade no longer force-load chunks."
+    "Use a paid Dimensional Stabilizer when you need a chunk to keep working. Your machines still run while you are nearby. Tick the checkmark once you have read this."
+  ]
+  task.444B5F31CD01141C.title: "Drone chunkloading understood"
+  quest.2BC1D48010711902.title: "Use the Paid Stabilizer"
+  quest.2BC1D48010711902.quest_subtitle: "One Stabilizer, One Furnace"
+  quest.2BC1D48010711902.quest_desc: [
+    "Free native chunk loaders are closed. Keep a site working with a Dimensional Stabilizer and the paid chunk system instead."
+    "The linked quest, One Stabilizer, One Furnace, walks you through a measured setup, its power and permissions, and the shutdown. Tick the checkmark when you have read it."
+  ]
+  task.2B3FD5C8DECC396E.title: "Paid Stabilizer path understood"
+}

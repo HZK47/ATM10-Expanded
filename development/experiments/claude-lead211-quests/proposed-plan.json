@@ -1,0 +1,55 @@
+{
+  "name": "ATM10 Expanded Lead 211 Feature Quests",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "lead211-feature-quests": {
+      "requires": {
+        "ftbquests": "2101.1.38"
+      },
+      "depends_on": [
+        "ae2-spatial-anchor-ticket-hold",
+        "ars-additions-permanence-hold",
+        "cataclysm-laser-plague-delivery",
+        "compact-machines-chunkloader-hold",
+        "goety-arcane-brews",
+        "goety-block-chunk-load-hold",
+        "paid-chunk-furnace-commissioning",
+        "plague-seeker-bow-delivery",
+        "plague-wyvern-bow-delivery",
+        "pneumaticcraft-drone-chunkload-hold",
+        "quest-continuity",
+        "steves-carts-chunk-loader-hold"
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_free_chunk_loaders_closed.snbt",
+          "destination": "config/ftbquests/quests/chapters/atmx_lead211_free_chunk_loaders_closed.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_goety_arcane_brews.snbt",
+          "destination": "config/ftbquests/quests/chapters/atmx_lead211_goety_arcane_brews.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/chapters/atmx_lead211_plague_weapon_routes.snbt",
+          "destination": "config/ftbquests/quests/chapters/atmx_lead211_plague_weapon_routes.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_free_chunk_loaders_closed.snbt",
+          "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_free_chunk_loaders_closed.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_goety_arcane_brews.snbt",
+          "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_goety_arcane_brews.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead211-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_plague_weapon_routes.snbt",
+          "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_lead211_plague_weapon_routes.snbt"
+        }
+      ]
+    }
+  }
+}
