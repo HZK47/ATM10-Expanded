@@ -1,3 +1,5 @@
+development/experiments/claude-industrial-digital-routes/overlap_routes.json -text whitespace=cr-at-eol
+development/experiments/claude-industrial-digital-routes/verify.py -text whitespace=cr-at-eol
 development/experiments/hafnium-scrap-recovery/build.py -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/CokeRecoveryFixture.java -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/README.md -text whitespace=cr-at-eol

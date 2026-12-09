@@ -1,0 +1,17 @@
+{
+  "name": "Rogdorium Apiary",
+  "icon": "undergarden:rogdorium",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Build the first colony",
+      "text": "Mine Rogdorium Ore in the Undergarden. Nine Rogdorium make one block. Feed a Rogdorium Block to an adult Cloggrum Bee to convert it into a Rogdorium Bee. Keep a second block beside its Advanced Beehive or on the Feeding Slab. The bee uses that block for pollination."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Process the typed comb",
+      "text": "Pipe the Rogdorium comb to a Powered Centrifuge. Each comb is consumed at the machine's usual rate and has a 30% chance to give one ordinary Rogdorium. Route the normal honey output and keep the item outlet clear. Rogdorium still fuels the Undergarden Infuser and crafts the Infuser and Spear as before. The ore and its furnace route are unchanged."
+    }
+  ]
+}

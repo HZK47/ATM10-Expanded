@@ -1,0 +1,23 @@
+{
+  "name": "Create Power for Digital Storage",
+  "icon": "createaddition:alternator",
+  "category": "atm10expanded:operations",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Prepare a rotating workshop",
+      "text": "Use the spinning shaft in $(l:atm10expanded:early_progression_routes)Four Ways to Start$(). Run a Mechanical Press to make iron and copper sheets. Build a Create Crafts & Additions Rolling Mill, then roll iron rods and copper wire for a Copper Spool."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Assemble an Alternator",
+      "text": "Use Brass Casings and Electron Tubes for Mechanical Crafters. Look up the Alternator pattern in JEI and point the crafters toward the shared exit. Fit the finished Alternator to a rotating shaft and connect an FE cable."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Power a storage network",
+      "text": "Connect the FE line to a Refined Storage Controller and put a Grid on its network. Connect an External Storage block and point it at a Chest. Put an item in the Chest and retrieve it through the Grid."
+    }
+  ]
+}

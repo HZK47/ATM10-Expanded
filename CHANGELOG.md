@@ -1,5 +1,9 @@
 # Source checkpoints
 
+## Integrated.201
+
+- Adds a renewable Rogdorium apiary after native Undergarden acquisition and a guide to Create rotation powering Refined Storage.
+
 ## Integrated.200
 
 - Adds the exact paid Furnace discoveries for Brick, Smooth Sandstone, Smooth Red Sandstone and Smooth Quartz.

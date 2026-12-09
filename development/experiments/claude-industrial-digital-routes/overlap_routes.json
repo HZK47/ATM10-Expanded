@@ -1,0 +1,257 @@
+{
+  "scope": "Extends the S05-01 early graph with the missing Create rotation to Alternator FE to Refined Storage overlap. Recipe IDs were read from the exact jars locked by Integrated.198. Reachability only: Alternator output rate, stress and play-time are unwitnessed.",
+  "early_handoff": {
+    "scenario": "early_survival_parallel_routes",
+    "capabilities": [
+      "first_mechanical_rotation",
+      "first_industrial_fe",
+      "first_digital_storage_access"
+    ]
+  },
+  "scenarios": [
+    {
+      "scenario": "industrial_digital_overlap",
+      "assumptions": [
+        {
+          "id": "first_mechanical_rotation",
+          "note": "Early graph handoff for the standalone model."
+        },
+        {
+          "id": "first_industrial_fe",
+          "note": "Early graph handoff for the standalone model."
+        },
+        {
+          "id": "first_digital_storage_access",
+          "note": "Early graph handoff for the standalone model."
+        },
+        {
+          "id": "survival_tools",
+          "note": "Early graph node, assumed for the standalone model."
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "note": "Early graph node."
+        },
+        {
+          "id": "minecraft:copper_ingot",
+          "note": "Early graph node."
+        },
+        {
+          "id": "create:andesite_alloy",
+          "note": "Early graph node."
+        },
+        {
+          "id": "create:shaft",
+          "note": "Early graph node."
+        },
+        {
+          "id": "refined_storage_parts",
+          "note": "Early graph node."
+        },
+        {
+          "id": "minecraft:chest",
+          "note": "Early graph node."
+        },
+        {
+          "id": "stripped_log",
+          "note": "Any stripped log or wood, for item application casings."
+        },
+        {
+          "id": "zinc_ingot",
+          "note": "Zinc from ore smelting."
+        },
+        {
+          "id": "polished_rose_quartz_source",
+          "note": "Polished Rose Quartz, from the Create sandpaper route or other native recipes."
+        },
+        {
+          "id": "heated_mixing_basin",
+          "note": "Create Mechanical Mixer over a heated Basin."
+        }
+      ],
+      "targets": [
+        "createaddition:alternator",
+        "rotation_derived_fe",
+        "rotation_powered_digital_storage"
+      ],
+      "routes": [
+        {
+          "id": "andesite_casing_by_hand",
+          "requires": [
+            "create:andesite_alloy",
+            "stripped_log"
+          ],
+          "grants": "create:andesite_casing",
+          "evidence": "Create 6.0.10 data/create/recipe/item_application/andesite_casing_from_log.json"
+        },
+        {
+          "id": "craft_mechanical_press",
+          "requires": [
+            "create:shaft",
+            "create:andesite_casing",
+            "minecraft:iron_ingot"
+          ],
+          "grants": "create:mechanical_press",
+          "evidence": "Create 6.0.10 data/create/recipe/crafting/kinetics/mechanical_press.json (iron block = 9 ingots)"
+        },
+        {
+          "id": "press_iron_sheet",
+          "requires": [
+            "create:mechanical_press",
+            "first_mechanical_rotation",
+            "minecraft:iron_ingot"
+          ],
+          "grants": "c:plates/iron",
+          "evidence": "Create 6.0.10 data/create/recipe/pressing/iron_ingot.json"
+        },
+        {
+          "id": "press_copper_sheet",
+          "requires": [
+            "create:mechanical_press",
+            "first_mechanical_rotation",
+            "minecraft:copper_ingot"
+          ],
+          "grants": "c:plates/copper",
+          "evidence": "Create 6.0.10 data/create/recipe/pressing/copper_ingot.json"
+        },
+        {
+          "id": "craft_rolling_mill",
+          "requires": [
+            "c:plates/iron",
+            "create:shaft",
+            "create:andesite_alloy",
+            "create:andesite_casing"
+          ],
+          "grants": "createaddition:rolling_mill",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/crafting/rolling_mill.json"
+        },
+        {
+          "id": "roll_iron_rod",
+          "requires": [
+            "createaddition:rolling_mill",
+            "first_mechanical_rotation",
+            "minecraft:iron_ingot"
+          ],
+          "grants": "c:rods/iron",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/rolling/iron_ingot.json"
+        },
+        {
+          "id": "roll_copper_wire",
+          "requires": [
+            "createaddition:rolling_mill",
+            "first_mechanical_rotation",
+            "c:plates/copper"
+          ],
+          "grants": "c:wires/copper",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/rolling/copper_plate.json"
+        },
+        {
+          "id": "craft_spool",
+          "requires": [
+            "c:plates/iron",
+            "c:rods/iron"
+          ],
+          "grants": "createaddition:spool",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/crafting/spool.json"
+        },
+        {
+          "id": "craft_copper_spool",
+          "requires": [
+            "createaddition:spool",
+            "c:wires/copper"
+          ],
+          "grants": "createaddition:copper_spool",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/crafting/copper_spool.json"
+        },
+        {
+          "id": "brass_by_mixer",
+          "requires": [
+            "heated_mixing_basin",
+            "first_mechanical_rotation",
+            "minecraft:copper_ingot",
+            "zinc_ingot"
+          ],
+          "grants": "c:ingots/brass",
+          "evidence": "Create 6.0.10 data/create/recipe/mixing/brass_ingot.json"
+        },
+        {
+          "id": "brass_by_hand_railcraft",
+          "requires": [
+            "minecraft:copper_ingot",
+            "zinc_ingot"
+          ],
+          "grants": "c:ingots/brass",
+          "evidence": "Railcraft 1.2.17 data/railcraft/recipe/brass_ingot_crafted_with_ingots.json; railcraft:brass_ingot is in c:ingots/brass"
+        },
+        {
+          "id": "brass_casing_by_hand",
+          "requires": [
+            "stripped_log",
+            "c:ingots/brass"
+          ],
+          "grants": "create:brass_casing",
+          "evidence": "Create 6.0.10 data/create/recipe/item_application/brass_casing_from_log.json"
+        },
+        {
+          "id": "craft_electron_tube",
+          "requires": [
+            "polished_rose_quartz_source",
+            "c:plates/iron"
+          ],
+          "grants": "create:electron_tube",
+          "evidence": "Create 6.0.10 data/create/recipe/crafting/materials/electron_tube.json"
+        },
+        {
+          "id": "craft_mechanical_crafter",
+          "requires": [
+            "create:electron_tube",
+            "create:brass_casing",
+            "survival_tools"
+          ],
+          "grants": "create:mechanical_crafter",
+          "evidence": "Create 6.0.10 data/create/recipe/crafting/kinetics/mechanical_crafter.json"
+        },
+        {
+          "id": "mechanically_craft_alternator",
+          "requires": [
+            "create:mechanical_crafter",
+            "first_mechanical_rotation",
+            "create:andesite_alloy",
+            "c:plates/iron",
+            "c:rods/iron",
+            "createaddition:copper_spool"
+          ],
+          "grants": "createaddition:alternator",
+          "evidence": "Create Crafts & Additions 1.7.2 data/createaddition/recipe/mechanical_crafting/alternator.json"
+        },
+        {
+          "id": "alternator_turns_rotation_into_fe",
+          "requires": [
+            "createaddition:alternator",
+            "first_mechanical_rotation"
+          ],
+          "grants": "rotation_derived_fe",
+          "evidence": "Create Crafts & Additions Alternator block; output rate is unwitnessed"
+        },
+        {
+          "id": "rotation_fe_is_industrial_fe",
+          "requires": [
+            "rotation_derived_fe"
+          ],
+          "grants": "first_industrial_fe",
+          "evidence": "Added third source beside the Heat Generator and Starter Furnator routes"
+        },
+        {
+          "id": "refined_storage_on_alternator_fe",
+          "requires": [
+            "rotation_derived_fe",
+            "refined_storage_parts",
+            "minecraft:chest"
+          ],
+          "grants": "rotation_powered_digital_storage",
+          "evidence": "config/refinedstorage-common.toml: Grid 10 FE/t, External Storage 6 FE/t"
+        }
+      ]
+    }
+  ]
+}

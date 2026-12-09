@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#58728E",
+  "secondaryColor": "#2A3150",
+  "tertiaryColor": "#9ED0C5",
+  "particleColor": "#81ADB4",
+  "flowerBlock": "undergarden:rogdorium_block",
+  "breedingItem": "undergarden:rogdorium_block",
+  "renderer": "default_crystal",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ]
+}

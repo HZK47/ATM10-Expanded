@@ -1,0 +1,28 @@
+{
+  "type": "productivebees:centrifuge",
+  "ingredient": {
+    "type": "productivebees:component",
+    "components": {
+      "productivebees:bee_type": "atmx_rogdorium_apiary:rogdorium"
+    },
+    "items": "productivebees:configurable_honeycomb"
+  },
+  "outputs": [
+    {
+      "item": {
+        "item": "undergarden:rogdorium"
+      },
+      "chance": 0.3
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "atmx_rogdorium_apiary:rogdorium"
+    }
+  ]
+}
