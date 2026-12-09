@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxshockresidual"
+version="0.1.0"
+displayName="ATM10 Expanded Shock Pendant Attributed Residual"
+displayTest="IGNORE_SERVER_VERSION"
+description="Reliquified Shock Pendant lightning immunity keeps the shared one-tenth residual for real attacker or projectile lightning. Weather and Channeling bolts stay immune."
+
+[[mixins]]
+config="atmxshockresidual.mixins.json"
+
+[[dependencies.atmxshockresidual]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxshockresidual]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxshockresidual]]
+modId="reliquified_artifacts"
+type="required"
+versionRange="[1.0.9]"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.atmxshockresidual]]
+modId="atmxsinkingguard"
+type="required"
+versionRange="[0.1.1]"
+ordering="AFTER"
+side="SERVER"

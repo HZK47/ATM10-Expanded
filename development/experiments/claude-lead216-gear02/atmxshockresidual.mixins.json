@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.shockresidual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "ShockPendantResidualMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.218-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "76ed66a6515414d691ebd06960ca47f90960f867e9f035e2e94c4285f231c76d",
+        "ATM10-Expanded-Server.zip": "f0d2e4bd002460233c71b364a9fefc3987877e828b751410a68ab1b9aeebe499"
+      },
+      "locked_server_jars": 827,
+      "shared_lock_sha256": "5068b57d6b840267d8ab5424b44e381ae123f4fee0eba6eeede4d24737a4a725"
+    },
+    "0.1.0-dev.integrated.218-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "33ad9cd11fbfdf8da6b205f2c51a41313d4740e4cc639582ddaedb3eba919c8a",
+        "ATM10-Expanded-Server.zip": "49ef4eac82de1bf86349b1da07e848cc48397467c4451f2b2b01f8196e741c18"
+      },
+      "locked_server_jars": 810,
+      "shared_lock_sha256": "6efaf8273c92b73a7ec84c1fcfb2b41f7c2a9e99636a53eb699a398bccc80ccc"
+    },
+    "0.1.0-dev.integrated.218-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "b10b079852bf4a21c4bc175a0e790b4b5d4d5d1f8acc51ec12a5f7de679630d5",
+        "ATM10-Expanded-Server.zip": "d039ef0a95687f04aa022d2245796b7581650375b61019828ccdb651527cc536"
+      },
+      "locked_server_jars": 809,
+      "shared_lock_sha256": "a39ee1a9b5a45735cb764252e1822b4bb0959a054c27f41c86934f29616b2f26"
+    },
+    "0.1.0-dev.integrated.218": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "29deaf66634e41eed9513be587506738ccdfae4340dbc3172f27f48fac9ba3d2",
+        "ATM10-Expanded-Server.zip": "6921b9e274b85ab2e61f4e5a6b68b41a19581ac97a7142dabd6974ba8ee2ff98"
+      },
+      "locked_server_jars": 808,
+      "shared_lock_sha256": "4e5a2ac00652beb81881ee39e5bb9e662b7f1ffd2d4144252269984517ab6210"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.218",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.217.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/claude-lead216-chunk04/README.md": "d0f1247ce15a107a806a0260f2997858e21ea3d77dd98f508180fa557e5ddeef",
+    "development/experiments/claude-lead216-chunk04/inventory/amendments-215.json": "d14f7cb271a04bd6273ca609baa85b9c4dcf304937058c156fb1d60c4f74a6c7",
+    "development/experiments/claude-lead216-chunk04/inventory/rescan.py": "98af8f5bd906e90fac3350e1e84ba40cacecb2221db9ce08480cb56ccc3e96e8",
+    "development/experiments/claude-lead216-chunk04/inventory/wide-reviewed.json": "ba3a6db2c6237c06384ad8395a1f3af4bce4cae30fa1c986e7b83f6cdce53d72",
+    "development/experiments/claude-lead216-chunk04/inventory/widescan.py": "2e8c6630723af40e890c6211cf282b629fb5f139e2f77213a2f980b113cb571b",
+    "development/experiments/claude-lead216-chunk04/proposed-plan-mobility-1.json": "a9ffbd3daff67b75b14e05fbcd99fa7577516466357de550e5a5da8682f5633c",
+    "development/experiments/claude-lead216-chunk04/proposed-plan-skyfall-1.json": "5ebdf9a98bc39ed767affd8a25c3e135f93d1f7cd4ec247209f2e9e23cdcf023",
+    "development/experiments/claude-lead216-chunk04/proposed-plan-stellar-1.json": "c0d45674c956403fb47a0ae015d7123b7a7f441286a51e6146e0da3e3220eca3",
+    "development/experiments/claude-lead216-chunk04/proposed-plan.json": "8d728b0c6454575975994edb8176a832452beebf54088e75efbeb6b7fc0892b1",
+    "development/experiments/claude-lead216-chunk04/verify.py": "45d90147c2c80e719ddbce71a1a11cddc68a92394ba9fc03eb8816b8fc72da7e",
+    "development/experiments/claude-lead216-combat03-b/README.md": "e56ed9c1e3b8ecf7a4a0a362d4a7ed88ab45bcfcae7b0889ef2febdc2f242ae4",
+    "development/experiments/claude-lead216-combat03-b/RelicFloor.java": "3ef18687aced913f58fe3bdaeaae1f600264f295b307e500afa9de469701e918",
+    "development/experiments/claude-lead216-combat03-b/RelicFloorHook.java": "6269e348b7f9ca5b17cbfad0386cb302daf7d463053b772e77c52eca89b10b18",
+    "development/experiments/claude-lead216-combat03-b/atmxrelicfloorb.mixins.json": "1a849221157fc36c1e9cb136ddeab014a5cd1619d55458db94172bba1c3be2ff",
+    "development/experiments/claude-lead216-combat03-b/build.py": "23645df06ba0c1aa6b820cd7c36ccf9399e68df43e5b63dd9d4f96bd39e0e2c5",
+    "development/experiments/claude-lead216-combat03-b/fixture/RelicFloorFixture.java": "2c3dd771b78489579075838faa63c970baa69e7bb85ed42e65642cdd06de4134",
+    "development/experiments/claude-lead216-combat03-b/mixin/RelicReductionFloorMixin.java": "b8a7371d859715595fa9f37e30d34cac6f07418182f3646a58dd361a195ad638",
+    "development/experiments/claude-lead216-combat03-b/neoforge.mods.toml": "bc9cd06b633f849cc94fc088f60b03103e0f6a9378dac8b7ef02ce67ad04f3f8",
+    "development/experiments/claude-lead216-combat03-b/proposed-plan.json": "e54940d23c5d3a66d67ddddafada6c5bd4c97d72c80c108d7b00f6b5ddc00d36",
+    "development/experiments/claude-lead216-gear02/README.md": "d56efea9ef6dc574c8be9ce433f8903ddc3e404ab95f4b3c22ac64748535aefb",
+    "development/experiments/claude-lead216-gear02/ShockAttribution.java": "daf057781bb4b9a77869c46cc5e7f32763ab5812ac2ebac4b7ca1d0e95f14068",
+    "development/experiments/claude-lead216-gear02/ShockResidualHook.java": "ae1343d0f75dc8ea4624d310360343214f5fd9e74aa7a0c5893bf774a255bd6c",
+    "development/experiments/claude-lead216-gear02/atmxshockresidual.mixins.json": "70dff53ce6e29bcf661bc350fcb3225afb3fc75ba1f17a8b4c678aadd6b6f41d",
+    "development/experiments/claude-lead216-gear02/build.py": "cd63b65d0bc7ffcb619d08cf16a5eabb97e839405bd4d17de11636ba78e8ced7",
+    "development/experiments/claude-lead216-gear02/fixture/ShockAttributionFixture.java": "fb5c86cd992c75a16cf5a64a9976dadf1d03cfc69fd6931f550ea7d1df65b72d",
+    "development/experiments/claude-lead216-gear02/mixin/ShockPendantResidualMixin.java": "d76a91c685655cc34b0bc8ecd8f5972df5b7f32c249356176c05731e06610a10",
+    "development/experiments/claude-lead216-gear02/neoforge.mods.toml": "0da57862309cdf9591d1c97956e9227db543cbc37d43ba282953471e557f5fc8",
+    "development/experiments/claude-lead216-gear02/proposed-plan.json": "c1d53e57260efad5c45723e458cca392e97bdc4b1e0c8a43a65da18bdc40b6e9",
+    "development/experiments/claude-lead216-oritech-portals/ClaimBoundary.java": "77e6c242fa9b44c53751b91eac1ce1cf097ccb19bc853eee34f0c66309b1162a",
+    "development/experiments/claude-lead216-oritech-portals/ClaimRule.java": "a17fd44388e2d1be2c2ffb65481db2e11657e0ae323d057ce7dea403a2e52da9",
+    "development/experiments/claude-lead216-oritech-portals/README.md": "222db45ffd8dd13edd5d0833b6905c3f00dfed630018f265d418b18bbbf1bf9e",
+    "development/experiments/claude-lead216-oritech-portals/atmxoritechportalclaims.mixins.json": "3189888072e368309c69467de46e5c4f11f061c7b595ac3c4d3f40c70c76cd02",
+    "development/experiments/claude-lead216-oritech-portals/build.py": "d7061549c1c46effb6bcf04488245f885401f255c66e6f0f2faf2eaa5069afbf",
+    "development/experiments/claude-lead216-oritech-portals/fixture/ClaimRuleFixture.java": "785b72d97f0dcd7538fd239be39d47718647aaa7dacacee17d605b552d5a857f",
+    "development/experiments/claude-lead216-oritech-portals/mixin/CollisionPortalClaimMixin.java": "19bbf520e2e9378f59fa0190a12c603ee68e207deac450257d698f2f6a8ec2e1",
+    "development/experiments/claude-lead216-oritech-portals/neoforge.mods.toml": "9b10ea17c29e3016bd9fd2d84cf2be315700df9df09c8989719f5e726e2a6f89",
+    "development/experiments/claude-lead216-oritech-portals/proposed-plan.json": "9925350b53f04e92a89cc8460459f00e0d45f2d268740f896adcfdffd9248646",
+    "development/experiments/claude-lead216-spider-guide/README.md": "ee92b877225071b397a61727b4e7f2f163aac5e45bf30212858efbeee4c8022a",
+    "development/experiments/claude-lead216-spider-guide/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/hnn_paid_spider_route.json": "affe2f6b7ff23130f5caba07258a60871cab4819641a3a37a7a5f05ee0ab5ebf",
+    "development/experiments/claude-lead216-spider-guide/proposed-plan.json": "05b89b817eede9bf7bf87b6a840f332bb499a35f053ed7b60f2adf2e302c7651",
+    "development/experiments/claude-lead216-spider-guide/verify.py": "07559ca3fd633cfd7093b57e0cd5632b80f8be0ebd6dc171e213769edf348c71"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

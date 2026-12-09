@@ -1,0 +1,26 @@
+{
+  "name": "ATM10 Expanded Antidote Vessel and Steadfast Spikes Residual",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "antidote-spikes-residual": {
+      "requires": {
+        "relics": "0.12.11",
+        "reliquified_artifacts": "1.0.9"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxrelicfloorb",
+          "version": "0.1.0",
+          "path": "testing/claude-lead216-combat03/antidote-spikes/atmx-antidote-spikes-residual-0.1.0.jar",
+          "side": "both",
+          "sha256": "a726944206f2039ab099ac86152655965cd31bf2702eb86c4919e2eb09998ef0",
+          "source": "development/experiments/claude-lead216-combat03-b"
+        }
+      ]
+    }
+  }
+}

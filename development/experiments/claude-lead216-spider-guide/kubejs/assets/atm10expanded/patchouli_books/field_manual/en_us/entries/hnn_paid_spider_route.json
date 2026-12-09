@@ -1,0 +1,22 @@
+{
+  "name": "Paid Spider Materializer Route",
+  "icon": "hostilenetworks:sim_chamber",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Discover and prepare",
+      "text": "First defeat a naturally spawned Overworld Spider yourself with a direct melee finishing blow in Survival. Cave Spiders, spawner Spiders and earlier published copies do not count. At your loaded HNN Simulation Chamber in your own editable claim, keep a Prediction Matrix in the input and a bound Spider Prediction in the output, then use /atmxmaterializer production spider prepare. The attempt costs one Prediction Matrix, one Spider Prediction and 128,000 FE."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pay, save and confirm",
+      "text": "Hold one bound stock tier HNN Spider Data Model in your off hand and use /atmxmaterializer production spider debit ATTEMPT. After the chamber's chunk saves, use /atmxmaterializer production spider reconcile ATTEMPT. A chamber holds one open attempt at a time across the Zombie, Skeleton and Spider routes, so finish or retire the other attempt first."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Release",
+      "text": "Hold the same paid model tier and use release-industrial, release-training or release-industrial-discard with the attempt. The model tier sets the odds. Success places one Spider on a dry solid pad by the chamber. An Industrial defect gives one Light Gray Dye, or nothing if you chose discard. A Training defect places a marked Spider that drops no loot or XP and cannot train models. Complete failure gives nothing. A rare Skeleton rider is never added, and no attempt is refunded or rerolled."
+    }
+  ]
+}

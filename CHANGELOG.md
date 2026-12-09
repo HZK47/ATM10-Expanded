@@ -1,5 +1,12 @@
 # Source checkpoints
 
+## Integrated.218
+
+- Adds the Field Manual page for the paid HNN Spider route.
+- Floors the Reliquified Shock Pendant, Antidote Vessel and Steadfast Spikes defenses at a 10% residual for attacker and projectile hits; natural hazards keep their native protection.
+- Gates Oritech particle-accelerator End and Nether portal collisions by FTB Chunks claims.
+- Stops Goety Black Beast and Raider servants from holding chunks loaded, closing the last open native chunk-loading path found outside the paid Stabilizer.
+
 ## Integrated.217
 
 - Unblocks the paid HNN Spider route: spawn authority 0.4.2 with a public Spider reservation API, seven metadata-only dependent successors, materializer 0.1.11 and the defective Spider outcome bridge.

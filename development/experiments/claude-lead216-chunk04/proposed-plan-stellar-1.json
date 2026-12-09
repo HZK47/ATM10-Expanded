@@ -1,0 +1,29 @@
+{
+  "name": "ATM10 Expanded CHUNK-04 Goety servant chunk-load closure (proposed, 215-stellar-1 base)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-215-stellar-1"
+  ],
+  "component_replacements": {
+    "goety-servant-chunk-load-config": {
+      "previous_sha256": "d1ebd839aa3dc25d55c4175bb65debe5b1339eaae368e04f212f3fb01d6796e9",
+      "definition": {
+        "requires": {},
+        "overlays": [
+          {
+            "source": "development/experiments/claude-native-chunk-provider-closure/goety-servant-config/config/goety/goety-mobs.toml",
+            "destination": "config/goety/goety-mobs.toml",
+            "side": "server"
+          }
+        ],
+        "depends_on": [
+          "goety-servant-utility"
+        ]
+      }
+    }
+  }
+}

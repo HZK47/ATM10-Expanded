@@ -1,0 +1,233 @@
+{
+ "scope": "Wide-only classes of widescan.py (not in the nine-method inventory), Integrated.215 base and variants.",
+ "classes": {
+  "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar com/yogpc/qp/machine/misc/QuarryChunkLoader": {
+   "classification": "READ_ONLY",
+   "note": "Reads ServerLevel.getForcedChunks only; acquisition site QuarryChunkLoader$Load is MANAGED in the narrow inventory."
+  },
+  "AdvancedPeripherals-1.21.1-0.8.2a.jar de/srendi/advancedperipherals/common/commands/APCommands": {
+   "classification": "READ_ONLY",
+   "note": "/advancedperipherals forceload has only help and dump subcommands; dump reads ChunkManager.getForcedChunksCount. No ticket mutation."
+  },
+  "AdvancedPeripherals-1.21.1-0.8.2a.jar de/srendi/advancedperipherals/common/util/TeleportUtil": {
+   "classification": "TRANSIENT_ESSENTIAL",
+   "note": "Entity teleport insertion (addDuringTeleport); no ticket."
+  },
+  "BrandonsCore-1.21.1-3.2.1.309.jar com/brandon3055/brandonscore/lib/TeleportUtils": {
+   "classification": "TRANSIENT_ESSENTIAL",
+   "note": "Entity teleport insertion (addDuringTeleport); no ticket."
+  },
+  "FluxNetworks-1.21.1-8.0.0.jar sonar/fluxnetworks/common/level/FluxChunkLoading": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "FluxNetworks-1.21.1-8.0.0.jar sonar/fluxnetworks/register/Registration": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "ImmersiveEngineering-1.21.1-12.4.2-194.jar blusunrize/immersiveengineering/ImmersiveEngineering": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "Mekanism-1.21.1-10.7.19.85.jar mekanism/common/Mekanism": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "NuclearCraft-1.21.1-1.3.14.jar igentuman/nc/NuclearCraft": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "NuclearCraft-1.21.1-1.3.14.jar igentuman/nc/setup/entries/Bomb": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "[1.21.1] SecurityCraft v1.10.2.1.jar net/geforcemods/securitycraft/ConfigHandler$Server": {
+   "classification": "VIEWER_BOUND",
+   "note": "SecurityCraft frame feed forceloading limit string; acquisition site is VIEWER_BOUND in the narrow inventory."
+  },
+  "[1.21.1] SecurityCraft v1.10.2.1.jar net/geforcemods/securitycraft/SecurityCraft": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "alltheleaks-1.1.16-1.21.1-neoforge.jar dev/uncandango/alltheleaks/events/CommonEvents": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "ars_additions-1.21.1-21.3.0.jar com/github/jarva/arsadditions/ArsAdditions": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "ars_nouveau-1.21.1-5.13.5.jar com/hollingsworth/arsnouveau/ArsNouveau": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "atm10-native-lease-experiment-0.11.2.jar atm10expanded/activity/mixin/DormantDimensionMixin": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project lease experiment reads ForcedChunkManager.hasForcedChunks."
+  },
+  "atm10-native-lease-experiment-0.11.2.jar atm10expanded/activity/mixin/ScopedEntityTickMixin": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project lease experiment reads inEntityTickingRange."
+  },
+  "atmx-ae2-spatial-anchor-ticket-hold-0.1.0.jar dev/atmx/ae2anchorhold/SavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-ars-additions-permanence-hold-0.1.0.jar dev/atmx/arspermhold/SavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-chunky-turtle-ticket-admission-0.1.0.jar dev/atmx/chunkytickets/ChunkyTicketPolicy": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-nuclearcraft-bomb-ticket-retirement-0.1.0.jar dev/atmx/ncbombretire/SavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-pneumaticcraft-drone-chunkload-hold-0.1.0.jar dev/atmx/pncdronehold/SavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-railcraft-world-spike-ticket-hold-0.1.0.jar dev/atmx/railspikehold/RailcraftSavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-resonanz-observer-ticket-hold-0.1.0.jar dev/atmx/resonanzhold/ResonanzObserverHold": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-steves-carts-chunk-loader-hold-0.1.0.jar dev/atmx/sccarthold/SavedTickets": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "atmx-steves-carts-chunk-loader-hold-0.1.0.jar dev/atmx/sccarthold/mixin/TicketControllerHold": {
+   "classification": "PROJECT_OWNED",
+   "note": "Project hold: registers a retire-all controller or removes saved tickets; adds none."
+  },
+  "compactmachines-neoforge-7.0.81.jar dev/compactmods/machines/room/upgrade/RoomUpgradeHelper": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "compactmachines-neoforge-7.0.81.jar dev/compactmods/machines/server/CompactMachinesServer": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "crashutilities-9.0.4.jar com/darkere/crashutils/DataStructures/LoadedChunkData": {
+   "classification": "READ_ONLY",
+   "note": "Crash Utilities diagnostics read DistanceManager.getTickets."
+  },
+  "create-aeronautics-bundled-1.21.1-1.3.3.jar dev/simulated_team/simulated/util/SimAssemblyHelper": {
+   "classification": "TRANSIENT_ESSENTIAL",
+   "note": "Mobility: Create Aeronautics assembly re-inserts entities (addDuringTeleport); no ticket."
+  },
+  "cupboard-1.21.1-4.2.jar com/cupboard/config/CommonConfiguration": {
+   "classification": "READ_ONLY",
+   "note": "Cupboard debug-log config text."
+  },
+  "ftb-chunks-neoforge-2101.1.24.jar dev/ftb/mods/ftbchunks/FTBChunksCommands": {
+   "classification": "NON_GAMEPLAY",
+   "note": "FTB Chunks admin commands (extra_forceload_chunks); FTB force_load_mode never, max_force_loaded_chunks 0 packaged; acquisition sites MANAGED."
+  },
+  "ftb-chunks-neoforge-2101.1.24.jar dev/ftb/mods/ftbchunks/FTBChunksWorldConfig": {
+   "classification": "READ_ONLY",
+   "note": "FTB Chunks config description text."
+  },
+  "ftb-chunks-neoforge-2101.1.24.jar dev/ftb/mods/ftbchunks/data/ClaimExpirationManager": {
+   "classification": "READ_ONLY",
+   "note": "FTB Chunks expiry releases forceloads (log text only)."
+  },
+  "goety-3.2.3.jar com/Polarice3/Goety/utils/ModTicketTypes": {
+   "classification": "BOUNDED_TYPE",
+   "note": "Goety TicketType.create with timeouts (servant 40 t, block 20 t); acquisition is the IChunkLoader SPLIT row."
+  },
+  "irons_spellbooks-1.21.1-3.16.3.jar io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile": {
+   "classification": "READ_ONLY",
+   "note": "Iron's Spellbooks reads DistanceManager.inEntityTickingRange."
+  },
+  "justdirethings-1.5.7.jar com/direwolf20/justdirethings/JustDireThings": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "justdirethings-1.5.7.jar com/direwolf20/justdirethings/setup/Registration": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "lightmanscurrency-1.21-2.3.0.6.jar io/github/lightman314/lightmanscurrency/LCConfig$Server": {
+   "classification": "NATIVE_DISABLED",
+   "note": "allowForceloadPurchase default false; checked by verify.py."
+  },
+  "lightmanscurrency-1.21-2.3.0.6.jar io/github/lightman314/lightmanscurrency/LCText": {
+   "classification": "NATIVE_DISABLED",
+   "note": "Lightman's Currency forceload purchase text."
+  },
+  "lightmanscurrency-1.21-2.3.0.6.jar io/github/lightman314/lightmanscurrency/datagen/client/language/EnglishProvider": {
+   "classification": "NATIVE_DISABLED",
+   "note": "Lightman's Currency datagen text."
+  },
+  "lightmanscurrency-1.21-2.3.0.6.jar io/github/lightman314/lightmanscurrency/integration/claiming/LCClaiming": {
+   "classification": "NATIVE_DISABLED",
+   "note": "Lightman's Currency /lcclaims buy forceload: allowForceloadPurchase defaults false (BooleanOption.createFalse) and no variant packages an override; verify.py checks both."
+  },
+  "lightmanscurrency-1.21-2.3.0.6.jar io/github/lightman314/lightmanscurrency/integration/claiming/flan/LCFlanClaimHandler": {
+   "classification": "NATIVE_DISABLED",
+   "note": "Lightman's Currency Flan purchase refusal text."
+  },
+  "lootr-neoforge-1.21.1-1.11.38.127.jar noobanidus/mods/lootr/common/api/LootrAPI": {
+   "classification": "BOUNDED_TYPE",
+   "note": "Lootr TicketType.create with an explicit timeout; acquisition sites classified in the narrow inventory."
+  },
+  "minecolonies-1.1.1420-1.21.1-snapshot.jar com/minecolonies/api/configuration/ServerConfiguration": {
+   "classification": "CITY01_PENDING",
+   "note": "MineColonies forceloadcolony key text; acquisition row Colony is the optional minecolonies-forceload-config (CITY-01 decision)."
+  },
+  "minecolonies-1.1.1420-1.21.1-snapshot.jar com/minecolonies/api/util/constant/ColonyConstants": {
+   "classification": "CITY01_PENDING",
+   "note": "MineColonies TicketType.create without timeout (colony keep-loaded); acquisition row Colony, CITY-01 decision, tickets not saved."
+  },
+  "minecolonies-1.1.1420-1.21.1-snapshot.jar com/minecolonies/core/commands/colonycommands/CommandColonyChunks": {
+   "classification": "READ_ONLY",
+   "note": "MineColonies colony chunk command reads DistanceManager.tickets."
+  },
+  "moonlight-1.21.1-3.8.3-neoforge.jar net/mehvahdjukaar/moonlight/api/misc/fake_level/FakeServerLevel$DummyServerChunkCache": {
+   "classification": "NON_GAMEPLAY",
+   "note": "Moonlight fake level chunk cache for rendering/recipe helpers; never a live server level."
+  },
+  "neovitae-1.21.1-1.1.53.jar com/breakinblocks/neovitae/common/world/BoundTreasureLeases": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar me/desht/pneumaticcraft/common/util/chunkloading/ForcedChunks": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "railcraft-reborn-1.21.1-1.2.17.jar mods/railcraft/Railcraft": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "railcraft-reborn-1.21.1-1.2.17.jar mods/railcraft/world/level/block/entity/worldspike/WorldSpikeBlockEntity$RailcraftValidationTicket": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "rftoolsbuilder-1.21-7.0.8.jar mcjty/rftoolsbuilder/modules/builder/BuilderModule": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "sable-neoforge-1.21.1-2.0.6.jar dev/ryanhcode/sable/command/SableCommand": {
+   "classification": "NON_GAMEPLAY",
+   "note": "Mobility: /sable forceload subcommands, permission level 2 (operator); Sable physics tickets themselves are TRANSIENT_ESSENTIAL (20 ticks) in the narrow inventory."
+  },
+  "sable-neoforge-1.21.1-2.0.6.jar dev/ryanhcode/sable/sublevel/plot/ServerLevelPlot": {
+   "classification": "TRANSIENT_ESSENTIAL",
+   "note": "Mobility: Sable sub-level plot re-inserts entities (addDuringTeleport); no ticket."
+  },
+  "stevescarts-1.21-1.2.18-neoforge.jar vswe/stevescarts/helpers/ForceChunkHelper": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  },
+  "tempad-1.21.1-3.0.4-all.jar earth/terrarium/tempad/Tempad": {
+   "classification": "REGISTRATION_ONLY",
+   "note": "TicketController construction/registration or TicketHelper removal only; every acquisition (forceChunk) site of this controller is a reviewed row of the narrow inventory."
+  }
+ }
+}

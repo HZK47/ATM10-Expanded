@@ -1,0 +1,41 @@
+{
+  "scope": "Bookkeeping amendments applied in memory to claude-native-chunk-provider-closure/inventory/providers.json for Integrated.215. The source table is not edited.",
+  "version_map": {
+    "0.1.0-dev.integrated.209": "0.1.0-dev.integrated.215",
+    "0.1.0-dev.integrated.209-mobility.1": "0.1.0-dev.integrated.215-mobility.1",
+    "0.1.0-dev.integrated.209-skyfall.1": "0.1.0-dev.integrated.215-skyfall.1",
+    "0.1.0-dev.integrated.209-stellar.1": "0.1.0-dev.integrated.215-stellar.1"
+  },
+  "add": [
+    {
+      "artifact": "atmx-nc-multitool-preload-lease-0.1.0.jar",
+      "class": "dev/atmx/ncmultitoollease/mixin/MultitoolPreloadLeaseMixin",
+      "classification": "PROJECT_OWNED",
+      "owner": "native-provider-closure part-b",
+      "note": "Packaged part-b hold: redirects the NuclearCraft multitool remote-detonation forceChunk to a 200-tick region lease (addRegionTicket with a timed TicketType)."
+    }
+  ],
+  "reclassify": [
+    {
+      "artifact": "iceandfire-2.0-beta.17.jar",
+      "class": "com/iafenvoy/iceandfire/item/SummoningCrystalItem",
+      "classification": "UNREACHABLE",
+      "owner": "",
+      "note": "Dead branch: in useOn the only setChunkForced(x,z,true) runs inside `if (!level.isClientSide)` and additionally requires `level.isClientSide` (Level.isClientSide is final), so it never executes on a server; on a client the ServerLevel cast would throw and is caught. verify.py proves the guard pair and that no branch or handler enters the guarded block."
+    },
+    {
+      "artifact": "NuclearCraft-1.21.1-1.3.14.jar",
+      "class": "igentuman/nc/item/MultitoolItem",
+      "classification": "HELD_BY_NATIVE_PROVIDER_CLOSURE",
+      "owner": "native-provider-closure part-b",
+      "component": "nuclearcraft-multitool-preload-lease",
+      "note": "Remote-detonation forceChunk redirected to a 200-tick lease by atmx-nc-multitool-preload-lease (packaged since Integrated.212)."
+    }
+  ],
+  "components_add": {
+    "nuclearcraft-multitool-preload-lease": {
+      "source": "development/experiments/claude-native-chunk-provider-closure/part-b/nuclearcraft-multitool-preload-lease",
+      "plan": "development/packaging/candidates/native-chunk-provider-holds-b.json"
+    }
+  }
+}
