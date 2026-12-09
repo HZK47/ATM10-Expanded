@@ -1,0 +1,7 @@
+{
+  "relics.description.charm_of_sinking.ability.sinking.rank_modifier.resistance": "While underwater, reduces incoming damage by %2$s%% per block above the wearer. This Charm shares a 90%% reduction limit with other protective relics.",
+  "relics.description.charm_of_sinking.ability.sinking.rank_modifier.immortality": "Standing still on the bottom underwater for %3$s seconds braces the wearer. The brace halves the remaining damage within the shared relic limit.",
+  "relics.description.flame_pendant.ability.fire.rank_modifier.resistance": "Prevents ordinary fire damage outside lava. Fire attacks that reach the wearer still deal damage after relic protection.",
+  "relics.description.strider_shoes.ability.lava_stride.rank_modifier.fire_immunity": "While striding across lava, prevents ordinary fire damage. Fire attacks that reach the wearer still deal damage after relic protection.",
+  "relics.description.withered_bracelet.ability.withering.rank_modifier.resistance": "Prevents damage from Wither ticks. Wither skull hits still deal damage after relic protection."
+}

@@ -1,0 +1,138 @@
+{
+  "id": "factory_gable_end",
+  "title": "Factory Gable End",
+  "category": "factories",
+  "progression": "mid",
+  "approach": "south",
+  "detail": "End wall for a run of Factory Bays with a 4 by 4 loading door and an outside apron.",
+  "setup": "Attach the north edge to the open south end of a Factory Bay. Rotate a second copy 180 degrees to close the north end. The loading door lines up with the bay aisle. The yellow apron outside is the vehicle and cart stand.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "factory_floor",
+      "layers": 1
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "Loading door",
+      "min": [
+        6,
+        1,
+        0
+      ],
+      "max": [
+        9,
+        4,
+        4
+      ]
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Hall interior",
+      "min": [
+        1,
+        1,
+        0
+      ],
+      "max": [
+        14,
+        6,
+        1
+      ]
+    }
+  ],
+  "palette": {
+    "A": "minecraft:polished_andesite",
+    "C": "minecraft:gray_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "G": "minecraft:glass",
+    "Y": "minecraft:yellow_concrete",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]",
+    "s": "minecraft:smooth_stone"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYYYYYYsssss",
+        "sssssYYYYYYsssss"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "A..............A",
+        "A..............A",
+        "DAAAAA....AAAAAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "A..............A",
+        "A..............A",
+        "DAAAAA....AAAAAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "G..............G",
+        "G..............G",
+        "DAGGGA....AGGGAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "G..............G",
+        "G..............G",
+        "DAGGGA....AGGGAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "G..............G",
+        "G..............G",
+        "DAGGGAAAAAAGGGAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 6,
+      "rows": [
+        "A..............A",
+        "A...h......h...A",
+        "DAAAAAAAAAAAAAAD",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "y": 7,
+      "rows": [
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "ssssssssssssssss",
+        "................",
+        "................"
+      ]
+    }
+  ]
+}

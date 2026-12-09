@@ -1,0 +1,138 @@
+{
+  "id": "road_crossroads_junction",
+  "title": "Crossroads Junction",
+  "category": "roads",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Four-way junction with marked crossings that matches every Carriageway Segment edge.",
+  "setup": "Place with Y0 at the road surface. Each of the four edges accepts a Carriageway Segment. Pedestrian crossings are marked one block in from every mouth. Two corner lantern posts light the box.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "east",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "west",
+      "profile": "two_lane_road",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "Junction box",
+      "min": [
+        2,
+        1,
+        2
+      ],
+      "max": [
+        8,
+        4,
+        8
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "C": "minecraft:gray_concrete",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "S": "minecraft:stone_bricks",
+    "W": "minecraft:white_concrete",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSCCCCCCCSS",
+        "SSWCWCWCWSS",
+        "CWCCCCCCCWC",
+        "CCCCCCCCCCC",
+        "CWCCCCCCCWC",
+        "CCCCCCCCCCC",
+        "CWCCCCCCCWC",
+        "CCCCCCCCCCC",
+        "CWCCCCCCCWC",
+        "SSWCWCWCWSS",
+        "SSCCCCCCCSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__.......__",
+        "_L.......__",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "__.......L_",
+        "__.......__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        ".L.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........L.",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        ".L.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........L.",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        ".l.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........l.",
+        "..........."
+      ]
+    }
+  ]
+}

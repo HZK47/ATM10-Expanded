@@ -1,0 +1,32 @@
+{
+  "name": "Concentrated and Extended Batches",
+  "icon": "minecraft:glowstone_dust",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Second pass",
+      "text": "Load plain drinkable Potions of Strength, Healing, Swiftness or Night Vision into the input barrels. You can brew these bottles in this station or elsewhere. Put one Glowstone Dust or Redstone Dust in the reagent slot for each group of up to six bottles."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Concentrate",
+      "text": "Glowstone makes short, stronger bottles. /atmxbrew start strong_strength gives Strength II. strong_healing gives Instant Health II. strong_swiftness gives Swiftness II. Night Vision has no stronger form."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Extend",
+      "text": "Redstone makes longer bottles at the normal level. /atmxbrew start long_strength, long_swiftness or long_night_vision. Instant Health has no longer form. Each pass charges the station's normal FE, time and reagent again."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Enable in an existing world",
+      "text": "Stop the server and back up the world and config. Append the six new potion IDs to enabledRecipes in the world serverconfig/atmx-industrial-brewing-server.toml if present, or in the root config file otherwise. Preserve the entries you already use."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Recipe IDs in the config",
+      "text": "minecraft:strong_strength, minecraft:long_strength, minecraft:strong_healing, minecraft:strong_swiftness, minecraft:long_swiftness, minecraft:long_night_vision."
+    }
+  ]
+}

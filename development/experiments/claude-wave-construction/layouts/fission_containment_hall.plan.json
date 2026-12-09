@@ -1,0 +1,413 @@
+{
+  "id": "fission_containment_hall",
+  "title": "Fission Reactor Hall",
+  "category": "reactors",
+  "progression": "late",
+  "approach": "south",
+  "detail": "Shielded hall around an exact 5 by 5 by 5 Mekanism Fission Reactor envelope with port and observer positions.",
+  "setup": "Build a 5x5x5 Fission Reactor on the yellow pad following the Reactor Workshop quests. Put Fission Reactor Ports at the three marked face cells and the Logic Adapter above the south port. Pipe water in through the west wall gap and heated coolant out through the east gap. A computer on the plinth reads the south port. The hall is not proven meltdown containment.",
+  "joins": [],
+  "envelopes": [
+    {
+      "name": "Fission Reactor",
+      "kind": "mekanism_fission",
+      "min": [
+        5,
+        1,
+        4
+      ],
+      "max": [
+        9,
+        5,
+        8
+      ],
+      "floor": "minecraft:yellow_concrete"
+    }
+  ],
+  "stations": [
+    {
+      "name": "West coolant Port",
+      "item": "mekanismgenerators:fission_reactor_port",
+      "position": [
+        5,
+        3,
+        6
+      ],
+      "envelope": "Fission Reactor"
+    },
+    {
+      "name": "East heated coolant Port",
+      "item": "mekanismgenerators:fission_reactor_port",
+      "position": [
+        9,
+        3,
+        6
+      ],
+      "envelope": "Fission Reactor"
+    },
+    {
+      "name": "South fuel and waste Port",
+      "item": "mekanismgenerators:fission_reactor_port",
+      "position": [
+        7,
+        3,
+        8
+      ],
+      "envelope": "Fission Reactor"
+    },
+    {
+      "name": "Logic Adapter",
+      "item": "mekanismgenerators:fission_reactor_logic_adapter",
+      "position": [
+        7,
+        4,
+        8
+      ],
+      "envelope": "Fission Reactor"
+    },
+    {
+      "name": "Observer Computer",
+      "item": "computercraft:computer_normal",
+      "position": [
+        7,
+        3,
+        9
+      ],
+      "pad": "minecraft:polished_deepslate",
+      "adjacent": "South fuel and waste Port"
+    },
+    {
+      "name": "Radioactive Waste Barrel",
+      "item": "mekanism:radioactive_waste_barrel",
+      "position": [
+        2,
+        1,
+        12
+      ],
+      "pad": "minecraft:blue_concrete"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "West service corridor",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        4,
+        3,
+        14
+      ]
+    },
+    {
+      "name": "East service corridor",
+      "min": [
+        10,
+        1,
+        1
+      ],
+      "max": [
+        14,
+        3,
+        14
+      ]
+    },
+    {
+      "name": "North service corridor",
+      "min": [
+        5,
+        1,
+        1
+      ],
+      "max": [
+        9,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "West coolant line",
+      "min": [
+        0,
+        3,
+        6
+      ],
+      "max": [
+        4,
+        3,
+        6
+      ]
+    },
+    {
+      "name": "East coolant line",
+      "min": [
+        10,
+        3,
+        6
+      ],
+      "max": [
+        15,
+        3,
+        6
+      ]
+    },
+    {
+      "name": "Entrance lane",
+      "min": [
+        7,
+        1,
+        10
+      ],
+      "max": [
+        8,
+        3,
+        15
+      ],
+      "floor": "minecraft:gray_concrete"
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Hall interior",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        14,
+        7,
+        14
+      ]
+    },
+    {
+      "name": "West coolant penetration",
+      "min": [
+        0,
+        3,
+        6
+      ],
+      "max": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "name": "East coolant penetration",
+      "min": [
+        15,
+        3,
+        6
+      ],
+      "max": [
+        15,
+        3,
+        6
+      ]
+    }
+  ],
+  "palette": {
+    "B": "minecraft:blue_concrete",
+    "C": "minecraft:gray_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "T": "minecraft:tinted_glass",
+    "Y": "minecraft:yellow_concrete",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "d": "minecraft:polished_deepslate",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "dddddddddddddddd",
+        "dddddddddddddddd",
+        "dddddddddddddddd",
+        "dddddddddddddddd",
+        "dddddYYYYYdddddd",
+        "dddddYYYYYdddddd",
+        "dddddYYYYYdddddd",
+        "dddddYYYYYdddddd",
+        "dddddYYYYYdddddd",
+        "dddddddddddddddd",
+        "dddddddCCddddddd",
+        "dddddddCCddddddd",
+        "ddBddddCCddddddd",
+        "dddddddCCddddddd",
+        "dddddddCCddddddd",
+        "dddddddCCddddddd"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D......d.......D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "DDDDDDD..DDDDDDD"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D......d.......D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "DDDDDDD..DDDDDDD"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "................",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "DDDDDDD..DDDDDDD"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "DTDDTDDTDDTDDTDD",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "DTDDTDDTDDTDDTDD",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "D..............D",
+        "T..............T",
+        "D..............D",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    },
+    {
+      "y": 6,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "D..............D",
+        "D..............D",
+        "D..h........h..D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..h........h..D",
+        "D..............D",
+        "D..............D",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    },
+    {
+      "y": 7,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "D..............D",
+        "D..............D",
+        "D..c........c..D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..............D",
+        "D..c........c..D",
+        "D..............D",
+        "D..............D",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    },
+    {
+      "y": 8,
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    }
+  ]
+}

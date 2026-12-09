@@ -1,0 +1,240 @@
+{
+  "id": "rail_halt_platform",
+  "title": "Halt Platform",
+  "category": "rail",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Twin side platforms with stair ramps, canopies and cargo barrels on the double track gauge.",
+  "setup": "Insert into a Double Track run at the same Y0. The platforms rise one block beside each track, with stair ramps at both ends. Place a plain Barrel on each marked pad for hand-off cargo. Add a detector or powered rail stop yourself if carts must halt automatically.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "double_track",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "double_track",
+      "layers": 2
+    }
+  ],
+  "stations": [
+    {
+      "name": "West cargo Barrel",
+      "item": "minecraft:barrel",
+      "position": [
+        0,
+        2,
+        7
+      ],
+      "pad": "minecraft:stone_bricks"
+    },
+    {
+      "name": "East cargo Barrel",
+      "item": "minecraft:barrel",
+      "position": [
+        10,
+        2,
+        8
+      ],
+      "pad": "minecraft:stone_bricks"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "West platform walk",
+      "min": [
+        1,
+        2,
+        2
+      ],
+      "max": [
+        1,
+        3,
+        13
+      ],
+      "floor": "minecraft:stone_bricks"
+    },
+    {
+      "name": "East platform walk",
+      "min": [
+        9,
+        2,
+        2
+      ],
+      "max": [
+        9,
+        3,
+        13
+      ],
+      "floor": "minecraft:stone_bricks"
+    },
+    {
+      "name": "West track gauge",
+      "min": [
+        3,
+        2,
+        0
+      ],
+      "max": [
+        3,
+        4,
+        15
+      ]
+    },
+    {
+      "name": "East track gauge",
+      "min": [
+        7,
+        2,
+        0
+      ],
+      "max": [
+        7,
+        4,
+        15
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "-": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "R": "minecraft:rail[shape=north_south,waterlogged=false]",
+    "S": "minecraft:stone_bricks",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "a": "minecraft:andesite",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]",
+    "n": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+    "u": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+    "~": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__-R-.-R-__",
+        "uu-R-.-R-uu",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "SS-R-.-R-SS",
+        "nn-R-.-R-nn",
+        "__-R-.-R-__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L.........L",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L.........L",
+        "...........",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L.........L",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L.........L",
+        "...........",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L.........L",
+        "...........",
+        ".h.......h.",
+        "...........",
+        "...........",
+        ".h.......h.",
+        "...........",
+        "L.........L",
+        "...........",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "~~.......~~",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    }
+  ]
+}

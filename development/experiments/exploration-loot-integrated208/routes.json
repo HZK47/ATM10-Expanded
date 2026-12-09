@@ -1,0 +1,107 @@
+{
+  "pack_format": 48,
+  "modifier_namespace": "atm10expanded",
+  "modifier_folder": "dimensional_eye_routes",
+  "publisher_jars": {
+    "endrem": {
+      "path": "downloads/candidates/endrem-neoforge-1.21.1-6.3.0.jar",
+      "version": "6.3.0",
+      "sha256": "666898b9cb494b9806bb05fdd03e948c0bb2e500ea8da3922c2dd8a824d9dafe"
+    },
+    "endrem_additions": {
+      "path": "downloads/candidates/endrem_additions-neoforge-1.2.0.jar",
+      "version": "1.2.0",
+      "sha256": "43b83a2156d92fc0d8219d61dd3bdf416fee91c6fdd8cd76d4793d107676ccc1"
+    }
+  },
+  "source_jars": {
+    "twilightforest": {
+      "path": "downloads/ServerFiles-8.6/mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "version": "4.8.3345",
+      "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
+    },
+    "undergarden": {
+      "path": "downloads/ServerFiles-8.6/mods/The_Undergarden-1.21.1-0.9.6.jar",
+      "version": "0.9.6",
+      "sha256": "49e3db6ce2cf6864e9d45f0633de95bc3ef72cbd5ebffee493fca7198d30ccb0"
+    },
+    "deeperdarker": {
+      "path": "downloads/ServerFiles-8.6/mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "version": "1.4.1",
+      "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af"
+    },
+    "ad_astra": {
+      "path": "downloads/ServerFiles-8.6/mods/adastra-1.21.1-1.16.26-neoforge.jar",
+      "version": "1.16.26",
+      "sha256": "b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856"
+    }
+  },
+  "routes": [
+    {
+      "id": "twilight_lich_tower_magical_eye",
+      "dimension": "twilightforest:twilight_forest",
+      "structure": "Lich Tower library and study rooms",
+      "source_mod": "twilightforest",
+      "loot_tables": [
+        "twilightforest:chests/tower_library"
+      ],
+      "pool": "endrem:minecraft/chests/woodland_mansion",
+      "pool_mod": "endrem",
+      "grants": "endrem:magical_eye",
+      "expected_percent_per_roll": 10
+    },
+    {
+      "id": "undergarden_catacombs_undead_soul",
+      "dimension": "undergarden:undergarden",
+      "structure": "Undergarden Catacombs",
+      "source_mod": "undergarden",
+      "loot_tables": [
+        "undergarden:chests/catacombs"
+      ],
+      "pool": "endrem:minecraft/entities/skeleton_horse",
+      "pool_mod": "endrem",
+      "grants": "endrem:undead_soul",
+      "expected_percent_per_roll": 25
+    },
+    {
+      "id": "otherside_ancient_temple_sculk_eye",
+      "dimension": "deeperdarker:otherside",
+      "structure": "Ancient Temple apex and storage rooms",
+      "source_mod": "deeperdarker",
+      "loot_tables": [
+        "deeperdarker:chests/ancient_temple_apex",
+        "deeperdarker:chests/ancient_temple_storage"
+      ],
+      "pool": "endrem:chests/sculk_eye",
+      "pool_mod": "endrem_additions",
+      "grants": "endrem:sculk_eye",
+      "expected_percent_per_roll": 4
+    },
+    {
+      "id": "moon_dungeon_cold_eye",
+      "dimension": "ad_astra:moon",
+      "structure": "Moon dungeon large chests",
+      "source_mod": "ad_astra",
+      "loot_tables": [
+        "ad_astra:chests/dungeon/moon/large_dungeon_chest"
+      ],
+      "pool": "endrem:minecraft/chests/igloo_chest",
+      "pool_mod": "endrem",
+      "grants": "endrem:cold_eye",
+      "expected_percent_per_roll": 70
+    },
+    {
+      "id": "mars_temple_old_eye",
+      "dimension": "ad_astra:mars",
+      "structure": "Mars temple",
+      "source_mod": "ad_astra",
+      "loot_tables": [
+        "ad_astra:chests/temple/mars/temple"
+      ],
+      "pool": "endrem:minecraft/chests/desert_pyramid",
+      "pool_mod": "endrem",
+      "grants": "endrem:old_eye",
+      "expected_percent_per_roll": 15
+    }
+  ]
+}

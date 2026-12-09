@@ -33,3 +33,13 @@ development/experiments/claude-wave-bosses/abyssal-trial-mastery/plan-fragment.j
 development/experiments/claude-wave-hnn/coverage_audit.py -text whitespace=cr-at-eol
 development/experiments/claude-wave-hnn/starlight-hunters/plan-proposal.json -text whitespace=cr-at-eol
 development/experiments/claude-wave-replication/furnace-completion/proposed-quotes.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/SectorReadback.java -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/build.py -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/factory_bay_module.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/factory_gable_end.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/fission_containment_hall.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/port_quay_berth.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/rail_double_track_segment.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/rail_halt_platform.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/road_carriageway_segment.plan.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-construction/layouts/road_crossroads_junction.plan.json -text whitespace=cr-at-eol

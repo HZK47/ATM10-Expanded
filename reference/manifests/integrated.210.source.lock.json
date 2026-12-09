@@ -1,0 +1,78 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.210": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "facea6c618c83d83d560f08e5caf62a169d0e3cf39207f189b263e217aedc269",
+        "ATM10-Expanded-Server.zip": "8badb8074983cfd863b00c640043c9de72328907c34f4bceb594f5a645a03b39"
+      },
+      "locked_server_jars": 785,
+      "shared_lock_sha256": "229105155090fc3ce76cb3612387fe83b58b0aae06d55d24f73ed29f8e87eda5"
+    },
+    "0.1.0-dev.integrated.210-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "7a619820a84ba5541f9f5e23e846d0395f51eac1cf1d7dde9574fc073bf745d6",
+        "ATM10-Expanded-Server.zip": "c1db848c6bfccac60600b5a1a46b1135054d1e1661a313e61a4dbc52027f6ab4"
+      },
+      "locked_server_jars": 803,
+      "shared_lock_sha256": "2423356c7042fd5276fadb9294dcfcafb9b133047bc005ad0294971493bf872e"
+    },
+    "0.1.0-dev.integrated.210-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "4ceceb3f3146d05975ea1b4909a058aecd4a2197e056d107c0ec1ea38b88d495",
+        "ATM10-Expanded-Server.zip": "41408b75cdae7aead2ae5ce7f346b59daaf1b17828785469b7d9bc33d1e64623"
+      },
+      "locked_server_jars": 787,
+      "shared_lock_sha256": "84f66083ed732c5bcbae34d66f46aa0e94cbf814c9fa334348f426bdc4270a27"
+    },
+    "0.1.0-dev.integrated.210-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "3473ba3ab53d9f4487e92e66eb46cec0c3c78b0ac96d03c4bf50f77f1eaee750",
+        "ATM10-Expanded-Server.zip": "8df2eb4c65d342b7bc61b8795121c6b334c39398978f3787fe0246402b1c626e"
+      },
+      "locked_server_jars": 786,
+      "shared_lock_sha256": "0c183e342caf62e03e0fb83aa2f08c43ac40f75ee355ea1d0e84994a0c4d28d3"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.210",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.209.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/claude-wave-construction/README.md": "37c3ad2bd568abfd94311b391f94028524b924184646d08c56c26c2da9eef83b",
+    "development/experiments/claude-wave-construction/SectorReadback.java": "8ccc83ebacc364465af35a780893828a31997f718284490122f0f4eb1d88e791",
+    "development/experiments/claude-wave-construction/build.py": "b4d78e16eb1dfe16e4d1b450e5a303b20cb87fe1fa47f03558664192a6b89724",
+    "development/experiments/claude-wave-construction/check_rejections.py": "c68e9e306a4d1c138f2be19aba385726634ffe21424e56e25beaf33c8ba0ea39",
+    "development/experiments/claude-wave-construction/layouts/factory_bay_module.plan.json": "aa254c8a175805aa8802b1dd9ec6ff69af0f8f396e85379121d799288c6e5feb",
+    "development/experiments/claude-wave-construction/layouts/factory_gable_end.plan.json": "8edaf42f50b45360649c38b3ed9cae0034895238f31324c3b5136f471287f9b6",
+    "development/experiments/claude-wave-construction/layouts/fission_containment_hall.plan.json": "8c020489615eef534617519ca5e3b1eb3e90faeea1dfa8f34bbff1b7bd148cd6",
+    "development/experiments/claude-wave-construction/layouts/port_quay_berth.plan.json": "2157951264ac42441a6e8736e34e0b912b3c533fb663de6123c0f20b43e1467d",
+    "development/experiments/claude-wave-construction/layouts/rail_double_track_segment.plan.json": "8bdd371ddc66bc3d8b4fb060ce0dec5ecdef99ed65902a2b8485c43f4793b717",
+    "development/experiments/claude-wave-construction/layouts/rail_halt_platform.plan.json": "f425ea55d202b440a87ad47c4835d1e842485fd75de6f43ecb8130988ca3b30d",
+    "development/experiments/claude-wave-construction/layouts/road_carriageway_segment.plan.json": "87ca0539c3f619bbaaa751da95a72e4e0000087f4fbaab3c5a0ae3eee1309f80",
+    "development/experiments/claude-wave-construction/layouts/road_crossroads_junction.plan.json": "6a017fa7f3b762448cf9d63130b825612109b0be5832452de7c944e2a34f5dc8",
+    "development/experiments/claude-wave-magic/industrial-concentrates/ConcentrateFixture.java": "78d466b9016fffce179c88d0fda61f6a1516683e32c80af64cf8acc2d6b1f9cf",
+    "development/experiments/claude-wave-magic/industrial-concentrates/README.md": "1c3880ec68b74559b895fb77647d16771666f24e435d7da80020ed5a913f6156",
+    "development/experiments/claude-wave-magic/industrial-concentrates/build.py": "25bba7800e3631a4c320fb404c86e464263165d81da4336098c8ac02a129df69",
+    "development/experiments/claude-wave-magic/industrial-concentrates/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/industrial_concentrates.json": "df3c5ad024c68d1f51ed8db0cc7849a2ce2ff3e550c95cd045738ede9f21ba06",
+    "development/experiments/claude-wave-magic/industrial-concentrates/negative_controls.py": "7779a47b00b8df4ff3a4ef5e02c7db5aab7c723752d8b77a97b7f83f749a2946",
+    "development/experiments/defense-residual-integrated209/CharmDepthMixin.java": "9b5e96391c2e1a89d9ab63cefdafbb236442a847b7d966551ab852ea1053b1ce",
+    "development/experiments/defense-residual-integrated209/README.md": "0e2136ee07db74a08df2e97c845c961e8dbfd48563452e18e6755b5eef0cc2d9",
+    "development/experiments/defense-residual-integrated209/REVIEW.md": "688f46bb230b8f93fc657b4f079305d361f08ecc36f7576ccb6a0368847c2fbf",
+    "development/experiments/defense-residual-integrated209/RelicResidualHook.java": "78850769f90d3d2388825f8c5eb6f672b2485af9f8f9090680188eba35bc2210",
+    "development/experiments/defense-residual-integrated209/SharedFloorFixture.java": "e74d9512642cdc3af0b7148ed8d3aab505ef373bb7aad9b01057a6d1cb614cb5",
+    "development/experiments/defense-residual-integrated209/SinkingResistance.java": "8cdd5c49cd1a3bda77b65266d036018b9dc9c5634ef1c4a5d3f4bef9a2683b42",
+    "development/experiments/defense-residual-integrated209/build.py": "a7b2bcb3b925ff3628eec7278fdbfe5c0d8aff2d2627797881759d469d5b2412",
+    "development/experiments/defense-residual-integrated209/relic_lang.json": "3bc27d5a674af2fdff17a2b2ce3baede26a67f0d4bc5d8e65ecbf762b26520b7",
+    "development/experiments/exploration-loot-integrated208/README.md": "b44d54200af35300eafe966ce44acb34aee45eb4a0d85465529d1bff8c239549",
+    "development/experiments/exploration-loot-integrated208/build.py": "020b9172e78ac324ecaf52e14d217d119e1f322f487e8581f0e7e26118abd514",
+    "development/experiments/exploration-loot-integrated208/routes.json": "6fdff2090ed07d93442a21a155e38008c16db12c0dcda238ce8c6b4c104e95e9",
+    "development/experiments/industrial-brewing-integrated209/README.md": "f1091547501aa40f1987244002a44b06ced7d5155c98ef08c8aec708d0bb64af",
+    "development/experiments/industrial-brewing-integrated209/build.py": "535d1139ec79d73f1c0d710c17d9a0478900b87da28bb6ee52ce3b0e08519eab",
+    "development/experiments/industrial-brewing-integrated209/industrial_concentrates.json": "d507cccb5639a0f772b8ffa47b6329325eb5c6d6945b3544997210f274865d08",
+    "development/experiments/iron-furnaces-prismarine-fuel-hold/PrismarineFuelFixture.java": "d0fbc3ca8812fb8289e0c6bafdc698c33cf58054926e1fd727055fa9ebf1d46e",
+    "development/experiments/iron-furnaces-prismarine-fuel-hold/README.md": "4d13c71b23100a955553b0bb1abd2442a2ff145f513e0012bf429e717939f03d",
+    "development/experiments/iron-furnaces-prismarine-fuel-hold/build.py": "f7dc03c4403d95663e8c6c7fe1030db12b456b66f868e173fbc985ea4a530d30",
+    "development/experiments/iron-furnaces-prismarine-fuel-hold/kubejs/server_scripts/atm10expanded/iron_furnaces_prismarine_fuel_hold.js": "b9a3c3a9f0f7a120c07bdb8fc00cf5b674e0dc8dcdf959e48d9093bd4f5de477"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

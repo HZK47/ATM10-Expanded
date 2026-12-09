@@ -1,0 +1,157 @@
+{
+  "id": "road_carriageway_segment",
+  "title": "Carriageway Segment",
+  "category": "roads",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Chunk-pitch two-lane road with raised slab footways and staggered lantern posts.",
+  "setup": "Place on level ground with Y0 at the surface. Chain segments north and south at a 16-block pitch, or join a Crossroads Junction at either end. The air cells clear a 4-high corridor. Lantern posts sit on the outer footway edge.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "two_lane_road",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "Carriageway",
+      "min": [
+        2,
+        1,
+        0
+      ],
+      "max": [
+        8,
+        4,
+        15
+      ],
+      "floor_any": [
+        "minecraft:gray_concrete",
+        "minecraft:yellow_concrete"
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "C": "minecraft:gray_concrete",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "L_.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__......._L",
+        "__.......__",
+        "__.......__",
+        "__.......__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "l..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........l",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    }
+  ]
+}

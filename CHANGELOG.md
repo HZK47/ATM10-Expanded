@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.210
+
+- Adds five dimension-scoped structure loot paths under the existing End progression index.
+- Stops new Prismarine Shard generator burns and preserves other fuels and existing paid fuel credit.
+- Reconciles the shared relic damage floor, adds six industrial brew passes, and adds eight infrastructure plans in two native formats.
+
 ## Integrated.209
 
 - Adds durable Abyssal Trial replay protection, personal mastery milestones and a bounded Deep loot path.

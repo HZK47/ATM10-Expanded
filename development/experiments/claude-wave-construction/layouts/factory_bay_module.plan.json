@@ -1,0 +1,260 @@
+{
+  "id": "factory_bay_module",
+  "title": "Factory Bay Module",
+  "category": "factories",
+  "progression": "mid",
+  "approach": "south",
+  "detail": "Repeatable 16-block hall bay with two machine bays, a marked aisle, clerestory glass and a skylight.",
+  "setup": "Chain bays north to south at a 16-block pitch and close each end with a Factory Gable End. Machines stand in the two 4-wide bays. Keep the 4-wide grey aisle clear for carts and walking. Route cables and pipes along the walls above the bays.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "factory_floor",
+      "layers": 1
+    },
+    {
+      "edge": "south",
+      "profile": "factory_floor",
+      "layers": 1
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "West machine bay",
+      "min": [
+        1,
+        1,
+        0
+      ],
+      "max": [
+        4,
+        5,
+        15
+      ],
+      "floor": "minecraft:smooth_stone"
+    },
+    {
+      "name": "East machine bay",
+      "min": [
+        11,
+        1,
+        0
+      ],
+      "max": [
+        14,
+        5,
+        15
+      ],
+      "floor": "minecraft:smooth_stone"
+    },
+    {
+      "name": "Central aisle",
+      "min": [
+        6,
+        1,
+        0
+      ],
+      "max": [
+        9,
+        5,
+        15
+      ],
+      "floor": "minecraft:gray_concrete"
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Hall interior",
+      "min": [
+        1,
+        1,
+        0
+      ],
+      "max": [
+        14,
+        6,
+        15
+      ]
+    }
+  ],
+  "palette": {
+    "A": "minecraft:polished_andesite",
+    "C": "minecraft:gray_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "G": "minecraft:glass",
+    "Y": "minecraft:yellow_concrete",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]",
+    "s": "minecraft:smooth_stone"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss",
+        "sssssYCCCCYsssss"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A..............A"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "D..............D",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G",
+        "G..............G"
+      ]
+    },
+    {
+      "y": 6,
+      "rows": [
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A...h......h...A",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "D..............D",
+        "A..............A",
+        "A..............A",
+        "A..............A",
+        "A...h......h...A",
+        "A..............A",
+        "A..............A",
+        "A..............A"
+      ]
+    },
+    {
+      "y": 7,
+      "rows": [
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss",
+        "sssssssGGsssssss"
+      ]
+    }
+  ]
+}

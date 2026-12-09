@@ -1,0 +1,167 @@
+{
+  "id": "rail_double_track_segment",
+  "title": "Double Track Segment",
+  "category": "rail",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Chunk-pitch twin minecart line on an andesite bed with slab cesses and walkways.",
+  "setup": "Place with Y0 at the bed level on solid ground. Rails run north to south at X3 and X7. Chain segments at a 16-block pitch and insert a Halt Platform anywhere in the run. Add powered rails or detector rails yourself where a route needs them.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "double_track",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "double_track",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "West track gauge",
+      "min": [
+        3,
+        2,
+        0
+      ],
+      "max": [
+        3,
+        4,
+        15
+      ]
+    },
+    {
+      "name": "East track gauge",
+      "min": [
+        7,
+        2,
+        0
+      ],
+      "max": [
+        7,
+        4,
+        15
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "-": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "R": "minecraft:rail[shape=north_south,waterlogged=false]",
+    "S": "minecraft:stone_bricks",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "a": "minecraft:andesite",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "L_-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-_L",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "l..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........l",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    }
+  ]
+}
