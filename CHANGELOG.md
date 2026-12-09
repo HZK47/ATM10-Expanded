@@ -1,5 +1,10 @@
 # Source checkpoints
 
+## Integrated.207
+
+- Repairs the original Lead and Silver Arc Furnace plate reclaim recipes at native cost.
+- Synchronizes Dirt and Coarse Dirt quotes and their compiled minima with Gravel while preserving native factory recipes.
+
 ## Integrated.206
 
 - Resolves 21 Goety and Apotheosis gem overlaps, preserving native gear bonuses and Goety Dark Wand roles.

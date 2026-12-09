@@ -1,0 +1,9 @@
+# Paid earthen recovery prices
+
+REPL-01 and REPL-02. Plain Dirt, Coarse Dirt and Gravel have the same paid quote of 10 Earth per item. The native vanilla and Modern Industrialization recipes turn one Dirt and one Gravel into two Coarse Dirt. The existing Immersive Engineering Crusher and Botany Pots operations can return Dirt. At equal quotes, crafting conserves quoted stock and the Crusher still charges its native processing cost. The prior 14-Earth price for Dirt and Coarse Dirt created a 96,000-FE difference in quoted stock on the four-item vanilla recipe. This comparison uses paid stock equivalents.
+
+The existing native discovery and one-item order still apply. Keep both the KubeJS offer and the compiled minimum in sync. Dirt, Coarse Dirt, Gravel, Sand and Red Sand retain their selected disintegration exclusions. XyCraft declares a one-Gravel recipe with Sand and Dirt outputs. Its selected Centrifuge state validator is unfinished. The audit reports only the hypothetical stock comparison. The build preserves the registered recipe data and the explicit disintegration exclusions.
+
+Run `python -B development/experiments/replication-policy/earthen-recovery-prices/build.py` from the authoritative workspace. It verifies the exact four Integrated.206 predecessor pairs, rebuilds the native mining enum from its existing source, checks its exact before/after floors, and retargets the complete selected dependency closure. Only the mining enum and required artifact metadata change. Bring the matching server-side KubeJS overlay and all artifact successors into the same candidate.
+
+Existing saved player and custody records retain their schemas. Roll back by restoring the stopped prior matching package and any corresponding world and receipt backup. Detached checks cover generated code and native recipe resources. Installed recipe reload and live pricing remain open.
