@@ -1,0 +1,25 @@
+{
+  "name": "ATM10 Expanded Roller Skate Residual",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "roller-skate-residual": {
+      "requires": {
+        "relics": "0.12.11"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxskateresidual",
+          "version": "0.1.0",
+          "path": "testing/claude-lead216-combat03/atmx-roller-skate-residual-0.1.0.jar",
+          "side": "both",
+          "sha256": "94e98333eb2f83a283b9a1713c370f62ee80948d87b0b7c4638143199a9b07e9",
+          "source": "development/experiments/claude-lead216-combat03"
+        }
+      ]
+    }
+  }
+}

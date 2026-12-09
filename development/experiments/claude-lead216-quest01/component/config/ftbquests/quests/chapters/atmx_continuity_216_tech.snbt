@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_216_tech"
+	group: "2B51AC12041E3F89"
+	icon: { id: "minecraft:spyglass" }
+	id: "739E6645E931975F"
+	order_index: 101
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "50337985132976D5", linked_quest: "31B73D16C0199785", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "4792F9F252247443", linked_quest: "0436D710277CEF3C", shape: "diamond", x: 4.0d, y: 0.0d }
+		{ id: "18296C555045B854", linked_quest: "18A35A8D05315E65", shape: "diamond", x: 5.5d, y: 0.0d }
+		{ id: "7E7A0DB43F8658D5", linked_quest: "2BC1D48010711902", shape: "diamond", x: 7.0d, y: 0.0d }
+		{ id: "15BC342F17982BCA", linked_quest: "48BE7DAC5082044D", shape: "rsquare", x: 0.0d, y: 1.5d }
+		{ id: "3614249D0610D4BB", linked_quest: "4C558E707BA1D318", shape: "diamond", x: 4.0d, y: 1.5d }
+		{ id: "3A60C6233E2A2208", linked_quest: "483FD3F29748EF19", shape: "diamond", x: 5.5d, y: 1.5d }
+		{ id: "44C10C01DF79F6D8", linked_quest: "01C0DC225CB25A0C", shape: "rsquare", x: 0.0d, y: 3.0d }
+		{ id: "30C5EAF4F936C177", linked_quest: "35BC118040E7428F", shape: "rsquare", x: 1.5d, y: 3.0d }
+		{ id: "5992DEC4BED2E431", linked_quest: "33E0DBAFBA8C4910", shape: "diamond", x: 4.0d, y: 3.0d }
+		{ id: "4FB3F10B5FEAA43C", linked_quest: "1C4F7B194741DC26", shape: "diamond", x: 5.5d, y: 3.0d }
+		{ id: "4010F53024A30327", linked_quest: "1DA7FBB0804044EC", shape: "diamond", x: 7.0d, y: 3.0d }
+		{ id: "44A06DBC5AFA2175", linked_quest: "7E3C84D7FCEC9D52", shape: "rsquare", x: 0.0d, y: 4.5d }
+		{ id: "4E5413BAC7A75E3D", linked_quest: "1036C720FFC7CC8A", shape: "diamond", x: 4.0d, y: 4.5d }
+		{ id: "1638C2FE1EA79938", linked_quest: "5376748F206D112C", shape: "diamond", x: 5.5d, y: 4.5d }
+		{ id: "6D50A2DEE360A674", linked_quest: "0AE930BA037DC565", shape: "rsquare", x: 0.0d, y: 6.0d }
+		{ id: "0C060AA27F0BB70B", linked_quest: "3F48B088370D0D1E", shape: "diamond", x: 4.0d, y: 6.0d }
+		{ id: "1B7FE08875359093", linked_quest: "7FB3EF3E5AFCFD74", shape: "diamond", x: 5.5d, y: 6.0d }
+		{ id: "444F2E494CC87E1B", linked_quest: "15551AC6C68E12E0", shape: "rsquare", x: 0.0d, y: 7.5d }
+		{ id: "557458C90BBAE241", linked_quest: "2007C4777705DB88", shape: "diamond", x: 4.0d, y: 7.5d }
+	]
+	quests: []
+}

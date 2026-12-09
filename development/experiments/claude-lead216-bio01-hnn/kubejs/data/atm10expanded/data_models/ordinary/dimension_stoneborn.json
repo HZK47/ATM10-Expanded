@@ -1,0 +1,19 @@
+{
+  "entity": "undergarden:stoneborn",
+  "name_color": "#6F7C85",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.dimension_stoneborn",
+  "fabricator_drops": [
+    {
+      "id": "undergarden:depthrock_pebble",
+      "count": 1
+    }
+  ]
+}

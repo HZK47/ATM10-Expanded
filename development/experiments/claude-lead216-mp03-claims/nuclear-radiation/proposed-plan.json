@@ -1,0 +1,22 @@
+{
+  "name": "ATM10 Expanded Nuclear Radiation Reach Hold",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "nuclear-radiation-reach-hold": {
+      "depends_on": [
+        "native-fusion"
+      ],
+      "overlays": [
+        {
+          "source": "testing/claude-lead216-mp03-claims/nuclear-radiation/config/nuclear_radiation-radiation.toml",
+          "destination": "config/nuclear_radiation-radiation.toml",
+          "sha256": "67137870bc8be38557102043246181dc11dac78477ac330978934f39e50a10ae"
+        }
+      ]
+    }
+  }
+}

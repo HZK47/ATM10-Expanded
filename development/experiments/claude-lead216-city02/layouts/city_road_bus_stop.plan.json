@@ -1,0 +1,160 @@
+{
+  "id": "city_road_bus_stop",
+  "title": "Bus Stop Carriageway",
+  "category": "roads",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Carriageway segment with a roofed shelter on the east footway, two stair seats and a hanging lantern.",
+  "setup": "Joins like a Carriageway Segment at 16-block pitch. The shelter sits on the east footway: spruce slab roof on two log posts, two stair seats facing the road and one hanging lantern. Add benches, signs or a Colony stop yourself.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "two_lane_road",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "Carriageway",
+      "min": [
+        2,
+        1,
+        0
+      ],
+      "max": [
+        8,
+        4,
+        15
+      ],
+      "floor_any": [
+        "minecraft:gray_concrete",
+        "minecraft:yellow_concrete"
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "C": "minecraft:gray_concrete",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]",
+    "w": "minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+    "~": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCYCCCSS",
+        "SSCCCCCCCSS",
+        "SSCCCCCCCSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "__.......__",
+        "L_.......__",
+        "__......._L",
+        "__.......__",
+        "__......._w",
+        "__......._w",
+        "__.......__",
+        "__......._L",
+        "__.......__",
+        "__......._L",
+        "__.......__",
+        "__.......__",
+        "__.......__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "..........L",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "..........L",
+        "...........",
+        ".........h.",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "l..........",
+        ".........~~",
+        ".........~~",
+        ".........~~",
+        ".........~~",
+        ".........~~",
+        ".........~~",
+        "...........",
+        "..........l",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # Source checkpoints
 
+## Integrated.217
+
+- Unblocks the paid HNN Spider route: spawn authority 0.4.2 with a public Spider reservation API, seven metadata-only dependent successors, materializer 0.1.11 and the defective Spider outcome bridge.
+- Adds two more HNN creature cohorts, aquatic and dimension routes and a guide, an earned Gravitite apiary, and the Kanthal Arc plate route.
+- Closes the RFTools Wither and Ender Dragon spawner farm, floors the Relics Roller Skate at a 10% attributed residual, adds an advanced paid Ignis rematch, and bounds Potion Charm infusion and the Eternal charm.
+- Makes Mekanism radiation exposure claim-aware and holds Nuclear Radiation item, chunk and block contamination.
+- Closes more replication loops (sponge, blaze, Venus sandstone, MoreRed plates, the Prismarine Quartz and Lapis branch), reprices the Powah Nitro cell, and adds city and colony equipment sectors, an SFM blast furnace feed and quest continuations.
+
 ## Integrated.216
 
 - Holds the Iron Furnaces gem and nether star generator fuels and the Industrial Foregoing Mycelial Nether Star generator recipe, which replantable Mystical Agriculture essence made free.

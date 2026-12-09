@@ -1,0 +1,26 @@
+{
+  "name": "ATM10 Expanded REPL-03 recycling loop closure (quartz laser, Utilitarian ice unpack, gem crusher bonus)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-repl03": {
+      "requires": {
+        "kubejs": "2101.7.2-build.381",
+        "alltheores": "3.2.0",
+        "actuallyadditions": "1.3.26",
+        "utilitarian": "1.21.1-0.19.2"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-repl03/kubejs/server_scripts/atmx_repl03_recycling.js",
+          "destination": "kubejs/server_scripts/atmx_repl03_recycling.js",
+          "side": "server",
+          "sha256": "04fd3463428587a2de40200b671701285dd0d7e1ff672b0e343ea18135a73cb3"
+        }
+      ]
+    }
+  }
+}

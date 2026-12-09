@@ -1,0 +1,83 @@
+{
+  "name": "ATM10 Expanded Colony Equipment Sectors (proposed by claude-lead216-city01)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-city01-equipment-sectors": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "structurize": "1.0.839-1.21.1",
+        "minecolonies": "1.1.1420-1.21.1-snapshot",
+        "patchouli": "1.21.1-93-NEOFORGE"
+      },
+      "overlays": [
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/decorations/civic/city01_survey_office.blueprint",
+          "destination": "blueprints/atmx_colony_equipment_sectors/decorations/civic/city01_survey_office.blueprint",
+          "sha256": "ae589f50501d1b765d31b20b78996a7c80903c24b19848f73695bbc60d9246b5"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/decorations/factories/city01_builder_storage_annex.blueprint",
+          "destination": "blueprints/atmx_colony_equipment_sectors/decorations/factories/city01_builder_storage_annex.blueprint",
+          "sha256": "440a498356bc16d63a8c686f53188e739672abeec45382fc265a962c9c4d8b61"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/decorations/factories/city01_smelter_hall.blueprint",
+          "destination": "blueprints/atmx_colony_equipment_sectors/decorations/factories/city01_smelter_hall.blueprint",
+          "sha256": "1be5e190811eab82d2f2aa13a7b9b5d57bb91dcf003be5ad40e42c80ada7c7de"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/decorations/reactors/city01_reactor_plant_room.blueprint",
+          "destination": "blueprints/atmx_colony_equipment_sectors/decorations/reactors/city01_reactor_plant_room.blueprint",
+          "sha256": "b308d59ddadc3d910381d8588470fcc4659405ab53615f0d166b655b12bdd31c"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/icon.png",
+          "destination": "blueprints/atmx_colony_equipment_sectors/icon.png",
+          "sha256": "f448a5feb5377bc600f43b1bd0a95d3ddb127abd471c316b36e2ea04451c8c5a"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/blueprints/atmx_colony_equipment_sectors/pack.json",
+          "destination": "blueprints/atmx_colony_equipment_sectors/pack.json",
+          "sha256": "4b6ab5fc3ed99f88ef174220bf54d05516979f814e37f121077234255f66ecf6"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/config/atm10expanded/colony_equipment_sectors.json",
+          "destination": "config/atm10expanded/colony_equipment_sectors.json",
+          "sha256": "baa836963477b35b977dd9d739cae5708ab1b484bc6ea5b2b71b2c9b84679a0d"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/colony_equipment_sectors.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/colony_equipment_sectors.json",
+          "sha256": "0542f7aa65d7fc292439dd7ca6107f5b278c337dcc5a61b4a739c55db528090d"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/schematics/atmx_city01_builder_storage_annex.nbt",
+          "destination": "schematics/atmx_city01_builder_storage_annex.nbt",
+          "sha256": "3056915c7bbe19bddf1655ad892076a0e28d87e2f17ad7d21f46ebda69507b3f"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/schematics/atmx_city01_reactor_plant_room.nbt",
+          "destination": "schematics/atmx_city01_reactor_plant_room.nbt",
+          "sha256": "8fe2f0de47c80c167a8c443d600f0669f60b8071808f3da65134e0b323686817"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/schematics/atmx_city01_smelter_hall.nbt",
+          "destination": "schematics/atmx_city01_smelter_hall.nbt",
+          "sha256": "4ab177cfe6f3e3b96c8b1a41ea9d3f9294cf5be2c09acf1eb48df42a054f5710"
+        },
+        {
+          "source": "testing/claude-lead216-city01/build/schematics/atmx_city01_survey_office.nbt",
+          "destination": "schematics/atmx_city01_survey_office.nbt",
+          "sha256": "be7b8d901e940a76c5636566c7c1e80c4c808bceab0737ee99287f9be1080273"
+        }
+      ]
+    }
+  }
+}

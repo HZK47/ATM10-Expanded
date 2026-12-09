@@ -1,0 +1,196 @@
+{
+  "id": "city01_builder_storage_annex",
+  "title": "Builder Storage Annex",
+  "category": "factories",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Roofed annex that reserves owner storage space and three chest fitting pads behind a clear gray work lane.",
+  "setup": "Place your own chests or barrels on the yellow pads and inside the reserved storage volume. The Builder charges only for the shell. Placeholders keep the storage volume empty of shell blocks and untouched by clearing. Keep the gray lane open for carts and hand trucks.",
+  "budget": {
+    "max_blocks": 380,
+    "max_per_block": {
+      "minecraft:spruce_planks": 115
+    }
+  },
+  "joins": [],
+  "stations": [
+    {
+      "name": "Supply chest",
+      "item": "minecraft:chest",
+      "position": [
+        2,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Overflow chest",
+      "item": "minecraft:chest",
+      "position": [
+        3,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete",
+      "adjacent": "Supply chest"
+    },
+    {
+      "name": "Tool barrel",
+      "item": "minecraft:barrel",
+      "position": [
+        8,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Work lane",
+      "min": [
+        1,
+        1,
+        5
+      ],
+      "max": [
+        9,
+        3,
+        8
+      ],
+      "floor": "minecraft:gray_concrete"
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        4,
+        1,
+        9
+      ],
+      "max": [
+        6,
+        3,
+        9
+      ],
+      "floor": "minecraft:gray_concrete"
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Owner storage",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        9,
+        3,
+        3
+      ]
+    }
+  ],
+  "palette": {
+    "A": "minecraft:polished_andesite",
+    "C": "minecraft:gray_concrete",
+    "P": "minecraft:spruce_planks",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "a": "minecraft:andesite",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "AAAAAAAAAAA",
+        "AAAAAAAAAAA",
+        "AAYYAAAAYAA",
+        "AAAAAAAAAAA",
+        "AAAAAAAAAAA",
+        "ACCCCCCCCCA",
+        "ACCCCCCCCCA",
+        "ACCCCCCCCCA",
+        "ACCCCCCCCCA",
+        "AAAACCCAAAA"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "SaaaSaaaSaS",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "Saaa...aSaS"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "SaaaSaaaSaS",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "Saaa...aSaS"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "SaaaSaaaSaS",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S..h...h..S",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "Saaa...aSaS"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "SaaaSaaaSaS",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S..c...c..S",
+        "a.........a",
+        "a.........a",
+        "a.........a",
+        "S.........S",
+        "SaaaSaaaSaS"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP",
+        "PPPPPPPPPPP"
+      ]
+    }
+  ]
+}

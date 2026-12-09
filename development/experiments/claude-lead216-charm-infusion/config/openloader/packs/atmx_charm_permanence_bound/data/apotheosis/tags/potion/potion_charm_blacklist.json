@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:strength",
+    "minecraft:long_strength",
+    "minecraft:strong_strength",
+    "minecraft:turtle_master",
+    "minecraft:long_turtle_master",
+    "minecraft:strong_turtle_master",
+    "apothic_attributes:flying",
+    "apothic_attributes:long_flying",
+    "apothic_attributes:extra_long_flying",
+    "apothic_attributes:vitality",
+    "apothic_attributes:long_vitality",
+    "apothic_attributes:strong_vitality",
+    "apothic_attributes:knowledge",
+    "apothic_attributes:long_knowledge",
+    "apothic_attributes:strong_knowledge",
+    "apothic_attributes:resistance",
+    "apothic_attributes:long_resistance",
+    "apothic_attributes:strong_resistance",
+    "apothic_attributes:absorption",
+    "apothic_attributes:long_absorption",
+    "apothic_attributes:strong_absorption"
+  ]
+}

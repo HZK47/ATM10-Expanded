@@ -1,0 +1,29 @@
+[
+  {
+    "entity": "creeperoverhaul:birch_creeper",
+    "outputs": [
+      "minecraft:gunpowder"
+    ],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#C9D6B5",
+    "trivia": "Birch Creepers lurk in birch forests. Each successful prediction gives one Gunpowder; the log drop is not modeled."
+  },
+  {
+    "entity": "forbidden_arcanus:lost_soul",
+    "outputs": [
+      "forbidden_arcanus:soul"
+    ],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#7FD3E6",
+    "trivia": "Lost Souls drift across the Overworld at night. Each successful prediction gives one Soul."
+  },
+  {
+    "entity": "irons_spellbooks:necromancer",
+    "outputs": [
+      "irons_spellbooks:arcane_essence"
+    ],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#6E3FA0",
+    "trivia": "Necromancers walk the Overworld with their undead. Their scroll is chance-gated, so a successful prediction gives one Arcane Essence."
+  }
+]

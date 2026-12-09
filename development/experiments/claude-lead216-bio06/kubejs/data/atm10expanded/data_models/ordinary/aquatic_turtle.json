@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:turtle",
+  "name_color": "#5E9B63",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.aquatic_turtle",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:seagrass",
+      "count": 1
+    }
+  ]
+}

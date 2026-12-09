@@ -1,0 +1,19 @@
+{
+  "entity": "irons_spellbooks:necromancer",
+  "name_color": "#6E3FA0",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.cohortb_necromancer",
+  "fabricator_drops": [
+    {
+      "id": "irons_spellbooks:arcane_essence",
+      "count": 1
+    }
+  ]
+}

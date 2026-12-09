@@ -1,0 +1,17 @@
+{
+  "name": "Aquatic and Dimension Hunters",
+  "icon": "hostilenetworks:blank_data_model",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Find a wild specimen",
+      "text": "Use a Blank Data Model on a living wild specimen. Dolphins, Sea Turtles, Man O' Wars, Shrimp and Tuna live in the oceans. Tiny Birds fly through the Twilight Forest, Stoneborn wander the Undergarden, and Beehemoths and Honey Slimes live in the Bumblezone. A spawner, command or converted specimen is refused."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Produce one drop at a time",
+      "text": "Train the model through the standard tiers and supply one Prediction Matrix per simulation. The Simulation Chamber uses 128 FE/t for the Man O' War and Beehemoth and 64 FE/t for the others. Each successful prediction lets you choose a listed drop in the Loot Fabricator: Cod, Seagrass, String or Phantom Membrane, Shrimp, Raw Tuna, Feather, Depthrock Pebble, Bee Stinger or Sugar."
+    }
+  ]
+}

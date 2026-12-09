@@ -1,0 +1,24 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_216_gear"
+	group: "15E5B587D291A4AA"
+	icon: { id: "minecraft:spyglass" }
+	id: "2D402E3C68899813"
+	order_index: 101
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "223745C3094B64C9", linked_quest: "2B9AF0D6ED8BA628", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "346B2E2AC76A2B2B", linked_quest: "55A9EB63F4964FCF", shape: "rsquare", x: 1.5d, y: 0.0d }
+		{ id: "0700D5FEB23362D0", linked_quest: "69DC401508AB51D9", shape: "diamond", x: 4.0d, y: 0.0d }
+		{ id: "70BD3423D93BFE72", linked_quest: "69DE488D5D17BA04", shape: "diamond", x: 5.5d, y: 0.0d }
+		{ id: "3480C33431BB8631", linked_quest: "02A53188CA4B84D9", shape: "diamond", x: 7.0d, y: 0.0d }
+		{ id: "65C542F44B8A1887", linked_quest: "074EC1E636CD6605", shape: "rsquare", x: 0.0d, y: 1.5d }
+		{ id: "61DEE6AE2321DADD", linked_quest: "0C5EA269351A5A1B", shape: "diamond", x: 4.0d, y: 1.5d }
+		{ id: "178311D6A08BB04D", linked_quest: "0E2324B54793BBE0", shape: "diamond", x: 5.5d, y: 1.5d }
+		{ id: "64938F8B72A16138", linked_quest: "645E507F78853862", shape: "diamond", x: 7.0d, y: 1.5d }
+		{ id: "7E78B13D0FF38E40", linked_quest: "074EC1E636CD6605", shape: "rsquare", x: 0.0d, y: 3.0d }
+		{ id: "64ACF7E702E1EC90", linked_quest: "09C2D7D59221E5A9", shape: "diamond", x: 4.0d, y: 3.0d }
+		{ id: "4E2AE86C6EADC46B", linked_quest: "43F8C75E804FB75C", shape: "diamond", x: 5.5d, y: 3.0d }
+	]
+	quests: []
+}

@@ -1,0 +1,51 @@
+{
+  "name": "ATM10 Expanded Paid HNN Aquatic Routes",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "hnn-aquatic-routes": {
+      "depends_on": [
+        "hnn-wildlife"
+      ],
+      "requires": {
+        "hostilenetworks": "6.6.0",
+        "biomeswevegone": "2.6.3",
+        "sushigocrafting": "0.6.7",
+        "kubejs": "2101.7.2-build.381"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/assets/atm10expanded_aquatic_routes/lang/en_us.json",
+          "destination": "kubejs/assets/atm10expanded_aquatic_routes/lang/en_us.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/data/atm10expanded/data_models/ordinary/aquatic_dolphin.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/aquatic_dolphin.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/data/atm10expanded/data_models/ordinary/aquatic_man_o_war.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/aquatic_man_o_war.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/data/atm10expanded/data_models/ordinary/aquatic_shrimp.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/aquatic_shrimp.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/data/atm10expanded/data_models/ordinary/aquatic_tuna.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/aquatic_tuna.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/data/atm10expanded/data_models/ordinary/aquatic_turtle.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/aquatic_turtle.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio06/kubejs/server_scripts/atmx_hnn_aquatic_routes.js",
+          "destination": "kubejs/server_scripts/atmx_hnn_aquatic_routes.js"
+        }
+      ]
+    }
+  }
+}

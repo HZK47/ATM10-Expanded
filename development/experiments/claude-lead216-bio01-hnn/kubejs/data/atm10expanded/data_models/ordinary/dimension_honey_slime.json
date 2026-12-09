@@ -1,0 +1,19 @@
+{
+  "entity": "the_bumblezone:honey_slime",
+  "name_color": "#D9A441",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.dimension_honey_slime",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:sugar",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_216_resources"
+	group: "6614EE2378B8AFB9"
+	icon: { id: "minecraft:spyglass" }
+	id: "356B309CD7EB7497"
+	order_index: 101
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "22AC958EEACCBDDC", linked_quest: "39E822440E7D2E04", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "0C297C613B49B2C5", linked_quest: "7622ADFDCB5BED0C", shape: "diamond", x: 4.0d, y: 0.0d }
+	]
+	quests: []
+}

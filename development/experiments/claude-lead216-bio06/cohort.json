@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "minecraft:dolphin",
+    "outputs": ["minecraft:cod"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#4FA3C7",
+    "trivia": "Dolphins patrol warm and lukewarm oceans. A successful prediction gives one Raw Cod."
+  },
+  {
+    "entity": "minecraft:turtle",
+    "outputs": ["minecraft:seagrass"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#5E9B63",
+    "trivia": "Sea Turtles nest on warm beaches. Their Bowl drop needs a lightning strike, so the model yields one Seagrass."
+  },
+  {
+    "entity": "biomeswevegone:man_o_war",
+    "outputs": ["minecraft:string", "minecraft:phantom_membrane"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#6B6FD6",
+    "trivia": "Man O' Wars drift through Biomes You'll Go oceans. A successful prediction gives one String or one Phantom Membrane."
+  },
+  {
+    "entity": "sushigocrafting:shrimp",
+    "outputs": ["sushigocrafting:shrimp"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#E8896A",
+    "trivia": "Shrimp scuttle through shallow water. A successful prediction gives one Shrimp."
+  },
+  {
+    "entity": "sushigocrafting:tuna",
+    "outputs": ["sushigocrafting:raw_tuna"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#B33F4E",
+    "trivia": "Tuna shoal in open water. Bone Meal is a chance drop, so the model yields one Raw Tuna."
+  }
+]

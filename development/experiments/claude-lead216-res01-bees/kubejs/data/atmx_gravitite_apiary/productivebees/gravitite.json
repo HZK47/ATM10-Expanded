@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#8E7CC3",
+  "secondaryColor": "#4B3F72",
+  "tertiaryColor": "#D9CCFF",
+  "particleColor": "#B9A7F0",
+  "flowerBlock": "aether:enchanted_gravitite",
+  "breedingItem": "aether:enchanted_gravitite",
+  "renderer": "default_crystal",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ]
+}

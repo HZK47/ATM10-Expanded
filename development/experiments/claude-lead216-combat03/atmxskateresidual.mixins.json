@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.skateresidual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RollerSkateResidualMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

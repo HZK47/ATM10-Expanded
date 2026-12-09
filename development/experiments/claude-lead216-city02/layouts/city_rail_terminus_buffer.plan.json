@@ -1,0 +1,162 @@
+{
+  "id": "city_rail_terminus_buffer",
+  "title": "Rail Terminus Buffer",
+  "category": "rail",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Double track that ends at two stone-brick buffer stops with a raised apron behind them.",
+  "setup": "Joins a Double Track Segment at the north edge. Both lines end at a buffer block two high. The apron behind the buffers stays open for walking. Add detector or powered rails yourself; the buffer only stops a cart that has no power.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "double_track",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "West track gauge",
+      "min": [
+        3,
+        2,
+        0
+      ],
+      "max": [
+        3,
+        4,
+        13
+      ]
+    },
+    {
+      "name": "East track gauge",
+      "min": [
+        7,
+        2,
+        0
+      ],
+      "max": [
+        7,
+        4,
+        13
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "-": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "R": "minecraft:rail[shape=north_south,waterlogged=false]",
+    "S": "minecraft:stone_bricks",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "a": "minecraft:andesite",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS",
+        "SSaaaaaaaSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "L_-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-__",
+        "__-R-.-R-_L",
+        "__-R-.-R-__",
+        "__-S-.-S-__",
+        "__---.---__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...S...S...",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "L..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........L",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "l..........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "..........l",
+        "...........",
+        "...........",
+        "..........."
+      ]
+    }
+  ]
+}

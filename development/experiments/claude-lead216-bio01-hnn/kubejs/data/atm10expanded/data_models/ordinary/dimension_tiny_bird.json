@@ -1,0 +1,19 @@
+{
+  "entity": "twilightforest:tiny_bird",
+  "name_color": "#7FB069",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.dimension_tiny_bird",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:feather",
+      "count": 1
+    }
+  ]
+}

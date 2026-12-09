@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.radiationclaims.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "RadiationLevelDataClaimMixin",
+    "RadiationManagerClaimMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

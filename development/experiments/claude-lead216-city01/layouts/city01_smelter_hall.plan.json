@@ -1,0 +1,204 @@
+{
+  "id": "city01_smelter_hall",
+  "title": "Smelter Hall",
+  "category": "factories",
+  "progression": "mid",
+  "approach": "south",
+  "detail": "Deepslate and stone hall with four vanilla furnace pads, an anvil pad, a reserved flue volume and a clear work lane.",
+  "setup": "Fit two Blast Furnaces and a Smoker on the first pads and an Anvil on the last. Keep the reserved volume above them free for hoppers, chests and your own flues. The Builder never clears reserved space and charges only the shell.",
+  "budget": {
+    "max_blocks": 400,
+    "max_per_block": {
+      "minecraft:deepslate_tiles": 170
+    }
+  },
+  "joins": [],
+  "stations": [
+    {
+      "name": "West Blast Furnace",
+      "item": "minecraft:blast_furnace",
+      "position": [
+        2,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "East Blast Furnace",
+      "item": "minecraft:blast_furnace",
+      "position": [
+        3,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete",
+      "adjacent": "West Blast Furnace"
+    },
+    {
+      "name": "Smoker",
+      "item": "minecraft:smoker",
+      "position": [
+        6,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Anvil",
+      "item": "minecraft:anvil",
+      "position": [
+        9,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Work lane",
+      "min": [
+        1,
+        1,
+        5
+      ],
+      "max": [
+        10,
+        3,
+        8
+      ],
+      "floor": "minecraft:gray_concrete"
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        5,
+        1,
+        9
+      ],
+      "max": [
+        7,
+        3,
+        9
+      ]
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Furnace line and flues",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        10,
+        4,
+        3
+      ]
+    }
+  ],
+  "palette": {
+    "C": "minecraft:gray_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "d": "minecraft:polished_deepslate",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "dddddddddddd",
+        "dddddddddddd",
+        "ddYYddYddYdd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dCCCCCCCCCCd",
+        "dCCCCCCCCCCd",
+        "dCCCCCCCCCCd",
+        "dCCCCCCCCCCd",
+        "dddddddddddd"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..h....h..D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..c....c..D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSDSSSDSSD"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD"
+      ]
+    }
+  ]
+}

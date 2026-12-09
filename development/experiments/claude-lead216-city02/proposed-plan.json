@@ -1,0 +1,83 @@
+{
+  "name": "ATM10 Expanded City Sectors (proposed by claude-lead216-city02)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-city02-city-sectors": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "structurize": "1.0.839-1.21.1",
+        "minecolonies": "1.1.1420-1.21.1-snapshot",
+        "patchouli": "1.21.1-93-NEOFORGE"
+      },
+      "overlays": [
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/decorations/factories/city_factory_mezzanine_bay.blueprint",
+          "destination": "blueprints/atmx_city_sectors/decorations/factories/city_factory_mezzanine_bay.blueprint",
+          "sha256": "9d75d865014d79f7ee54bf16e8c321d15052397501194ae657f879f3200dabdc"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/decorations/rail/city_rail_terminus_buffer.blueprint",
+          "destination": "blueprints/atmx_city_sectors/decorations/rail/city_rail_terminus_buffer.blueprint",
+          "sha256": "098697c34cd1f4078a4aabf12c04baf082bd5ee281a7b5174650c657f1b711a4"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/decorations/roads/city_road_bus_stop.blueprint",
+          "destination": "blueprints/atmx_city_sectors/decorations/roads/city_road_bus_stop.blueprint",
+          "sha256": "87552e64d1cea209ef4efbfbe3cf75ffdb61a403df8264cf157c7dfcb1766f6c"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/decorations/roads/city_road_t_junction.blueprint",
+          "destination": "blueprints/atmx_city_sectors/decorations/roads/city_road_t_junction.blueprint",
+          "sha256": "a80e17c47c1e8bcd09a24db10eb1c22a8293087919c03b0169045cedcf6f1558"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/icon.png",
+          "destination": "blueprints/atmx_city_sectors/icon.png",
+          "sha256": "f448a5feb5377bc600f43b1bd0a95d3ddb127abd471c316b36e2ea04451c8c5a"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/blueprints/atmx_city_sectors/pack.json",
+          "destination": "blueprints/atmx_city_sectors/pack.json",
+          "sha256": "4611b89434d3fe032574517a3c694141c78deefa26d1e047a59ba8ee00d93157"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/config/atm10expanded/city_sectors.json",
+          "destination": "config/atm10expanded/city_sectors.json",
+          "sha256": "1445c84345148e0f2665443b2c45265ad3a2440dda626d1b33a5f5d5c8d2ab2c"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/city_sectors.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/city_sectors.json",
+          "sha256": "ba60941dcb653c70c9814242736a5a60ef97a782acf40b58b7a875be84d9e64e"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/schematics/atmx_city_factory_mezzanine_bay.nbt",
+          "destination": "schematics/atmx_city_factory_mezzanine_bay.nbt",
+          "sha256": "769481eddcd09aba360cd627d311c4c7e1f17b771ecb4c63db3f9831aba726a0"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/schematics/atmx_city_rail_terminus_buffer.nbt",
+          "destination": "schematics/atmx_city_rail_terminus_buffer.nbt",
+          "sha256": "431e1203fabe9776ed0b993efb80139eea8215be10c4331d595308066aa81103"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/schematics/atmx_city_road_bus_stop.nbt",
+          "destination": "schematics/atmx_city_road_bus_stop.nbt",
+          "sha256": "7934d8746714a4c737e3084d72178f4ffc4561e2b3c7cd4eca0ca4b39630e245"
+        },
+        {
+          "source": "testing/claude-lead216-city02/build/schematics/atmx_city_road_t_junction.nbt",
+          "destination": "schematics/atmx_city_road_t_junction.nbt",
+          "sha256": "b3894230a41f8c942adb6f963ad779990d9fd85fbeb82e7d70c67ead9cde74f1"
+        }
+      ]
+    }
+  }
+}

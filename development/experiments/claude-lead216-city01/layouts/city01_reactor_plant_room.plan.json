@@ -1,0 +1,211 @@
+{
+  "id": "city01_reactor_plant_room",
+  "title": "Reactor Plant Room",
+  "category": "reactors",
+  "progression": "late",
+  "approach": "south",
+  "detail": "Tall stone plant room beside a reactor hall, with Mekanism fitting pads and a reserved cable and pipe chase.",
+  "setup": "Place an Energy Cube, a Fluid Tank and a Chemical Tank on the pads, and route cables and pipes through the reserved chase to your reactor hall. The room is not containment and adds no machines or resources. The Builder charges only for the shell.",
+  "budget": {
+    "max_blocks": 440,
+    "max_per_block": {
+      "minecraft:deepslate_tiles": 185
+    }
+  },
+  "joins": [],
+  "stations": [
+    {
+      "name": "Energy Cube",
+      "item": "mekanism:basic_energy_cube",
+      "position": [
+        2,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Fluid Tank",
+      "item": "mekanism:basic_fluid_tank",
+      "position": [
+        4,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Chemical Tank",
+      "item": "mekanism:basic_chemical_tank",
+      "position": [
+        8,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Service floor",
+      "min": [
+        1,
+        1,
+        5
+      ],
+      "max": [
+        10,
+        3,
+        7
+      ],
+      "floor_any": [
+        "minecraft:polished_deepslate",
+        "minecraft:blue_concrete"
+      ]
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        5,
+        1,
+        9
+      ],
+      "max": [
+        7,
+        3,
+        9
+      ]
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Cable and pipe chase",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        10,
+        4,
+        3
+      ]
+    }
+  ],
+  "palette": {
+    "B": "minecraft:blue_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "d": "minecraft:polished_deepslate",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "dddddddddddd",
+        "dddddddddddd",
+        "ddYdYdddYddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dBBBBBBBBBBd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..h....h..D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSDSSSDSSD"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..c....c..D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSDSSSDSSD"
+      ]
+    },
+    {
+      "y": 6,
+      "rows": [
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD"
+      ]
+    }
+  ]
+}

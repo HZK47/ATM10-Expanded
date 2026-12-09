@@ -1,0 +1,19 @@
+{
+  "entity": "creeperoverhaul:birch_creeper",
+  "name_color": "#C9D6B5",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.cohortb_birch_creeper",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 1
+    }
+  ]
+}

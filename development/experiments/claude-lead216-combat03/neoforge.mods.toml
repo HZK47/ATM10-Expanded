@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxskateresidual"
+version="0.1.0"
+displayName="ATM10 Expanded Roller Skate Residual"
+description="Roller Skate skating resistance leaves at least one tenth of an attacked hit."
+
+[[mixins]]
+config="atmxskateresidual.mixins.json"
+
+[[dependencies.atmxskateresidual]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxskateresidual]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxskateresidual]]
+modId="relics"
+type="required"
+versionRange="[0.12.11]"
+ordering="AFTER"
+side="BOTH"

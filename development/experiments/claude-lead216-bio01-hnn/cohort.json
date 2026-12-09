@@ -1,0 +1,30 @@
+[
+  {
+    "entity": "twilightforest:tiny_bird",
+    "outputs": ["minecraft:feather"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#7FB069",
+    "trivia": "Tiny Birds flit through the Twilight Forest, Dense Forest and Lake biomes. Each successful prediction gives one Feather."
+  },
+  {
+    "entity": "undergarden:stoneborn",
+    "outputs": ["undergarden:depthrock_pebble"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#6F7C85",
+    "trivia": "Stoneborn wander the Undergarden forests. Each successful prediction gives one Depthrock Pebble."
+  },
+  {
+    "entity": "the_bumblezone:beehemoth",
+    "outputs": ["the_bumblezone:bee_stinger"],
+    "simulation_fe_per_tick": 128,
+    "name_color": "#E8B923",
+    "trivia": "Beehemoths drift over the Bumblezone's meadows and hive walls. Each successful prediction gives one Bee Stinger."
+  },
+  {
+    "entity": "the_bumblezone:honey_slime",
+    "outputs": ["minecraft:sugar"],
+    "simulation_fe_per_tick": 64,
+    "name_color": "#D9A441",
+    "trivia": "Honey Slimes bounce through the Bumblezone. Their slimeball is chance-gated, so a successful prediction gives one Sugar."
+  }
+]

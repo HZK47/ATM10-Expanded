@@ -1,0 +1,19 @@
+{
+  "entity": "forbidden_arcanus:lost_soul",
+  "name_color": "#7FD3E6",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.cohortb_lost_soul",
+  "fabricator_drops": [
+    {
+      "id": "forbidden_arcanus:soul",
+      "count": 1
+    }
+  ]
+}

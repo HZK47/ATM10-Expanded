@@ -1,0 +1,44 @@
+{
+  "name": "ATM10 Expanded HNN Cohort B",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "hnn-cohort-b": {
+      "depends_on": [
+        "hnn-wildlife"
+      ],
+      "requires": {
+        "hostilenetworks": "6.6.0",
+        "kubejs": "2101.7.2-build.381",
+        "creeperoverhaul": "4.0.6",
+        "forbidden_arcanus": "2.6.2",
+        "irons_spellbooks": "1.21.1-3.16.3"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-bio01-hnn-b/kubejs/assets/atm10expanded_cohort_b/lang/en_us.json",
+          "destination": "kubejs/assets/atm10expanded_cohort_b/lang/en_us.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio01-hnn-b/kubejs/data/atm10expanded/data_models/ordinary/cohortb_birch_creeper.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/cohortb_birch_creeper.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio01-hnn-b/kubejs/data/atm10expanded/data_models/ordinary/cohortb_lost_soul.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/cohortb_lost_soul.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio01-hnn-b/kubejs/data/atm10expanded/data_models/ordinary/cohortb_necromancer.json",
+          "destination": "kubejs/data/atm10expanded/data_models/ordinary/cohortb_necromancer.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-bio01-hnn-b/kubejs/server_scripts/atmx_hnn_cohort_b.js",
+          "destination": "kubejs/server_scripts/atmx_hnn_cohort_b.js"
+        }
+      ]
+    }
+  }
+}

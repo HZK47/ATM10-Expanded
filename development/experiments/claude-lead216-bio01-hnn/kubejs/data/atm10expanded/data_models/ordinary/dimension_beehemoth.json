@@ -1,0 +1,19 @@
+{
+  "entity": "the_bumblezone:beehemoth",
+  "name_color": "#E8B923",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.dimension_beehemoth",
+  "fabricator_drops": [
+    {
+      "id": "the_bumblezone:bee_stinger",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "ATM10 Expanded Arc Furnace Plate Recovery for Tin, Zinc, Platinum, Osmium and Uranium",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-res02": {
+      "requires": {
+        "alltheores": "3.2.0",
+        "immersiveengineering": "12.4.2-194"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-res02/kubejs/data/alltheores/recipe/arcfurnace/tin/from_plate.json",
+          "destination": "kubejs/data/alltheores/recipe/arcfurnace/tin/from_plate.json",
+          "sha256": "9e36c82afd2bc2f9325cc045daf8b4d4040e2b72805730c3f9bcc882b5150fbe"
+        },
+        {
+          "source": "development/experiments/claude-lead216-res02/kubejs/data/alltheores/recipe/arcfurnace/zinc/from_plate.json",
+          "destination": "kubejs/data/alltheores/recipe/arcfurnace/zinc/from_plate.json",
+          "sha256": "5a1b4c88f2dc21d212445e8c26b132bd5733907942acd22e8938a5ccf65d3b0a"
+        },
+        {
+          "source": "development/experiments/claude-lead216-res02/kubejs/data/alltheores/recipe/arcfurnace/platinum/from_plate.json",
+          "destination": "kubejs/data/alltheores/recipe/arcfurnace/platinum/from_plate.json",
+          "sha256": "6975c0219d8c114aa29bd5ab3fab20cdecfcac5e3af246835d881f4295b4b08a"
+        },
+        {
+          "source": "development/experiments/claude-lead216-res02/kubejs/data/alltheores/recipe/arcfurnace/osmium/from_plate.json",
+          "destination": "kubejs/data/alltheores/recipe/arcfurnace/osmium/from_plate.json",
+          "sha256": "4df294bda959afe8d8a4fc63b6a5c460cc043b9c6d049db075638e381f2e0511"
+        },
+        {
+          "source": "development/experiments/claude-lead216-res02/kubejs/data/alltheores/recipe/arcfurnace/uranium/from_plate.json",
+          "destination": "kubejs/data/alltheores/recipe/arcfurnace/uranium/from_plate.json",
+          "sha256": "72b01deb2edffb798d0480a0b93b58afbb264a24671a7495c09d25bb37b34126"
+        }
+      ]
+    }
+  }
+}

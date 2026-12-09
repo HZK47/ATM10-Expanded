@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.rftoolsbossguard.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "SpawnerBossMixin",
+    "SyringeBossMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "name": "ATM10 Expanded paid Spider route: authority 0.4.2, dependents and materializer 0.1.11 (proposed, 215-stellar-1 base)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-215-stellar-1"
+  ],
+  "component_replacements": {
+    "physical-spawn-authority": {
+      "previous_sha256": "fc9eada5a8465b24c02992ac7ddaa9b8323328e01f4e9e55570cd02f20569475",
+      "definition": {
+        "depends_on": [
+          "physical-spawners",
+          "progression-provenance",
+          "creature-mastery-records"
+        ],
+        "requires": {
+          "cataclysm": "3.33"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxspawnadmission",
+            "version": "0.4.2",
+            "path": "testing/claude-lead216-spider-chain/authority/atmx-physical-spawn-admission-0.4.2.jar",
+            "sha256": "a678f0899ddaab4dfff7065877eaabf520fb0f35f4336b13f3a536805b51009c",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/authority"
+          }
+        ]
+      }
+    },
+    "paid-ignis-rematch": {
+      "previous_sha256": "23bd01dd3975f0f1794d1575e660a91f7b305a009205bc2b34770f067e40226d",
+      "definition": {
+        "depends_on": [
+          "physical-spawn-authority",
+          "creature-mastery-records",
+          "ignis-personal-rewards",
+          "hnn-ignis-admission"
+        ],
+        "requires": {
+          "cataclysm": "3.33",
+          "placebo": "9.9.4"
+        },
+        "requires_inherited_publishers": {
+          "hostilenetworks": {
+            "version": "6.6.0",
+            "release_version": "1.21.1-6.6.0",
+            "sha256": "e001ae03bf41c033c7fed28980ea1076d75086a4e5292e37627969cbaa5a26d6"
+          }
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxignisrematch",
+            "version": "0.1.3.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-paid-ignis-rematch-0.1.3.2.jar",
+            "sha256": "02b5289267f674a46ff250fe123ebb9590a773fa75fc8d649dc0c795dd777d7b",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ]
+      }
+    },
+    "enrolled-spawner-tiers": {
+      "previous_sha256": "242c8c90c9eef8d5744eac4f8d53fc4acb804f14831727cd78df080ee389e20e",
+      "definition": {
+        "depends_on": [
+          "physical-spawn-authority"
+        ],
+        "requires": {
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39",
+          "apothic_spawners": "1.4.0"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxspawnertiers",
+            "version": "0.1.5.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-enrolled-spawner-tiers-0.1.5.2.jar",
+            "sha256": "e0149bd5fdf8b41ae1290450092a97e07b791823c9bf3a6855a5e34bba5cda4b",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ]
+      }
+    },
+    "industrial-paid-mob-duplicator": {
+      "previous_sha256": "71d732168ca7dd688e9eb709dc0f4e9b6ebe7ac74e9a975e9dad1cdcfe444506",
+      "definition": {
+        "depends_on": [
+          "physical-spawn-authority",
+          "enrolled-spawner-tiers",
+          "paid-ordinary-zombie",
+          "paid-ignis-rematch",
+          "field-manual"
+        ],
+        "requires": {
+          "industrialforegoing": "1.21-3.6.39",
+          "titanium": "4.0.52"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxduplicatorpaid",
+            "version": "0.2.0.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-if-duplicator-paid-0.2.0.2.jar",
+            "sha256": "0114f3e645fda03afd871e645f0365979f04bbc6f24d7506d03d8968fe1f817d",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ],
+        "overlays": [
+          {
+            "source": "development/experiments/industrial-shared-spawn-closure/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/industrial_paid_mob_duplicator.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/industrial_paid_mob_duplicator.json"
+          }
+        ]
+      }
+    },
+    "apothic-zombie-conversion-custody": {
+      "previous_sha256": "68c224a3d2e00cc56d2f69bfeb30b6fe25710684bf4e64feabeecb4596afc811",
+      "definition": {
+        "compiled": [
+          {
+            "mod_id": "atmxapothicconversion",
+            "version": "0.1.0.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-apothic-zombie-conversion-custody-0.1.0.2.jar",
+            "sha256": "f11be1b688bf8743377b777c389e5f5b9bc4c7aa64960673b325d398cd247553",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ],
+        "depends_on": [
+          "physical-spawn-authority",
+          "enrolled-spawner-tiers"
+        ],
+        "requires": {
+          "apothic_spawners": "1.4.0"
+        }
+      }
+    },
+    "managed-mob-tool-custody": {
+      "previous_sha256": "931bc06de73a88398b6fccf9956054af82e554fe47a1f2af015c14cd1379abec",
+      "definition": {
+        "compiled": [
+          {
+            "mod_id": "atmxmanagedmobcustody",
+            "version": "0.1.0.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-managed-mob-tool-custody-0.1.0.2.jar",
+            "sha256": "e80bcc81091661f7e6bb3441a0f710a878200842d9fee37616367e1bd68f94a2",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ],
+        "depends_on": [
+          "physical-spawn-authority",
+          "enrolled-spawner-tiers"
+        ],
+        "requires": {}
+      }
+    },
+    "apothic-skeleton-conversion-custody": {
+      "previous_sha256": "914b7561e816e7377b2b8041cdfb0d36a46f1b5b8af74e255f5c423147609c04",
+      "definition": {
+        "depends_on": [
+          "physical-spawn-authority",
+          "physical-spawners"
+        ],
+        "requires": {
+          "apothic_spawners": "1.4.0"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxapothicstray",
+            "version": "0.1.0.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-apothic-skeleton-conversion-custody-0.1.0.2.jar",
+            "sha256": "3329d15d306e41907d2ae127183d6f158ab7020a066556cfe98bb3768030047c",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ]
+      }
+    },
+    "harbinger-emp-commission": {
+      "previous_sha256": "7542d04501a38e7c66e3f79db59eca0c7462a1937dc80f5e106a90abff9e694e",
+      "definition": {
+        "depends_on": [
+          "harbinger-personal-victory",
+          "paid-ignis-rematch"
+        ],
+        "requires": {
+          "cataclysm": "3.33",
+          "ftbchunks": "2101.1.24"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxharbingeremp",
+            "version": "0.1.0.2",
+            "path": "testing/claude-lead216-spider-chain/consumers/atmx-harbinger-emp-tuning-0.1.0.2.jar",
+            "sha256": "aca52893ddb108d878a418152d8ba8c0337517bcfbbb852d4f445c7881ca515e",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/consumers"
+          }
+        ]
+      }
+    },
+    "paid-ordinary-zombie": {
+      "previous_sha256": "a35c99af8ad76f129643fcb3e8db764682d823fd130d0abf78f5166ab51b4883",
+      "definition": {
+        "depends_on": [
+          "physical-spawn-authority",
+          "defective-zombie-outcomes",
+          "colony-paid-delivery-authority",
+          "field-manual",
+          "defective-spider-outcomes"
+        ],
+        "requires": {
+          "placebo": "9.9.4"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxhnnmaterializer",
+            "version": "0.1.11",
+            "path": "testing/claude-lead216-spider-chain/materializer/atmx-hnn-zombie-materializer-0.1.11.jar",
+            "sha256": "396947aebb22b0dd65dafe26f927b98081d22734167eb2c83192e956042fa201",
+            "side": "server",
+            "source": "development/experiments/claude-lead216-spider-chain/materializer"
+          }
+        ],
+        "requires_inherited_publishers": {
+          "hostilenetworks": {
+            "version": "6.6.0",
+            "release_version": "1.21.1-6.6.0",
+            "sha256": "e001ae03bf41c033c7fed28980ea1076d75086a4e5292e37627969cbaa5a26d6"
+          }
+        },
+        "overlays": [
+          {
+            "source": "development/experiments/expanded-field-manual/guide_modules/hnn-saved-zombie-payment/kubejs",
+            "destination": "kubejs"
+          }
+        ]
+      }
+    }
+  }
+}

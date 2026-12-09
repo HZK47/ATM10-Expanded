@@ -1,0 +1,25 @@
+{
+  "name": "ATM10 Expanded REPL-02 Prismarine-fed Quartz and Lapis branch closure",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-repl02": {
+      "requires": {
+        "kubejs": "2101.7.2-build.381",
+        "create_aquatic_ambitions": "2.0.4",
+        "create": "6.0.10"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-repl02/kubejs/server_scripts/atmx_repl02_prismarine_branch.js",
+          "destination": "kubejs/server_scripts/atmx_repl02_prismarine_branch.js",
+          "side": "server",
+          "sha256": "ed79801535fd135cd5ff90c6e166fb2ce93da125b5bf4b259fe23a5442c4c66d"
+        }
+      ]
+    }
+  }
+}

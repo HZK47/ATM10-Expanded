@@ -1,0 +1,17 @@
+{
+  "name": "Gravitite Apiary",
+  "icon": "aether:enchanted_gravitite",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Build the first colony",
+      "text": "Mine Gravitite Ore in the Aether and enchant it at the Altar. Feed one Enchanted Gravitite block to an adult Gold Bee from a Nether gold nest to convert it into a Gravitite Bee. Keep a second block beside its Advanced Beehive or on the Feeding Slab. The bee uses that block for pollination, and each new bee bred from it eats one more block."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ore from the hive",
+      "text": "Pipe the Gravitite comb to a Powered Centrifuge. Each comb has a 25% chance to give one ordinary Gravitite Ore, plus the usual honey. The ore is still unenchanted, so the Altar and its Ambrosium fuel remain in the loop before any gravitite gear or refit. Mining sky islands remains the fast first source."
+    }
+  ]
+}

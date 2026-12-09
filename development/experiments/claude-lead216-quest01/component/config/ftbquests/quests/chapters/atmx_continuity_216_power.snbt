@@ -1,0 +1,15 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_216_power"
+	group: "49AECADBA9E79A3B"
+	icon: { id: "minecraft:spyglass" }
+	id: "3B9FF0A113371056"
+	order_index: 101
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "7DBB725F24A84D4B", linked_quest: "2748ACEAB96A5F60", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "791A2F642BF9F7F2", linked_quest: "7AE533D64325AD54", shape: "diamond", x: 4.0d, y: 0.0d }
+		{ id: "57B9DC76B296FEF1", linked_quest: "06DB3CF38178FC9E", shape: "diamond", x: 5.5d, y: 0.0d }
+	]
+	quests: []
+}

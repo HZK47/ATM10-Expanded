@@ -1,0 +1,19 @@
+{
+  "entity": "sushigocrafting:tuna",
+  "name_color": "#B33F4E",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.aquatic_tuna",
+  "fabricator_drops": [
+    {
+      "id": "sushigocrafting:raw_tuna",
+      "count": 1
+    }
+  ]
+}

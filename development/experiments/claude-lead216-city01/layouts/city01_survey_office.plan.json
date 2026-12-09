@@ -1,0 +1,189 @@
+{
+  "id": "city01_survey_office",
+  "title": "Survey Office",
+  "category": "civic",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Small windowed office with computer and lectern pads and a reserved desk volume for mapping and survey tools.",
+  "setup": "Place an Advanced Computer and a Printer on the first two pads and a Lectern on the third. Keep the reserved desk volume for your own maps and displays. The shell holds no items or data and the Builder charges only for the shell.",
+  "budget": {
+    "max_blocks": 320,
+    "max_per_block": {
+      "minecraft:spruce_planks": 95
+    }
+  },
+  "joins": [],
+  "stations": [
+    {
+      "name": "Survey computer",
+      "item": "computercraft:computer_advanced",
+      "position": [
+        2,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Printer",
+      "item": "computercraft:printer",
+      "position": [
+        3,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete",
+      "adjacent": "Survey computer"
+    },
+    {
+      "name": "Lectern",
+      "item": "minecraft:lectern",
+      "position": [
+        7,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Office floor",
+      "min": [
+        1,
+        1,
+        4
+      ],
+      "max": [
+        8,
+        3,
+        7
+      ],
+      "floor": "minecraft:white_concrete"
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        4,
+        1,
+        8
+      ],
+      "max": [
+        5,
+        3,
+        8
+      ]
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Desk volume",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        8,
+        3,
+        3
+      ]
+    }
+  ],
+  "palette": {
+    "A": "minecraft:polished_andesite",
+    "G": "minecraft:glass",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "P": "minecraft:spruce_planks",
+    "S": "minecraft:stone_bricks",
+    "T": "minecraft:tinted_glass",
+    "W": "minecraft:white_concrete",
+    "Y": "minecraft:yellow_concrete"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "AAAAAAAAAA",
+        "AAAAAAAAAA",
+        "AAYYAAAYAA",
+        "AAAAAAAAAA",
+        "AWWWWWWWWA",
+        "AWWWWWWWWA",
+        "AWWWWWWWWA",
+        "AWWWWWWWWA",
+        "AAAAAAAAAA"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "LSSSLSSSLL",
+        "S........S",
+        "S........S",
+        "S........S",
+        "L........L",
+        "S........S",
+        "S........S",
+        "S........S",
+        "LSSS..SSLL"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "LSTTTTTTLL",
+        "S........S",
+        "G........G",
+        "S........S",
+        "L........L",
+        "G........G",
+        "S........S",
+        "S........S",
+        "LSSS..SSLL"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "LSTTTTTTLL",
+        "S........S",
+        "G........G",
+        "S........S",
+        "L........L",
+        "G........G",
+        "S........S",
+        "S........S",
+        "LSSS..SSLL"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "LSSSLSSSLL",
+        "S........S",
+        "S........S",
+        "S........S",
+        "L........L",
+        "S........S",
+        "S........S",
+        "S........S",
+        "LSSSLSSSLL"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP",
+        "PPPPPPPPPP"
+      ]
+    }
+  ]
+}

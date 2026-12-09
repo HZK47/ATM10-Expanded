@@ -1,0 +1,134 @@
+{
+  "id": "city_road_t_junction",
+  "title": "T Junction",
+  "category": "roads",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Three-way two-lane junction: north, south and east arms joined, west arm closed by a kerb with two stair seats.",
+  "setup": "Join a Carriageway Segment to the north, south and east edges at a 16-block pitch. The west side is closed with a slab kerb and two stair seats facing the road. Lanterns stand on the corner posts. Keep the junction box clear for traffic.",
+  "joins": [
+    {
+      "edge": "north",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "south",
+      "profile": "two_lane_road",
+      "layers": 2
+    },
+    {
+      "edge": "east",
+      "profile": "two_lane_road",
+      "layers": 2
+    }
+  ],
+  "stations": [],
+  "clear_areas": [
+    {
+      "name": "Junction box",
+      "min": [
+        2,
+        1,
+        2
+      ],
+      "max": [
+        8,
+        4,
+        8
+      ]
+    }
+  ],
+  "keep_volumes": [],
+  "palette": {
+    "C": "minecraft:gray_concrete",
+    "L": "minecraft:stripped_spruce_log[axis=y]",
+    "S": "minecraft:stone_bricks",
+    "W": "minecraft:white_concrete",
+    "_": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]",
+    "l": "minecraft:lantern[hanging=false,waterlogged=false]",
+    "w": "minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "SSCCCCCCCSS",
+        "SSWCWCWCWSS",
+        "SSCCCCCCCWC",
+        "SSCCCCCCCCC",
+        "SSCCCCCCCWC",
+        "SSCCCCCCCCC",
+        "SSCCCCCCCWC",
+        "SSCCCCCCCCC",
+        "SSCCCCCCCWC",
+        "SSWCWCWCWSS",
+        "SSCCCCCCCSS"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "__.......__",
+        "_L.......__",
+        "_..........",
+        "_w.........",
+        "_..........",
+        "_..........",
+        "_..........",
+        "_w.........",
+        "_..........",
+        "__.......L_",
+        "__.......__"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "...........",
+        ".L.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........L.",
+        "..........."
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "...........",
+        ".L.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........L.",
+        "..........."
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "...........",
+        ".l.........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        "...........",
+        ".........l.",
+        "..........."
+      ]
+    }
+  ]
+}

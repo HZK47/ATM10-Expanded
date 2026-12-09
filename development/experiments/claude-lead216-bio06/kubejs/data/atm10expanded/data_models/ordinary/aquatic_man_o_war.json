@@ -1,0 +1,23 @@
+{
+  "entity": "biomeswevegone:man_o_war",
+  "name_color": "#6B6FD6",
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.aquatic_man_o_war",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:string",
+      "count": 1
+    },
+    {
+      "id": "minecraft:phantom_membrane",
+      "count": 1
+    }
+  ]
+}

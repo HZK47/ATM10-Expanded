@@ -1,0 +1,19 @@
+{
+  "entity": "sushigocrafting:shrimp",
+  "name_color": "#E8896A",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "atm10expanded.hnn.trivia.ordinary.aquatic_shrimp",
+  "fabricator_drops": [
+    {
+      "id": "sushigocrafting:shrimp",
+      "count": 1
+    }
+  ]
+}
