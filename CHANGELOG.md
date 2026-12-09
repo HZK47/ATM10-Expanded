@@ -1,5 +1,10 @@
 # Source checkpoints
 
+## Integrated.205
+
+- Adds paid Furnace discoveries for 34 vanilla and Dyenamics glazed terracotta colors.
+- Applies the physical LaserIO Energy Card budget to scheduled Stocker Regulate debits.
+
 ## Integrated.204
 
 - Holds unmanaged dedicated-server Railcraft World Spike and Infusion Pylon remote ticket acquisition, with native restart handling and Field Manual guidance.

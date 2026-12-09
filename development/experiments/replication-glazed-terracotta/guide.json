@@ -1,0 +1,17 @@
+{
+  "name": "Discover Glazed Terracotta Colors",
+  "icon": "minecraft:cyan_glazed_terracotta",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Fire an exact color",
+      "text": "Begin with an empty result slot in an ordinary Furnace in your editable team claim. Fire one matching stained terracotta block. All sixteen vanilla and eighteen Dyenamics glazed colors have their own discovery."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Collect and order",
+      "text": "With an empty cursor, click the new result normally. Bring a plain sample to your enrolled local Replicator and use /atmxreplication quote. Every glazed color costs 68 Earth."
+    }
+  ]
+}
