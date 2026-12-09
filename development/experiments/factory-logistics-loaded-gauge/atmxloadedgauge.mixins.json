@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.atmx.loadedgauge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "ItemGaugeSupportMixin",
+    "GenericGaugeSupportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

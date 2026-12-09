@@ -1,0 +1,22 @@
+{
+  "name": "Stage Stellar Coolant from a Tank",
+  "icon": "minecraft:water_bucket",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Prepare the coolant pair",
+      "text": "Use the surveyed Tiny MMR Fluid Input Hatch and a touching donor outside the ring. Set a finite Mekanism tank to Private and disable auto-eject, or use an unbound MMR Fluid Output Hatch with auto-IO off. Claim both chunks and empty the hatch and donor item slots."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Stage up to 50 mB",
+      "text": "After cycle admission, run /atmxstellar-coolant-adjacent transfer C O1 I1 Op Ip H D. Use XYZ triples for the controller, first output pair, terminal output pair, coolant hatch, and donor. Use status with the same positions to see the saved balance."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Release the saved dose",
+      "text": "At 50 mB, use release with the same positions. The hatch stays sealed until the donor cleanup is saved. Then use the ordinary coolant payment step. Use reconcile after a disconnect or restart. If the stage reports different saved balances, leave the two inventories in place for recovery."
+    }
+  ]
+}

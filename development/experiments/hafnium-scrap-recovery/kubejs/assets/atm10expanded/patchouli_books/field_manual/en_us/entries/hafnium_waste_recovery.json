@@ -1,0 +1,17 @@
+{
+  "name": "Hafnium Scrap Recovery",
+  "icon": "nuclearcraft:manufactory",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Recover spent metal",
+      "text": "Keep Hafnium Spallation Waste from the native NuclearCraft Target Chamber. Feed four pieces into a Manufactory with room for its output. A batch takes 600 base ticks at 75 FE/t and returns one ordinary Hafnium Dust. The waste from four paid inputs can return one unit of Hafnium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Keep the primary supply line",
+      "text": "Feed 32 Amethyst Blocks to the original Rock Crusher when you need new Hafnium Dust. An established Amethyst crop or apiary and a Crafter can keep that line supplied. Use dust in the normal Advanced and Elite Processor recipes or smelt it into a Hafnium Ingot. Keep a separate stock for future jobs."
+    }
+  ]
+}

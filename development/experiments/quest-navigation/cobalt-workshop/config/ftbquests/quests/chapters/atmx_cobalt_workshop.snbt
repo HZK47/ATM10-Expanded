@@ -1,0 +1,80 @@
+{
+	filename: "atmx_cobalt_workshop"
+	group: "7151F58F79E0DD2D"
+	id: "42BA7D57A58054E9"
+	icon: { id: "nuclearcraft:cobalt_heat_sink" }
+	order_index: 48
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "472F791A6D11E0AD", linked_quest: "0B37355262121DD5", x: 0.0d, y: 0.0d }
+	]
+	quests: [
+		{
+			id: "55D7102AACCE7161"
+			icon: { id: "mysticalagriculture:cobalt_seeds" }
+			optional: true
+			tasks: [
+				{
+					id: "C6A8EE74A0562171"
+					type: "item"
+					item: { count: 1, id: "mysticalagriculture:cobalt_seeds" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "5BE02B67092F1005"
+			icon: { id: "nuclearcraft:raw_cobalt" }
+			optional: true
+			dependencies: ["55D7102AACCE7161"]
+			tasks: [
+				{
+					id: "D28B5430F98AA912"
+					type: "item"
+					item: { count: 1, id: "nuclearcraft:raw_cobalt" }
+					count: 12L
+					consume_items: false
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "EA8064919603A5F0"
+			icon: { id: "nuclearcraft:cobalt_dust" }
+			optional: true
+			dependencies: ["5BE02B67092F1005"]
+			tasks: [
+				{
+					id: "CCBDDEAA9FC20AB1"
+					type: "item"
+					item: { count: 1, id: "nuclearcraft:cobalt_dust" }
+					count: 20L
+					consume_items: false
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "D44052120F04B34E"
+			icon: { id: "nuclearcraft:cobalt_heat_sink" }
+			optional: true
+			dependencies: ["EA8064919603A5F0"]
+			tasks: [
+				{
+					id: "FDDD8C62BFB81960"
+					type: "item"
+					item: { count: 1, id: "nuclearcraft:cobalt_heat_sink" }
+					count: 5L
+					consume_items: false
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+	]
+}

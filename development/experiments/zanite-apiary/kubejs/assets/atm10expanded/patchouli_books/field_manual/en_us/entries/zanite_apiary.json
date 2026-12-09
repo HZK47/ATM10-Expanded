@@ -1,0 +1,17 @@
+{
+  "name": "Zanite Apiary",
+  "icon": "aether:zanite_gemstone",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Build the first colony",
+      "text": "Find Zanite in the Aether. Nine gemstones make one block. Feed a Zanite Block to an adult Amethyst Bee to convert it into a Zanite Bee. Keep a second block beside its Advanced Beehive or on the Feeding Slab. The bee uses that block for pollination."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Process the typed comb",
+      "text": "Pipe the Zanite comb to a Powered Centrifuge. Each comb is consumed at the machine's usual rate and has a 40% chance to give one ordinary Zanite Gemstone. Route the normal honey output and keep the item outlet clear. The gemstone can still supply the Aether Altar, Nature Staff, native gear and the existing weapon refits."
+    }
+  ]
+}

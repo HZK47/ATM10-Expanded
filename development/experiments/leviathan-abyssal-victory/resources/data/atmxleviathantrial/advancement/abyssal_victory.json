@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {"id": "minecraft:heart_of_the_sea"},
+    "title": {"text": "Abyssal Trial Victory"},
+    "description": {"text": "Personally finish a paid post-Star Sunken City Leviathan after its earlier enhanced phase."},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "witnessed": {"trigger": "minecraft:impossible"}
+  }
+}

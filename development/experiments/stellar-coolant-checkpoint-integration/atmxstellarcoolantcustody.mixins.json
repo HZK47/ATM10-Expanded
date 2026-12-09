@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.atmx.coolantcustody.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "CoolantHatchCustodyMixin",
+    "CoolantAutoInputCustodyMixin",
+    "CoolantHybridTankCustodyMixin",
+    "CoolantSlotCustodyMixin",
+    "StellarCoolantPaymentCustodyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

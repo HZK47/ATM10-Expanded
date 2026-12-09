@@ -1,0 +1,17 @@
+{
+  "name": "Cobalt Rock Crusher Batches",
+  "icon": "nuclearcraft:rock_crusher",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Supply raw Cobalt",
+      "text": "Use the Cobalt Cultivation entry to establish a renewable supply. Build a NuclearCraft Rock Crusher with advanced plates, two actuators, a motor, a chassis and Tough Alloy. Feed the machine Raw Cobalt and keep room in its dust output. Each batch consumes 12 Raw Cobalt at 105 FE/t for 1,200 base ticks and produces 20 Cobalt Dust."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choose speed or yield",
+      "text": "A single Manufactory gives 24 Cobalt Dust from the same 12 raw pieces in 2,400 base ticks. Use it when Cobalt is scarce. The faster Crusher lot produces five Cobalt Heat Sinks' worth of dust. Supply one Empty Heat Sink for each. The Crusher's original ore recipe is also available for mined Cobalt Ore and its Osmium byproduct."
+    }
+  ]
+}

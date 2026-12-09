@@ -1,0 +1,36 @@
+{
+	filename: "atmx_mace_control"
+	group: "7151F58F79E0DD2D"
+	id: "62CDA5184B5A010C"
+	icon: { id: "minecraft:mace" }
+	order_index: 52
+	progression_mode: "flexible"
+	quests: [
+		{
+			id: "1DBA2E01C9D1BD6F"
+			icon: { id: "minecraft:mace" }
+			optional: true
+			tasks: [{ id: "929DE08D239AB189", type: "item", item: { id: "minecraft:mace", count: 1 }, consume_items: false }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "9BC076EEE02D9C22"
+			icon: { id: "minecraft:enchanted_book" }
+			optional: true
+			dependencies: ["1DBA2E01C9D1BD6F"]
+			tasks: [{ id: "7843F36BE2918C3A", type: "advancement", advancement: "atmxgroundmace:mace_control_grounded", criterion: "witnessed" }]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			id: "B0B4D3E588AF1178"
+			icon: { id: "minecraft:wind_charge" }
+			optional: true
+			dependencies: ["1DBA2E01C9D1BD6F"]
+			tasks: [{ id: "34C2874A13002EF2", type: "advancement", advancement: "atmxgroundmace:mace_control_aerial", criterion: "witnessed" }]
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+}

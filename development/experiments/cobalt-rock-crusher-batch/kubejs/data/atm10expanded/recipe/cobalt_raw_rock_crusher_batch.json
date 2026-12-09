@@ -1,0 +1,17 @@
+{
+  "type": "nuclearcraft:rock_crusher",
+  "energy_per_tick": 105,
+  "item_inputs": [
+    {
+      "count": 12,
+      "item": "nuclearcraft:raw_cobalt"
+    }
+  ],
+  "item_outputs": [
+    {
+      "count": 20,
+      "item": "nuclearcraft:cobalt_dust"
+    }
+  ],
+  "process_time": 1200
+}

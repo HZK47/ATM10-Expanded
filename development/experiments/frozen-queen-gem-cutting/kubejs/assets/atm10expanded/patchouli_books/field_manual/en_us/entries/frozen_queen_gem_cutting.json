@@ -1,0 +1,22 @@
+{
+  "name": "Frozen Queen Gem Cutting",
+  "icon": "apotheosis:gem_cutting_table",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Earn a Twilight gem",
+      "text": "Find a Gem of the Twilight Forest in the Twilight Forest at Apotheosis Summit or Pinnacle. If yours is below Flawless, use the original Gem Cutting Table purity upgrades first. Defeat the Alpha Yeti for Ice Bombs and bring an Aurora Block from the Aurora Palace."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cut for frost control",
+      "text": "Put an ordinary Flawless Gem of the Twilight Forest in the center of the Gem Cutting Table. Add four Ice Bombs at the top, one Godforged Pearl at the left, and one Aurora Block at the right. The cut spends all four inputs and leaves one Flawless Gem of the Frozen Queen in the center."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choose the intended socket",
+      "text": "In a supported bow or trident, the native Flawless Queen bonus applies Frosted II to the arrow target for 9 seconds with its native 25-second cooldown. The Forest gem offers different weapon, shield and other effects. Check JEI and the socket tooltip before committing. The original mining, loot, purity and Withdrawal routes remain available."
+    }
+  ]
+}

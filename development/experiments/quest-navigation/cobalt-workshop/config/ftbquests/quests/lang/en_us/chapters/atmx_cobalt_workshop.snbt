@@ -1,0 +1,36 @@
+{
+	"chapter.42BA7D57A58054E9.title": "Cobalt Supply Workshop"
+	"chapter.42BA7D57A58054E9.chapter_subtitle": "Turn a hard-earned seed into powered NuclearCraft feedstock"
+	"quest.55D7102AACCE7161.title": "Infuse the First Cobalt Seed"
+	"quest.55D7102AACCE7161.quest_subtitle": "Spend your first industrial lot to establish a renewable supply."
+	"quest.55D7102AACCE7161.quest_desc": [
+		"Mine ordinary Cobalt Ore or Deepslate Cobalt Ore in the Overworld. Smelt Raw Cobalt into Cobalt Ingots. Nine ingots make one Cobalt Block. Set aside four blocks, totaling 36 ingots, for the first seed."
+		"Use the linked Mystical Agriculture Infusion Altar setup. Put one Prosperity Seed Base on the altar and four Cobalt Blocks plus four Imperium Essence on the eight pedestals. Activate the native infusion to make one Cobalt Seed."
+		"Collect one Cobalt Seed to complete this item task. The original ore line stays useful while your farm is getting established."
+	]
+	"task.C6A8EE74A0562171.title": "Hold one Cobalt Seed"
+	"quest.5BE02B67092F1005.title": "Automate Raw Cobalt"
+	"quest.5BE02B67092F1005.quest_subtitle": "Deliver a full feed lot from a renewable crop."
+	"quest.5BE02B67092F1005.quest_desc": [
+		"Grow the seed on farmland or place it in a Hopper Botany Pot with Imperium Farmland or better. Let the pot deposit its output into a chest or your usual item line."
+		"Send only Cobalt Essence to a vanilla Crafter. Disable the center slot and trigger the Crafter after all eight outer positions contain essence. One 8-essence craft makes one Raw Cobalt. A 12-piece lot therefore needs 96 essence."
+		"Check the seed, soil and open output first if the pot stalls. This task checks that you have 12 Raw Cobalt. Check a real harvest and successful Crafter cycle to confirm the farm."
+	]
+	"task.D28B5430F98AA912.title": "Hold 12 Raw Cobalt"
+	"quest.EA8064919603A5F0.title": "Run the Paid Rock Crusher Batch"
+	"quest.EA8064919603A5F0.quest_subtitle": "Trade raw yield and power for faster output from one machine."
+	"quest.EA8064919603A5F0.quest_desc": [
+		"Build the NuclearCraft Rock Crusher with four Advanced Plates, two Actuators, one Motor, one Chassis and one Tough Alloy Ingot. Follow the Rock Crusher recipe in JEI for placement. Route the raw feed to its input and extract dust to a separate inventory."
+		"With room for all 20 dust, feed 12 Raw Cobalt. The base recipe draws 105 FE/t for 1,200 ticks and makes 20 Cobalt Dust. If no batch starts, check the exact feed item, loaded power connection and output room."
+		"One stock Manufactory can process the same lot in 2,400 base ticks and make 24 dust at a total of 120,000 FE. The Crusher uses 126,000 FE. Prefer the higher-yield machine while raw stock is scarce. The item task checks possession of 20 dust, whichever valid route made it."
+	]
+	"task.CCBDDEAA9FC20AB1.title": "Hold 20 Cobalt Dust"
+	"quest.D44052120F04B34E.title": "Turn the Batch into Heat Sinks"
+	"quest.D44052120F04B34E.quest_subtitle": "Use the dust in a real NuclearCraft fission component."
+	"quest.D44052120F04B34E.quest_desc": [
+		"Craft five Empty Heat Sinks. Each takes four Tough Alloy Ingots, two Thermoconducting Plates, two Iron Bars and one Bucket. Use the exact NuclearCraft recipe in JEI."
+		"Put an Empty Heat Sink in the center of a crafting grid and one Cobalt Dust on each of its four sides. Repeat five times to use the batch's 20 dust. Consult the NuclearCraft fission layout and applicable placement conditions before installing the sinks."
+		"Hold five Cobalt Heat Sinks to complete the chapter. These tasks only check items, keep them in your inventory and grant no rewards."
+	]
+	"task.FDDD8C62BFB81960.title": "Hold five Cobalt Heat Sinks"
+}

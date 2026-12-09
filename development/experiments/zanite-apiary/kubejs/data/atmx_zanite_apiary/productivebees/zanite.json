@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#A36BDB",
+  "secondaryColor": "#6250A6",
+  "tertiaryColor": "#DEAAFF",
+  "particleColor": "#C382EC",
+  "flowerBlock": "aether:zanite_block",
+  "breedingItem": "aether:zanite_block",
+  "renderer": "default_crystal",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ]
+}

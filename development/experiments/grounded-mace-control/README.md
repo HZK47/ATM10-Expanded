@@ -1,0 +1,10 @@
+# Mace Control 0.1.1
+
+COMBAT-02 and QUEST-03. The optional tutorial distinguishes Braced Impact ground combat from a real fall smash. Advance each challenge by your own accepted primary attack with a vanilla mace in Survival. A matching hit must reduce a hostile mob's health through its normal defenses. Players, fake actors, blocked hits and copied equipment cannot satisfy this evidence.
+
+- Ground control requires a fully charged grounded Braced Impact hit. Use the existing book recipe with a Book, Breeze Rod and Echo Shard and apply it to the vanilla Mace at an anvil. The configured positive Braced Impact bonus must apply to the hit.
+- Air control requires the native mace fall predicate both at the paid primary hit and when the same mace handles that target's accepted native item callback. Practice stepping from a small platform and timing a fall strike. Elytra players can finish an approach into a native falling strike after leaving glide. Nothing alters native flight, landing effects, attack speed, damage or weapon durability.
+
+Each control records one personal native advancement. FTB records the resulting optional goals using its normal team visibility. Both challenges are optional and grant no items, power or combat modifiers. Existing MekaSuit, Draconic, Skyfall, other mace materials, spears, Plague Bringer and vanilla Mace routes keep their behavior. An interruption before the normal player advancement save may lose progress. Repeating a valid attack can restore the acknowledgement without increasing combat power.
+
+Build `python -B development/experiments/grounded-mace-control/build.py`. Use the versioned `atmxgroundmace` replacement on both sides to cover both dedicated and integrated servers. The two shared FTB Quests files are optional. Keep the existing Braced Impact data and configuration intact. To roll back, stop both sides, restore the original 0.1.0 JAR and remove the two optional file overlays. Existing native enchantment data remains available. Detached native bytecode, data codecs and policy checks do not substitute for a live in-game timing or quest-render test.

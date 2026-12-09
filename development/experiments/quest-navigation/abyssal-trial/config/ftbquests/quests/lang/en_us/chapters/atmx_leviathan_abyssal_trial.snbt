@@ -1,0 +1,32 @@
+{
+	"chapter.7220060EE11A491A.title": "Leviathan Abyssal Trial"
+	"chapter.7220060EE11A491A.chapter_subtitle": ["An optional dedicated-server rematch after your native Leviathan victory and the first world ATM Star."]
+	"quest.4BCA4711B55DADDB.title": "Confirm Your Trial Prerequisites"
+	"task.1734492378D17CE0.title": "Confirm the world Star and your personal paid Leviathan victory"
+	"quest.4BCA4711B55DADDB.quest_desc": [
+		"The optional dedicated-server trial requires the world's verified first conventional ATM Star and your own paid Sunken City Leviathan victory. Check /atmxleviathan status in authenticated Survival. The linked ATM Star and Sunken City quests explain the original progression."
+		"For that first victory, pay your own Abyssal Sacrifice at the original Altar of Abyss. Finish the Leviathan inside the same city using your own direct melee strike, arrow, or thrown trident. Use the status command to confirm the record before paying for a rematch."
+		"Bring gear you have used against the normal fight. Agree with your team who will pay and finish the rematch. Your personal trial uses your own prior victory record."
+	]
+	"quest.3D6B76B315518E9C.title": "Summon and Arm a Paid Rematch"
+	"task.6882B50D86B17818.title": "Confirm the trial command accepted the full-health Leviathan"
+	"quest.3D6B76B315518E9C.quest_desc": [
+		"Prepare one Abyssal Sacrifice through a native recipe linked above. Use it on the original Altar of Abyss within your team's editable Sunken City claim. Wait for the native Leviathan to finish summoning."
+		"Before anyone damages the boss, stand within six blocks of the altar and enter /atmxleviathanchallenge arm X Y Z in your Survival chat. Substitute the three coordinates of the original altar. Keep the already-loaded altar, boss, and payer in the same city and team territory."
+		"If the command refuses, check that you paid this original summoning, the boss is at full health, your own earlier victory is recorded, and the world Star and current claim are valid."
+	]
+	"quest.47A593436F872877.title": "Play the Earlier Enhanced Phase"
+	"task.3EC9DCA26EA4BEC4.title": "Confirm the native earlier phase began and its warning animation completed"
+	"quest.47A593436F872877.quest_desc": [
+		"In the armed trial the standard phase animation can begin at 60% health once the current native move finishes. Ease the boss through 60% and stay above 50% until the warning animation begins. Watch the boss and give the normal animation time to resolve."
+		"The phase uses the usual native attacks and movement. Give allies room to move and coordinate sustained damage during openings. Plan a safe retreat path in the claim before the fight."
+		"A burst past half health before the early phase starts can still allow a normal clear. The Abyssal bonus requires the earlier phase to start and the native transition to finish."
+	]
+	"quest.00D7AEB22E63C90F.title": "Earn the Abyssal Trial Payout"
+	"task.404A958D08917ED2.title": "Confirm your qualifying finish produced the additional Heart of the Sea"
+	"quest.00D7AEB22E63C90F.quest_desc": [
+		"After the enhanced phase has started and completed its transition, the payer must land the final direct melee, arrow, or thrown-trident hit. Teammates can help with the encounter. Keep the fight within its original approved Sunken City and team territory."
+		"A qualifying finish adds one Heart of the Sea alongside the native boss drops. That Heart can pay its part of a later Abyssal Sacrifice. Prepare the other eight native ingredients for any repeat you choose to run."
+		"Use this checkmark only to record your observation. The dedicated encounter code determines the bonus. If only the ordinary loot appears, check the phase and who landed the qualifying final hit."
+	]
+}

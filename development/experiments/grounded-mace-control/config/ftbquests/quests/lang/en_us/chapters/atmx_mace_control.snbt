@@ -1,0 +1,24 @@
+{
+	"chapter.62CDA5184B5A010C.title": "Mace Control"
+	"chapter.62CDA5184B5A010C.chapter_subtitle": "Learn the charged ground hit and the native fall smash"
+	"quest.1DBA2E01C9D1BD6F.title": "Prepare a Vanilla Mace"
+	"quest.1DBA2E01C9D1BD6F.quest_desc": [
+		"Explore a Trial Chamber. Get a Breeze Rod from a Breeze and secure a Heavy Core from an ominous vault. Craft the native Mace with both pieces."
+		"Hold a vanilla Mace to open the two optional practice objectives. Trade or a legitimate loan can supply the item. The actual combat milestones are separate."
+	]
+	"task.929DE08D239AB189.title": "Hold a vanilla Mace"
+	"quest.9BC076EEE02D9C22.title": "Land a Charged Ground Hit"
+	"quest.9BC076EEE02D9C22.quest_desc": [
+		"Craft a Braced Impact I book with one ordinary Book, one Breeze Rod and one Echo Shard. Collect Echo Shards from Ancient City chests. Apply the book to the vanilla Mace at an anvil."
+		"Stay on solid ground within reach of a hostile mob. Wait until the attack indicator is full and land one deliberate primary hit. The milestone needs the Braced Impact bonus and a real drop in the mob's health in Survival."
+		"If you see no advancement, wait for the full charge again. Check your stored enchantment and choose a target that can take damage. Repeated clicks, a shielded target and hits that only remove absorption do not establish the charged ground action."
+	]
+	"task.7843F36BE2918C3A.title": "Earn Controlled Grounded Hit"
+	"quest.B0B4D3E588AF1178.title": "Connect a Native Fall Smash"
+	"quest.B0B4D3E588AF1178.quest_desc": [
+		"Choose a hostile mob and a low practice platform. Step off, aim your mace and time the attack during the fall. The native smash opens once your fall distance passes 1.5 blocks. Start low enough to survive a miss."
+		"Gliding can position you for the hit. Leave active glide and let a normal fall develop before striking. The exact native hit and mace follow-through both have to succeed against the same target."
+		"Try one well-timed strike against an unshielded mob. A missed hit, premature swing or fully absorbed contact cannot verify the control. Your native advancement is personal and the Quest Book uses its usual team completion."
+	]
+	"task.34C2874A13002EF2.title": "Earn Controlled Mace Smash"
+}

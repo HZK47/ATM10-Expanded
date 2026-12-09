@@ -1,0 +1,17 @@
+{
+  "name": "Charged Spear Jabs",
+  "icon": "minecraft:iron_spear",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Wait for a full jab",
+      "text": "Apply Plague Bringer to a native Backported Spears weapon and equip it in your main hand. Let the ordinary attack indicator refill before using the native jab. A hurried jab still delivers its ordinary damage."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "One delivery per jab",
+      "text": "The first accepted contact that reduces health or absorption can roll the original Plague Bringer effect. Each charged jab has one roll even if it hits several targets. A separate sustained spear charge uses its own native timing."
+    }
+  ]
+}

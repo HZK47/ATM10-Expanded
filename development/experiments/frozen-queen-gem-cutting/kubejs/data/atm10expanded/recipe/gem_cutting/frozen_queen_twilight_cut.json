@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apotheosis"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "apotheosis:basic_gem_cutting",
+  "base": {
+    "type": "neoforge:components",
+    "items": [
+      "apotheosis:gem"
+    ],
+    "strict": true,
+    "components": {
+      "apotheosis:gem": "apotheosis:twilight/forest",
+      "apotheosis:purity": "flawless"
+    }
+  },
+  "top": [
+    {
+      "item": "twilightforest:ice_bomb",
+      "count": 4
+    }
+  ],
+  "left": [
+    {
+      "item": "apotheosis:godforged_pearl",
+      "count": 1
+    }
+  ],
+  "right": [
+    {
+      "item": "twilightforest:aurora_block",
+      "count": 1
+    }
+  ],
+  "output": {
+    "id": "apotheosis:gem",
+    "count": 1,
+    "components": {
+      "apotheosis:gem": "apotheosis:twilight/queen",
+      "apotheosis:purity": "flawless"
+    }
+  }
+}
