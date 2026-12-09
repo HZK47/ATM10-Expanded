@@ -1,0 +1,17 @@
+{
+  "name": "Ambrosium Apiary",
+  "icon": "aether:ambrosium_shard",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Build the first colony",
+      "text": "Mine Ambrosium in the Aether. Nine shards make one block. Feed an Ambrosium Block to an adult Glowing Bee from a Nether glowstone nest to convert it into an Ambrosium Bee. Keep a second block beside its Advanced Beehive or on the Feeding Slab. The bee uses that block for pollination."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel from the hive",
+      "text": "Pipe the Ambrosium comb to a Powered Centrifuge. Each comb has a 50% chance to give one ordinary Ambrosium Shard, plus the usual honey. The shard still fuels the Aether Altar, makes Ambrosium Torches for the Incubator, and packs into blocks. Ore mining remains the fast first source."
+    }
+  ]
+}

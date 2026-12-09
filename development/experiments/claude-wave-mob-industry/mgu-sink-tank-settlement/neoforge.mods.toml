@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxsinktank"
+version="0.1.0"
+displayName="ATM10 Expanded MGU Sink Tank XP Settlement"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[mixins]]
+config="atmxsinktank.mixins.json"
+
+[[dependencies.atmxsinktank]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxsinktank]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxsinktank]]
+modId="mob_grinding_utils"
+type="required"
+versionRange="[1.1.10+mc1.21.1]"
+ordering="AFTER"
+side="SERVER"

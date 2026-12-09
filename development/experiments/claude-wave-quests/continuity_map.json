@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "baseline": "0.1.0-dev.integrated.205",
+  "purpose": "Place every optional Expanded quest chapter that continues an original ATM10 chapter as a row at the end of that chapter's original group. Rows link to original anchor quests on the left and to the Expanded entry quests on the right. Links share progress and add no prerequisites.",
+  "chapter": {
+    "title": "Expanded Continuations",
+    "icon": "minecraft:spyglass",
+    "order_index": 100,
+    "anchor_shape": "rsquare",
+    "continuation_shape": "diamond",
+    "subtitle": [
+      "Optional Expanded workshops that continue this group's original chapters.",
+      "Each row reads left to right. Rounded squares are original quests. Diamonds are optional Expanded quests.",
+      "Links open the real quest and share its progress. Nothing here locks original progression."
+    ]
+  },
+  "hosts": [
+    {
+      "key": "main",
+      "group": "2084F3F6FB861C5B",
+      "rows": [
+        {"chapter": "atmx_starter_route", "anchors": ["7D38BC3DB3406F51", "051E0C85E7B71CE0"]},
+        {"chapter": "atmx_pre_end_eye_workshops", "anchors": ["61C49BC2B384FB80"]},
+        {"chapter": "atmx_starry_centrifuge_dispatch", "anchors": ["6C16670D16113DE9", "405D2571E61694FD"]}
+      ]
+    },
+    {
+      "key": "tech",
+      "group": "2B51AC12041E3F89",
+      "rows": [
+        {"chapter": "atmx_full_steam", "anchors": ["3697AAF8F281B247"]},
+        {"chapter": "atmx_waterwheel_latex_works", "anchors": ["5DD6631F5996BA71", "4803EF7C6A0FA53B"]},
+        {"chapter": "atmx_pressure_workshop", "anchors": ["3F02EF19112D23BE", "63F6F4EBCEB914B0"]},
+        {"chapter": "atmx_gold_fan_finishing", "anchors": ["1E9B2D814F50A265", "1B182A30604655E2"]},
+        {"chapter": "atmx_factory_gauge_mill", "anchors": ["672F9CF5B0E626F1", "6353A39CBEE599A0"]},
+        {"chapter": "atmx_rail_freight_commissioning", "anchors": ["77BE3D9D274F72F1", "2D96965317D3CFEC"]},
+        {"chapter": "atmx_track_factory_commissioning", "anchors": ["3314FBC4FEAE1D08", "2D41B04C75FA02BC"]},
+        {"chapter": "atmx_blaze_enchantment", "anchors": ["71DA505587022FE0"]},
+        {"chapter": "atmx_steel_casing_foundry", "anchors": ["04DD3F761C210822", "21D8B88155648EA6"]},
+        {"chapter": "atmx_salt_fed_iron_workshop", "anchors": ["27512B0434531195", "33415CB421F7620A"]},
+        {"chapter": "atmx_mekanism_redstone_lane", "anchors": ["08DDE018A804BFE7"]},
+        {"chapter": "atmx_paid_chunk_furnace_commissioning", "anchors": ["31B73D16C0199785", "06210B6FD0F9989B"]},
+        {"chapter": "atmx_fission_local_observer", "anchors": ["7E3C84D7FCEC9D52", "3D2B4D9FD2086B9B"]},
+        {"chapter": "atmx_oritech_boiler_commissioning", "anchors": ["1630CFBFB562C43B", "5E9AF8BB2C67DCCE"]}
+      ]
+    },
+    {
+      "key": "power",
+      "group": "49AECADBA9E79A3B",
+      "rows": [
+        {"chapter": "atmx_electrical_commissioning", "anchors": ["79AD74A863EA43CB", "78202A1CF5D86B94"]}
+      ]
+    },
+    {
+      "key": "storage",
+      "group": "1AC60211DE7427FC",
+      "rows": [
+        {"chapter": "atmx_rs_furnace_loop", "anchors": ["65C8A43FEDBA3835", "44881E39AB1D62AA"]},
+        {"chapter": "atmx_ae2_staging_subnet", "anchors": ["7EFBAF3E281D2EBE", "22C4318523A43B49"]}
+      ]
+    },
+    {
+      "key": "resources",
+      "group": "6614EE2378B8AFB9",
+      "rows": [
+        {"chapter": "atmx_xp_juice_line_commissioning", "anchors": ["07564DBB023EE2A6"]},
+        {"chapter": "atmx_cobalt_workshop", "anchors": ["0B37355262121DD5"]}
+      ]
+    },
+    {
+      "key": "exploration",
+      "group": "5A4775CCD6D26C80",
+      "rows": [
+        {"chapter": "atmx_frosted_prison_commissioning", "anchors": ["55278DDC31951DA5", "71055E7BBB337C4D"]},
+        {"chapter": "atmx_leviathan_abyssal_trial", "anchors": ["746DE905D45A396C", "05850541675B2493"]}
+      ]
+    },
+    {
+      "key": "magic",
+      "group": "02FE661031A105D8",
+      "rows": [
+        {"chapter": "atmx_occultism_djinni_gem_workshop", "anchors": ["6C1BBA559963B3DF", "6FEED25FFAC4101F"]}
+      ]
+    },
+    {
+      "key": "mi",
+      "group": "6700DB960E16A321",
+      "rows": [
+        {"chapter": "atmx_naphtha_board_workshop", "anchors": ["7E3B19796870C2B1", "18C0EF38430C3E67"]}
+      ]
+    }
+  ],
+  "expanded_only": [
+    {"chapter": "atmx_starter_construction_catalog", "reason": "Construction planning. The original tree has no MineColonies or Create schematic chapter."},
+    {"chapter": "atmx_builder_supply_yard", "reason": "MineColonies. The original tree has no MineColonies chapter."},
+    {"chapter": "atmx_late_colony_construction", "reason": "MineColonies. The original tree has no MineColonies chapter."},
+    {"chapter": "atmx_colony_masonry_supply_line", "reason": "MineColonies. The original tree has no MineColonies chapter."},
+    {"chapter": "atmx_colony_minecart_rail_supply", "reason": "MineColonies. The original tree has no MineColonies chapter."},
+    {"chapter": "atmx_apron_kit_loading", "reason": "MineColonies builder supply. The original tree has no MineColonies chapter."},
+    {"chapter": "atmx_furnace_replication_workshop", "reason": "Expanded paid replication. It has no original counterpart."},
+    {"chapter": "atmx_orbital_industry", "reason": "Ad Astra. The original tree has no Ad Astra chapter."},
+    {"chapter": "atmx_malum_blazing_diode_workshop", "reason": "Malum. The original tree has no Malum chapter."},
+    {"chapter": "atmx_mace_control", "reason": "Vanilla mace combat. No original quest covers the mace."}
+  ],
+  "pending_integrations": [
+    {"lane": "bosses", "requirements": ["BOSS-01"], "host": "exploration", "anchor": "746DE905D45A396C", "mechanic": "Paid rematches and later mastery after a personal first victory.", "status": "pending: source, quest IDs and advancement IDs not published"},
+    {"lane": "exploration", "requirements": ["BOSS-02", "BOSS-03"], "host": "main", "anchor": "61C49BC2B384FB80", "mechanic": "End access and exploration after the pre-End eye workshops.", "status": "pending: source and IDs not published"},
+    {"lane": "hnn", "requirements": ["BIO-01", "BIO-02", "BIO-03", "BIO-06"], "host": "resources", "anchor": "3F3F3174BD9D03BD", "mechanic": "Hostile Neural Networks data centers and materialization.", "status": "pending: source and IDs not published"},
+    {"lane": "mob-industry", "requirements": ["BIO-04", "BIO-05", "XP-01"], "host": "resources", "anchor": "07564DBB023EE2A6", "mechanic": "Physical mob production and industrial XP.", "status": "pending: source and IDs not published"},
+    {"lane": "enchanting", "requirements": ["ENCH-01", "ENCH-02", "ENCH-03", "ENCH-04"], "host": "magic", "anchor": "6884E25641A1020C", "mechanic": "Enchantment discovery, anvils and libraries.", "status": "pending: source and IDs not published"},
+    {"lane": "grid", "requirements": ["ENERGY-01", "GRID-01", "GRID-02", "GRID-03", "GRID-04"], "host": "power", "anchor": "79AD74A863EA43CB", "mechanic": "Energy grids and storage after electrical commissioning.", "status": "pending: source and IDs not published"},
+    {"lane": "stellar", "requirements": ["ENERGY-02", "ENERGY-03"], "host": "main", "anchor": "05850541675B2493", "mechanic": "Stellar fusion and sector lifecycle after the ATM Star.", "status": "pending: source and IDs not published"},
+    {"lane": "chunks", "requirements": ["CHUNK-01", "CHUNK-02", "CHUNK-03", "CHUNK-04", "CHUNK-05"], "host": "tech", "anchor": "31B73D16C0199785", "mechanic": "Paid chunk activity beyond the first powered chunk.", "status": "pending: source and IDs not published"},
+    {"lane": "replication", "requirements": ["REPL-01", "REPL-02", "REPL-03"], "host": null, "anchor": null, "mechanic": "Paid replication beyond the Furnace workshop. It is Expanded-only.", "status": "pending: source and IDs not published"}
+  ]
+}

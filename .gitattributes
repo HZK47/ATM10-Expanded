@@ -3,7 +3,17 @@ development/experiments/claude-industrial-digital-routes/verify.py -text whitesp
 development/experiments/claude-native-hotpath/NativeMoveFixture.java -text whitespace=cr-at-eol
 development/experiments/claude-player-systems/post-star-boss-route/evidence.json -text whitespace=cr-at-eol
 development/experiments/claude-player-systems/post-star-boss-route/plan-fragment.json -text whitespace=cr-at-eol
+development/experiments/claude-wave-controls/build.py -text whitespace=cr-at-eol
+development/experiments/claude-wave-resources/ambrosium-apiary/build.py -text whitespace=cr-at-eol
+development/experiments/claude-wave-stellar/proposed/stellar-coolant-step-refusal.patch whitespace=-blank-at-eol
+development/experiments/colony-oak-ack-exact-saved-request/README.md -text whitespace=cr-at-eol
+development/experiments/colony-oak-ack-exact-saved-request/build.py -text whitespace=cr-at-eol
+development/experiments/colony-oak-ack-exact-saved-request/source_edits.py -text whitespace=cr-at-eol
+development/experiments/colony-oak-ack-integrated207-compat/README.md -text whitespace=cr-at-eol
+development/experiments/colony-oak-ack-integrated207-compat/artifacts.py -text whitespace=cr-at-eol
+development/experiments/colony-oak-ack-integrated207-compat/build.py -text whitespace=cr-at-eol
 development/experiments/hafnium-scrap-recovery/build.py -text whitespace=cr-at-eol
+development/experiments/oak-planks-supply-guide/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/colony_paid_oak_planks.json -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/CokeRecoveryFixture.java -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/README.md -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/build.py -text whitespace=cr-at-eol

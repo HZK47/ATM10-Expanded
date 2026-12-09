@@ -1,0 +1,28 @@
+{
+  "name": "Find Expanded Quests",
+  "icon": "minecraft:spyglass",
+  "category": "atm10expanded:operations",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Continue where you are",
+      "text": "Open FTB Quests. Main Questline, Tech, Power, Storage, Resources, Exploration, Magic and Modern Industrialization each end with a chapter named Expanded Continuations. Each row starts with an original quest from that group and continues into the optional Expanded workshop that builds on it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Read a row",
+      "text": "Read each row from left to right. Rounded squares are original quests. Diamonds are optional Expanded quests. Each icon is a link: open it to see the real quest and its tasks. Progress is shared, so finishing a quest in its own chapter also finishes its link. No original quest requires an Expanded quest."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Paths without an original chapter",
+      "text": "MineColonies construction, paid replication, Ad Astra orbital industry, the Malum diode workshop and mace control have no original chapter. Find them in the ATM10 Expanded Guides group. Use $(l:atm10expanded:workshop_route_index)Industry Workshop Routes$() and $(l:atm10expanded:expedition_route_index)Find Expedition Quests$() to choose one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tasks and progress",
+      "text": "FTB Quests stores progress for your team. A solo player is a team of one. Item and advancement tasks detect what you hold or earn. A checkmark task completes when you click it: it records a step you checked yourself and does not inspect the machine. Expanded workshop quests teach steps and give no rewards."
+    }
+  ]
+}

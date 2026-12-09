@@ -1,0 +1,140 @@
+--- a/development/experiments/stellar-coolant-checkpoint-integration/StellarCoolantHold.java
++++ b/development/experiments/stellar-coolant-checkpoint-integration/StellarCoolantHold.java
+@@ -8,6 +8,7 @@
+ import java.util.Collections;
+ import java.util.Map;
+ import java.util.WeakHashMap;
++import net.minecraft.nbt.CompoundTag;
+ import net.minecraft.world.level.block.entity.BlockEntity;
+ import net.minecraft.world.level.material.Fluids;
+ import net.neoforged.neoforge.fluids.FluidStack;
+@@ -39,6 +40,17 @@
+         }
+     }
+ 
++    /**
++     * A coolant step that ended with both native balances exactly at their pre-step values.
++     * Either no water left the donor, or all drained water was returned to the same donor.
++     * The caller may restore the prior hatch marker so reconciliation can roll the unsaved step back.
++     */
++    public static final class StepRefused extends IOException {
++        public StepRefused(String message) {
++            super(message);
++        }
++    }
++
+     private StellarCoolantHold() {}
+ 
+     public static boolean marked(BlockEntity tile) {
+@@ -163,36 +175,43 @@
+     /** Executes one exact, conserved plain-water step from the adjacent donor into the held coolant hatch. */
+     public static void executeStep(IFluidHandler donor, FluidHandler hatchTank, IFluidHandler hatchCap,
+                                    int beforeHatch, int beforeDonor, int delta) throws IOException {
++        // Every refusal before the executed drain leaves both native balances untouched.
+         if (hatchCap != hatchTank || delta <= 0 || beforeHatch < 0 || beforeHatch + delta > TARGET_MB
+                 || beforeDonor < delta) {
+-            throw new IOException("Invalid coolant transfer step bounds");
++            throw new StepRefused("Invalid coolant transfer step bounds");
+         }
+         if (FILLING.get() != null) {
+-            throw new IOException("Concurrent Stellar coolant transfer on the same thread is prohibited");
++            throw new StepRefused("Concurrent Stellar coolant transfer on the same thread is prohibited");
+         }
+         if (readPlainWaterOrEmpty(hatchTank, "coolant input hatch") != beforeHatch
+                 || readPlainWaterOrEmpty(donor, "adjacent donor inventory") != beforeDonor) {
+-            throw new IOException("Live fluid balances changed before native transfer execution");
++            throw new StepRefused("Live fluid balances changed before native transfer execution");
+         }
+         linkTank(hatchTank);
+         FILLING.set(new Permit(hatchTank, delta));
+         try {
+             FluidStack simDrain = donor.drain(new FluidStack(Fluids.WATER, delta), FluidAction.SIMULATE);
+             if (!isPlainWater(simDrain) || simDrain.getAmount() != delta) {
+-                throw new IOException("Simulated donor drain diverged before execution");
++                throw new StepRefused("Simulated donor drain diverged before execution");
+             }
+             int simFill = hatchCap.fill(simDrain.copy(), FluidAction.SIMULATE);
+             if (simFill != delta) {
+-                throw new IOException("Simulated coolant hatch fill diverged before execution");
++                throw new StepRefused("Simulated coolant hatch fill diverged before execution");
+             }
+             FluidStack drained = donor.drain(new FluidStack(Fluids.WATER, delta), FluidAction.EXECUTE);
+             if (!isPlainWater(drained) || drained.getAmount() != delta) {
+-                throw new IOException("Executed donor drain did not yield the exact quoted water amount");
++                // Return any plain water that did leave the donor before reporting the divergence.
++                int taken = isPlainWater(drained) ? drained.getAmount() : 0;
++                returnToDonor(donor, taken, hatchTank, beforeHatch, beforeDonor,
++                    "Executed donor drain did not yield the exact quoted water amount");
+             }
+             int filled = hatchCap.fill(drained.copy(), FluidAction.EXECUTE);
+             var permit = FILLING.get();
+             if (filled != delta || permit == null || !permit.executed) {
+-                throw new IOException("Executed coolant hatch fill did not accept the exact drained water amount");
++                // The hatch hold refuses drains, so only water the hatch did not accept can go back.
++                int unplaced = delta - Math.max(0, Math.min(filled, delta));
++                returnToDonor(donor, unplaced, hatchTank, beforeHatch, beforeDonor,
++                    "Executed coolant hatch fill did not accept the exact drained water amount");
+             }
+             int afterDonor = readPlainWaterOrEmpty(donor, "adjacent donor inventory");
+             int afterHatch = readPlainWaterOrEmpty(hatchTank, "coolant input hatch");
+@@ -204,4 +223,38 @@
+             FILLING.remove();
+         }
+     }
++
++    /**
++     * Returns water that left the donor but did not reach the held hatch, then always throws.
++     * Throws {@link StepRefused} only when both native balances are exactly at their pre-step values.
++     * Any other outcome stays an ordinary failure, so reconciliation suspends the torn step as before.
++     */
++    private static void returnToDonor(IFluidHandler donor, int amount, FluidHandler hatchTank,
++                                      int beforeHatch, int beforeDonor, String reason) throws IOException {
++        int returned = 0;
++        if (amount > 0) {
++            returned = donor.fill(new FluidStack(Fluids.WATER, amount), FluidAction.EXECUTE);
++        }
++        int liveHatch = readPlainWaterOrEmpty(hatchTank, "coolant input hatch");
++        int liveDonor = readPlainWaterOrEmpty(donor, "adjacent donor inventory");
++        if (liveHatch == beforeHatch && liveDonor == beforeDonor) {
++            throw new StepRefused(reason + "; " + returned + " mB returned to the adjacent donor");
++        }
++        throw new IOException(reason + "; " + returned + " of " + amount + " mB returned, hatch="
++            + liveHatch + " mB donor=" + liveDonor + " mB");
++    }
++
++    /**
++     * Restores the hatch stage marker that preceded a refused step, using the hatch's native persistent data.
++     * A first step had no prior marker, so its hold is removed. A later step returns to its verified checkpoint marker.
++     */
++    public static void restorePriorStage(CompoundTag persistentData, FluidHandler hatchTank, CompoundTag priorMarker) {
++        if (priorMarker == null) {
++            persistentData.remove(HATCH_MARKER);
++            unlinkTank(hatchTank);
++        } else {
++            persistentData.put(HATCH_MARKER, priorMarker.copy());
++            linkTank(hatchTank);
++        }
++    }
+ }
+--- a/development/experiments/stellar-coolant-checkpoint-integration/StellarCoolantAdjacencyRecovery.java
++++ b/development/experiments/stellar-coolant-checkpoint-integration/StellarCoolantAdjacencyRecovery.java
+@@ -415,8 +415,17 @@
+                 inFlight.step(), inFlight.afterHatch(), stepWitness));
+         StellarCoolantHold.link(ctx.hatch());
+         ctx.hatch().setChanged();
+-        StellarCoolantHold.executeStep(ctx.donorCap(), ctx.hatch().getTank(), ctx.hatchCap(),
+-            inFlight.beforeHatch(), inFlight.beforeDonor(), delta);
++        try {
++            StellarCoolantHold.executeStep(ctx.donorCap(), ctx.hatch().getTank(), ctx.hatchCap(),
++                inFlight.beforeHatch(), inFlight.beforeDonor(), delta);
++        } catch (StellarCoolantHold.StepRefused refused) {
++            // Both balances are exactly pre-step. Put back the verified prior marker in the same tick, so the
++            // saved image matches the journal's pre-step frame and reconcile rolls the unsaved step back
++            // instead of suspending a sealed hatch that never moved water.
++            StellarCoolantHold.restorePriorStage(ctx.hatch().getPersistentData(), ctx.hatch().getTank(), priorHatchMark);
++            ctx.hatch().setChanged();
++            throw new IOException(refused.getMessage() + ". No water moved; run reconcile to roll back the step.", refused);
++        }
+         ctx.donorTile().getPersistentData().put(StellarCoolantHold.DONOR_MARKER,
+             StellarCoolantAdjacencyJournal.donorMarker(ctx.scope(), inFlight.sessionId(),
+                 inFlight.step(), inFlight.afterDonor(), stepWitness));

@@ -1,0 +1,27 @@
+{
+  "name": "Control a Mekanism Machine from CraftOS",
+  "icon": "computercraft:computer_normal",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Place and Arm",
+      "text": "Put a stationary Computer with its back against a Mekanism processing machine or factory. Keep both in your team's loaded claim. Stand within six blocks in Survival and run $(thing)/atmxmachine arm <computer x y z>$() in chat. Open that Computer's terminal and keep it open. $(thing)/atmxmachine stop$() ends the grant early."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Read and Set",
+      "text": "$(thing)atmx_machine_watch 10$() prints ten readings, one per second: mode, signal, energy and whether the machine may run. $(thing)atmx_machine_mode high$() sets the same redstone mode as the machine's own button. Modes are disabled, high, low and pulse. $(thing)help atmx_machine$() lists the Lua calls."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Small Control Loop",
+      "text": "$(thing)atmx_machine_guard 20 80$() holds the machine while its own energy buffer is under 20% and releases it at 80%. On exit, including Ctrl+T, it restores your starting mode. If the grant ends first, the machine stays held and the program tells you which mode to restore from the GUI."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Limits",
+      "text": "A grant lasts 60 seconds and allows 60 calls, one per second, of which 8 may change the mode. Closing the terminal, leaving, losing claim or machine access, or replacing either block closes it. Ordinary GUI controls stay available and nothing is saved besides the machine's own setting."
+    }
+  ]
+}

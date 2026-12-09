@@ -1,0 +1,39 @@
+{
+  "name": "ATM10 Expanded CraftOS Machine Control (proposed by lane controls)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-wave-controls": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "computercraft": "1.120.2",
+        "mekanism": "10.7.19",
+        "ftbchunks": "2101.1.24",
+        "ftbteams": "2101.1.12",
+        "ftblibrary": "2101.1.39",
+        "patchouli": "1.21.1-93-NEOFORGE"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxmachinecontrol",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-wave-controls/atmx-machine-control-0.1.0.jar",
+          "sha256": "105eb62a927bf2f05cb99a31a3d5529862e8c26ab75ac295f2e62cd639273785",
+          "source": "development/experiments/claude-wave-controls"
+        }
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-wave-controls/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/machine_control.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/machine_control.json"
+        }
+      ]
+    }
+  }
+}

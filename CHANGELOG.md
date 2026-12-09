@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.208
+
+- Extends the native Quest Book with continuity links and adds the Ambrosium Apiary.
+- Adds bounded native CraftOS controls, whole-lot Sink Tank XP settlement and the LaserIO Fill budget.
+- Adds paid Oak Planks fulfillment with saved native acknowledgment, and repairs coolant refusal in the optional Stellar build.
+
 ## Integrated.207
 
 - Repairs the original Lead and Silver Arc Furnace plate reclaim recipes at native cost.

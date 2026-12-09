@@ -1,0 +1,23 @@
+{
+  "type": "productivebees:bee_conversion",
+  "source": "productivebees:glowing",
+  "result": "atmx_ambrosium_apiary:ambrosium",
+  "item": {
+    "item": "aether:ambrosium_block"
+  },
+  "chance": 1.0,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:glowing"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "atmx_ambrosium_apiary:ambrosium"
+    }
+  ]
+}

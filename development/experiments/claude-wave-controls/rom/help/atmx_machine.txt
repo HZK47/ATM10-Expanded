@@ -1,0 +1,13 @@
+atmx_machine reads one Mekanism processing machine or factory and sets its native redstone control mode, the same setting as the machine's redstone button.
+
+Place a running stationary computer with its back against the machine, both in your team's loaded claim. Stand within six blocks in Survival, run "/atmxmachine arm <computer x y z>" in chat, then open that computer's terminal and keep it open. "/atmxmachine stop" ends the grant.
+
+A grant lasts 60 seconds and allows 60 calls, one per second, of which 8 may change the mode.
+
+atmx_machine.read() returns a table:
+  block, redstone_mode, redstone_modes, powered, can_function, active,
+  energy_j, energy_capacity_j (exact decimal strings),
+  grant_ticks_left, grant_operations_left, grant_mode_changes_left
+atmx_machine.setRedstoneMode(mode) sets "disabled", "high", "low" or "pulse" and returns the same table.
+
+Programs: atmx_machine_watch, atmx_machine_mode, atmx_machine_guard.

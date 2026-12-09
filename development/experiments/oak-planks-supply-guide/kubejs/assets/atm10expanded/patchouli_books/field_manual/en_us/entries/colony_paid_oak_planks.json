@@ -1,0 +1,52 @@
+{
+  "name": "Paid Oak Planks",
+  "icon": "minecraft:oak_planks",
+  "category": "atm10expanded:colony_storage",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Open a Postbox request",
+      "text": "As the Survival colony owner on the dedicated server, stand within eight blocks of your Overworld Postbox in your FTB team's claim. Request 1 to 4 plain Oak Planks with Deliver what's available off."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reserve the order",
+      "text": "PX PY PZ is the Postbox position. Copy the request UUID from the listing for REQUEST.$(br2)/atmxcolonyclaim list-oak-planks PX PY PZ$(br2)/atmxcolonyclaim claim-oak-planks PX PY PZ REQUEST"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set up payment",
+      "text": "Use a normal single chest you can open in the same claimed chunk, within two block steps of the Postbox. Put the planks in that chest. CX CY CZ is its position.$(br2)/atmxcolony-delivery oak-planks-chest-preview PX PY PZ REQUEST CX CY CZ"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pay from the chest",
+      "text": "/atmxcolony-delivery oak-planks-chest-pay PX PY PZ REQUEST CX CY CZ$(br2)Wait for the saved debit. Check for PAID with$(br2)/atmxcolony-delivery status PX PY PZ REQUEST"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Release and verify",
+      "text": "At PAID, release once.$(br2)/atmxcolony-delivery deliver PX PY PZ REQUEST$(br2)After MineColonies saves, confirm the saved acknowledgment.$(br2)/atmxcolony-delivery verify-delivery PX PY PZ REQUEST"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Recover held payment",
+      "text": "At INTENT, keep the original chest and stock in place. This checks the existing debit without charging again.$(br2)/atmxcolony-delivery verify-paid PX PY PZ REQUEST"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Recover held delivery",
+      "text": "At SEALED or ACK_INTENT, leave the order and Postbox stock in place. Use verify-delivery. If it retries acknowledgment, run it again after MineColonies saves. If proof is missing, keep the receipt and ask your server admin to investigate."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Retire the reservation",
+      "text": "Before any payment attempt or once status says DELIVERED, you can free the reservation.$(br2)/atmxcolonyclaim retire PX PY PZ REQUEST"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Server rollback",
+      "text": "Back up the stopped server before upgrading. After any Oak claim or payment receipt, stop the server for rollback. Restore the matching pre-upgrade pack and the same backup of the world, colony data, claim journal and delivery receipts, even if the claim was retired."
+    }
+  ]
+}

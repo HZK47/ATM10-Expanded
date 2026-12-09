@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.sinktank.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "SinkTankCaptureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

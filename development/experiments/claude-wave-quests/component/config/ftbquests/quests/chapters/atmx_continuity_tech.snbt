@@ -1,0 +1,51 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_tech"
+	group: "2B51AC12041E3F89"
+	icon: { id: "minecraft:spyglass" }
+	id: "2DCA8F12AF3F9F1E"
+	order_index: 100
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "6D63F9DFF8AC8EF0", linked_quest: "3697AAF8F281B247", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "79BF6C0E5C9A33D4", linked_quest: "798A2F3EFBD0BA2C", shape: "diamond", x: 4.0d, y: 0.0d }
+		{ id: "75DEF93073363BD8", linked_quest: "5DD6631F5996BA71", shape: "rsquare", x: 0.0d, y: 1.5d }
+		{ id: "18986509901226C1", linked_quest: "4803EF7C6A0FA53B", shape: "rsquare", x: 1.5d, y: 1.5d }
+		{ id: "1E77CD1C605C3F52", linked_quest: "1497ED232C75BA10", shape: "diamond", x: 4.0d, y: 1.5d }
+		{ id: "7197998F1964A368", linked_quest: "3F02EF19112D23BE", shape: "rsquare", x: 0.0d, y: 3.0d }
+		{ id: "50F1E85624052749", linked_quest: "63F6F4EBCEB914B0", shape: "rsquare", x: 1.5d, y: 3.0d }
+		{ id: "5AE44A8B2C65838C", linked_quest: "61DBAE843ED47B8D", shape: "diamond", x: 4.0d, y: 3.0d }
+		{ id: "07D214B658CDC5EE", linked_quest: "1E9B2D814F50A265", shape: "rsquare", x: 0.0d, y: 4.5d }
+		{ id: "03D59619F72500E0", linked_quest: "1B182A30604655E2", shape: "rsquare", x: 1.5d, y: 4.5d }
+		{ id: "6063BCB4F0CFB212", linked_quest: "13D5FF9D20D8DE31", shape: "diamond", x: 4.0d, y: 4.5d }
+		{ id: "4BE6C4C10AD95630", linked_quest: "672F9CF5B0E626F1", shape: "rsquare", x: 0.0d, y: 6.0d }
+		{ id: "434A2EEA09EB49B8", linked_quest: "6353A39CBEE599A0", shape: "rsquare", x: 1.5d, y: 6.0d }
+		{ id: "089AD25F551A5158", linked_quest: "46A0E6CB0C4614C0", shape: "diamond", x: 4.0d, y: 6.0d }
+		{ id: "4D515802877A979B", linked_quest: "77BE3D9D274F72F1", shape: "rsquare", x: 0.0d, y: 7.5d }
+		{ id: "780DDB2E16DD8403", linked_quest: "2D96965317D3CFEC", shape: "rsquare", x: 1.5d, y: 7.5d }
+		{ id: "26066C43233AD392", linked_quest: "6C8C4F53A2910DB8", shape: "diamond", x: 4.0d, y: 7.5d }
+		{ id: "77BD5766C7DE7B23", linked_quest: "3314FBC4FEAE1D08", shape: "rsquare", x: 0.0d, y: 9.0d }
+		{ id: "3F8282531C9CEB2A", linked_quest: "2D41B04C75FA02BC", shape: "rsquare", x: 1.5d, y: 9.0d }
+		{ id: "7E015B719AB150F2", linked_quest: "069CF5E6239CDCBB", shape: "diamond", x: 4.0d, y: 9.0d }
+		{ id: "369E18CD76CE683D", linked_quest: "71DA505587022FE0", shape: "rsquare", x: 0.0d, y: 10.5d }
+		{ id: "373F90D430000BCC", linked_quest: "225852B294018C6C", shape: "diamond", x: 4.0d, y: 10.5d }
+		{ id: "194E4052D3FC4186", linked_quest: "04DD3F761C210822", shape: "rsquare", x: 0.0d, y: 12.0d }
+		{ id: "61D50AE9B0C02812", linked_quest: "21D8B88155648EA6", shape: "rsquare", x: 1.5d, y: 12.0d }
+		{ id: "475FFFD344D34ED0", linked_quest: "689E38F886E08FAD", shape: "diamond", x: 4.0d, y: 12.0d }
+		{ id: "49EF4D8591BE2F58", linked_quest: "27512B0434531195", shape: "rsquare", x: 0.0d, y: 13.5d }
+		{ id: "47866CF97474D83A", linked_quest: "33415CB421F7620A", shape: "rsquare", x: 1.5d, y: 13.5d }
+		{ id: "452BB5CB0FC8C486", linked_quest: "39C135D64E3AF464", shape: "diamond", x: 4.0d, y: 13.5d }
+		{ id: "2DD46033BA9B2249", linked_quest: "08DDE018A804BFE7", shape: "rsquare", x: 0.0d, y: 15.0d }
+		{ id: "026ECFB6EC84809E", linked_quest: "6FB84E7C8220F4CB", shape: "diamond", x: 4.0d, y: 15.0d }
+		{ id: "49F95AA0D0269D1B", linked_quest: "31B73D16C0199785", shape: "rsquare", x: 0.0d, y: 16.5d }
+		{ id: "3CF815BF8352D591", linked_quest: "06210B6FD0F9989B", shape: "rsquare", x: 1.5d, y: 16.5d }
+		{ id: "4B23F7C4BC2CE61F", linked_quest: "4A361B5203F6604C", shape: "diamond", x: 4.0d, y: 16.5d }
+		{ id: "43817F7B285F1A0D", linked_quest: "7E3C84D7FCEC9D52", shape: "rsquare", x: 0.0d, y: 18.0d }
+		{ id: "2E4CD0CD03AA7FB6", linked_quest: "3D2B4D9FD2086B9B", shape: "rsquare", x: 1.5d, y: 18.0d }
+		{ id: "4AFC6A9A84E98811", linked_quest: "28D9E6600135DE92", shape: "diamond", x: 4.0d, y: 18.0d }
+		{ id: "5CFE17CF29CBE9DC", linked_quest: "1630CFBFB562C43B", shape: "rsquare", x: 0.0d, y: 19.5d }
+		{ id: "5EB8D437CB2D68C5", linked_quest: "5E9AF8BB2C67DCCE", shape: "rsquare", x: 1.5d, y: 19.5d }
+		{ id: "5F3A8093C2DD7ED1", linked_quest: "065F48E47E6D2ACD", shape: "diamond", x: 4.0d, y: 19.5d }
+	]
+	quests: []
+}

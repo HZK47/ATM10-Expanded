@@ -1,0 +1,18 @@
+{
+	default_hide_dependency_lines: true
+	filename: "atmx_continuity_exploration"
+	group: "5A4775CCD6D26C80"
+	icon: { id: "minecraft:spyglass" }
+	id: "7C4D834E7CB797FB"
+	order_index: 100
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "236A96C239DBB684", linked_quest: "55278DDC31951DA5", shape: "rsquare", x: 0.0d, y: 0.0d }
+		{ id: "6AE6EA15564F507E", linked_quest: "71055E7BBB337C4D", shape: "rsquare", x: 1.5d, y: 0.0d }
+		{ id: "28555CCF043E21F9", linked_quest: "7282B103D64A3F9E", shape: "diamond", x: 4.0d, y: 0.0d }
+		{ id: "7DE4FB7D2A53DCCC", linked_quest: "746DE905D45A396C", shape: "rsquare", x: 0.0d, y: 1.5d }
+		{ id: "799C9BED69356867", linked_quest: "05850541675B2493", shape: "rsquare", x: 1.5d, y: 1.5d }
+		{ id: "748A44AD9B1E1EAE", linked_quest: "4BCA4711B55DADDB", shape: "diamond", x: 4.0d, y: 1.5d }
+	]
+	quests: []
+}
