@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.200
+
+- Adds the exact paid Furnace discoveries for Brick, Smooth Sandstone, Smooth Red Sandstone and Smooth Quartz.
+- Caps Railcraft Coke Oven recovery at two independent 50% Sand rolls per block.
+- Adds an Ars Nouveau Enchanting Apparatus route for Atomic Alloy alongside the native Mekanism route.
+
 ## Integrated.199
 
 - Adds a renewable Zanite apiary using a paid conversion, a dedicated pollination block, and typed centrifuge processing.

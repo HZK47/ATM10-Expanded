@@ -1,1 +1,14 @@
 development/experiments/hafnium-scrap-recovery/build.py -text whitespace=cr-at-eol
+development/experiments/railcraft-coke-recovery-cap/CokeRecoveryFixture.java -text whitespace=cr-at-eol
+development/experiments/railcraft-coke-recovery-cap/README.md -text whitespace=cr-at-eol
+development/experiments/railcraft-coke-recovery-cap/build.py -text whitespace=cr-at-eol
+development/experiments/railcraft-coke-recovery-cap/kubejs/data/railcraft/recipe/crusher/crushing_coke_oven_bricks.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/README.md -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/ZaniteApiaryNativeFixture.java -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/build.py -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/zanite_apiary.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/assets/atmx_zanite_apiary/lang/en_us.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/productivebees/zanite.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/bee_conversion/zanite.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/bee_produce/zanite.json -text whitespace=cr-at-eol
+development/experiments/zanite-apiary/kubejs/data/atmx_zanite_apiary/recipe/centrifuge/zanite.json -text whitespace=cr-at-eol

@@ -1,0 +1,22 @@
+{
+  "name": "Discover Furnace-Finished Masonry",
+  "icon": "minecraft:smooth_quartz",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Make a fresh piece",
+      "text": "Start with an empty output slot in an ordinary Furnace inside your team's loaded FTB claim. Smelt a Clay Ball for Brick, Sandstone or Red Sandstone for its smooth form, or a Quartz Block for Smooth Quartz."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Collect your discovery",
+      "text": "Take the fresh result as a signed-in Survival player with an ordinary left-click and an empty cursor. Keep that exact plain item to use as the local Replicator sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Price a paid order",
+      "text": "At your enrolled local Replicator, present one plain sample and use /atmxreplication quote. Brick costs 21 Earth, Smooth Sandstone 64, Smooth Red Sandstone 72 and Smooth Quartz 136 before power and startup charges."
+    }
+  ]
+}

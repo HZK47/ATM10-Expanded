@@ -1,0 +1,44 @@
+{
+  "contrast": {
+    "existing_route": {
+      "cost_currency": "Eldritch and Wicked spirits plus Hex Ash",
+      "makes": "endrem:magical_eye",
+      "provider": "Malum 1.8.2",
+      "replaces_stage": "none; the End Remastered eye has no industrial recipe",
+      "station": "Spirit Altar",
+      "type": "malum:spirit_infusion"
+    },
+    "this_route": {
+      "cost_currency": "Source (3,000, finite in this pack)",
+      "makes": "mekanism:alloy_atomic",
+      "provider": "Ars Nouveau 5.13.5",
+      "replaces_stage": "Metallurgic Infuser alloy step",
+      "station": "Enchanting Apparatus with four pedestals",
+      "type": "ars_nouveau:enchanting_apparatus"
+    }
+  },
+  "fixture": "PASS native Ars Nouveau Enchanting Apparatus codec, required fields, round trip and Malum contrast",
+  "minecraft_launched": false,
+  "native_provider_sha256": {
+    "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "ars_nouveau-1.21.1-5.13.5.jar": "f2cf7ea99cf4cb3db1aa4e02c9ef3cdc8aff6ee65eb992f7b560e99741c0b904"
+  },
+  "native_resources_sha256": {
+    "data/ars_nouveau/recipe/warp_scroll_copy.json": "d817b48d0927094c8e39dbb25e8e5f21cc88363202d29d08354cce683f2aed88",
+    "data/mekanism/recipe/metallurgic_infusing/alloy/atomic.json": "d7fe6e3fd5043684c15136564ed5cf95e0eedb24c4d8f8c3979705f7dec4302c",
+    "data/mekanism/tags/item/alloys/reinforced.json": "5d2402099a4cfe96f3d0177ece4ea8f7f44b041cd787d8d13353d000e6982baf"
+  },
+  "recipe": "config/openloader/packs/atmx_claude_native_magic_workshop/data/atmx_magic_workshop/recipe/atomic_alloy_apparatus.json",
+  "requirements": [
+    "MAGIC-01",
+    "COMP-01"
+  ],
+  "runtime_tests": "NOT RUN",
+  "side": "both",
+  "source_sha256": {
+    "AtomicAlloyApparatusFixture.java": "2de6d434b21fd47e0ec1e4998d7064ce02961cf43ba7fe8d7391cc9b56ba7824",
+    "build.py": "5aee6e10331edcaaab5379fe2d8ca22b2a6c8987d21f980eeede5086ff7d590e",
+    "config/openloader/packs/atmx_claude_native_magic_workshop/data/atmx_magic_workshop/recipe/atomic_alloy_apparatus.json": "59858ed19b23bc34c4d37f373b0bbe6a2b1fe6799c187f09144831cbb1ffcf22",
+    "config/openloader/packs/atmx_claude_native_magic_workshop/pack.mcmeta": "3d1f198ee6cd53b630841bb224a65ad0911479ad25de58ae7afd92d63c6855b9"
+  }
+}

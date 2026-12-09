@@ -1,0 +1,22 @@
+{
+  "name": "Atomic Alloy Apparatus",
+  "icon": "mekanism:alloy_atomic",
+  "category": "atm10expanded:native_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Budget Source",
+      "text": "Set up an Ars Nouveau Enchanting Apparatus and its Arcane Core. Feed the apparatus from nearby Source Jars. Each Atomic Alloy uses 3,000 Source."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Prepare four pedestals",
+      "text": "Place one Manipulation Essence, one Earth Essence, one Abjuration Essence and one Source Gem on separate Arcane Pedestals. Use one Reinforced Alloy on the apparatus. The process consumes the alloy and all four pedestal items."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choose your production line",
+      "text": "The apparatus and Mekanism's Metallurgic Infuser both make ordinary Atomic Alloy from Reinforced Alloy. Use the apparatus when you have an established Source and essence supply."
+    }
+  ]
+}

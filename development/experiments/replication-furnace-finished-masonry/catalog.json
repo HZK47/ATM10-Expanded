@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "recipe": "minecraft:brick",
+      "output": "minecraft:brick",
+      "inputs": [
+        "minecraft:clay_ball"
+      ],
+      "earth": 21,
+      "recipe_sha256": "b510ca6e4d6e78440e2c11faf06cee2677c902566109131bd02735445f709276",
+      "candidate_reference_floors": [
+        {
+          "item": "minecraft:clay_ball",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipe": "minecraft:smooth_sandstone",
+      "output": "minecraft:smooth_sandstone",
+      "inputs": [
+        "minecraft:sandstone"
+      ],
+      "earth": 64,
+      "recipe_sha256": "87187e0c86aef1a106257d5b8529dacee3ebeba39ff737393b9065bd6f93dea3",
+      "candidate_reference_floors": [
+        {
+          "item": "minecraft:sandstone",
+          "count": 1
+        },
+        {
+          "item": "minecraft:sand",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "recipe": "minecraft:smooth_red_sandstone",
+      "output": "minecraft:smooth_red_sandstone",
+      "inputs": [
+        "minecraft:red_sandstone"
+      ],
+      "earth": 72,
+      "recipe_sha256": "5128419e6ccabff46a17fbe2cef13527740fb36581f8458a6dcac3d17bf0705c",
+      "candidate_reference_floors": [
+        {
+          "item": "minecraft:red_sand",
+          "count": 4
+        },
+        {
+          "item": "minecraft:sandstone",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipe": "minecraft:smooth_quartz",
+      "output": "minecraft:smooth_quartz",
+      "inputs": [
+        "minecraft:quartz_block"
+      ],
+      "earth": 136,
+      "recipe_sha256": "806ba704131149b1dd47c53bd56e60d0c604f7773fe084dacc1ca27273cf28e3",
+      "candidate_reference_floors": [
+        {
+          "item": "minecraft:quartz",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}
