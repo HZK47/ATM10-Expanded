@@ -1,5 +1,10 @@
 # Source checkpoints
 
+## Integrated.206
+
+- Resolves 21 Goety and Apotheosis gem overlaps, preserving native gear bonuses and Goety Dark Wand roles.
+- Packages deterministic private data overlays from the exact publisher bytes.
+
 ## Integrated.205
 
 - Adds paid Furnace discoveries for 34 vanilla and Dyenamics glazed terracotta colors.
