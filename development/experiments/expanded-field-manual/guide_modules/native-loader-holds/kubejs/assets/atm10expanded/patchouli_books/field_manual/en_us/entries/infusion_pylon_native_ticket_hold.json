@@ -1,0 +1,12 @@
+{
+  "name": "Infusion Pylon Loading",
+  "icon": "minecraft:potion",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Remote loading limits",
+      "text": "On a dedicated server, an Infusion Pylon applies its effects when its chunk is active. It cannot load its own chunk or replay a remote ticket when you join. Use $(l:atm10expanded:paid_chunk_controls)Paid Chunk Controls$() to arrange supported remote activity."
+    }
+  ]
+}

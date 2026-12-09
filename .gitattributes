@@ -8,6 +8,7 @@ development/experiments/railcraft-coke-recovery-cap/CokeRecoveryFixture.java -te
 development/experiments/railcraft-coke-recovery-cap/README.md -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/build.py -text whitespace=cr-at-eol
 development/experiments/railcraft-coke-recovery-cap/kubejs/data/railcraft/recipe/crusher/crushing_coke_oven_bricks.json -text whitespace=cr-at-eol
+development/experiments/railcraft-world-spike-ticket-hold/build.py whitespace=-blank-at-eof
 development/experiments/zanite-apiary/README.md -text whitespace=cr-at-eol
 development/experiments/zanite-apiary/ZaniteApiaryNativeFixture.java -text whitespace=cr-at-eol
 development/experiments/zanite-apiary/build.py -text whitespace=cr-at-eol

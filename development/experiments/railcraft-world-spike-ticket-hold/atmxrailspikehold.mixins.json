@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.atmx.railspikehold.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "WorldSpikeBlockHold",
+    "WorldSpikeCartHold",
+    "WorldSpikeSavedHold"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxpylonhold"
+version="0.1.0"
+displayName="ATM10 Expanded Infusion Pylon Ticket Hold"
+
+[[mixins]]
+config="atmxpylonhold.mixins.json"
+
+[[dependencies.atmxpylonhold]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpylonhold]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpylonhold]]
+modId="pylons"
+type="required"
+versionRange="[5.4.2]"
+ordering="AFTER"
+side="SERVER"

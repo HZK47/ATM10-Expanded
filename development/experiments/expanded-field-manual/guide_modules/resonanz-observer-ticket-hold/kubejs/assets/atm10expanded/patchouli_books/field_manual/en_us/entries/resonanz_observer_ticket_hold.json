@@ -1,0 +1,17 @@
+{
+  "name": "Resonanz Observer on Dedicated Servers",
+  "icon": "immersiveengineering:hammer",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Observer loading",
+      "text": "Dedicated servers suspend Resonanz Observer remote loading. One native Observer ticket spreads to 24 neighboring chunks, beyond the current activity allowance. The Observer spends neither its paper nor its FE on blocked renewals."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Remote workshop options",
+      "text": "For remote work, follow $(l:atm10expanded:paid_chunk_controls)Paid Chunk Controls$() and use a supported Powered Chunk Stabilizer mode within your team's claim. While you are nearby, normal player chunk loading continues."
+    }
+  ]
+}

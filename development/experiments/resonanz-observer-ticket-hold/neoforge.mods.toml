@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxresonanzhold"
+version="0.1.0"
+displayName="ATM10 Expanded Resonanz Observer Ticket Hold"
+
+[[mixins]]
+config="atmxresonanzhold.mixins.json"
+
+[[dependencies.atmxresonanzhold]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxresonanzhold]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxresonanzhold]]
+modId="immersiveengineering"
+type="required"
+versionRange="[12.4.2-194]"
+ordering="AFTER"
+side="SERVER"

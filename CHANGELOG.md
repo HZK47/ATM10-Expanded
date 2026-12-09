@@ -1,5 +1,13 @@
 # Source checkpoints
 
+## Integrated.204
+
+- Holds unmanaged dedicated-server Railcraft World Spike and Infusion Pylon remote ticket acquisition, with native restart handling and Field Manual guidance.
+
+## Integrated.203
+
+- Holds unmanaged dedicated-server Resonanz Observer remote loading and retires its own saved block tickets before restoration.
+
 ## Integrated.202
 
 - Links the post-Star Leviathan Abyssal Trial to the ATM Star follow-up quest chapter and Boss Routes Field Manual.

@@ -1,0 +1,12 @@
+{
+  "name": "Railcraft World Spike Loading",
+  "icon": "minecraft:minecart",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Remote loading limits",
+      "text": "Dedicated servers suspend remote loading from stationary World Spikes, Personal World Spikes and World Spike Minecarts. Nine stock centers can load up to forty neighboring chunks. Use $(l:atm10expanded:paid_chunk_controls)Paid Chunk Controls$() for managed remote activity."
+    }
+  ]
+}
