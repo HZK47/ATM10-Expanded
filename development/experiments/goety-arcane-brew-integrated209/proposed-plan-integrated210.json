@@ -1,0 +1,48 @@
+{
+  "name": "ATM10 Expanded Goety Arcane Brews",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "goety-arcane-brews": {
+      "depends_on": [
+        "field-manual-native-magic",
+        "goety-servant-utility"
+      ],
+      "requires": {
+        "ars_nouveau": "5.13.5",
+        "openloader": "21.1.5"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxgoetyarcanebrews",
+          "version": "0.1.0",
+          "side": "both",
+          "path": "testing/verify-goety-rail-211/goety-arcane-brew-build/atmx-goety-arcane-brew-limits-0.1.0.jar",
+          "sha256": "df08a3d275d7bbd41d8bd22019bffdc88010f5a5d18eec8d8ed00ceb629413e5",
+          "source": "development/experiments/goety-arcane-brew-integrated209"
+        }
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_goety_arcane_brews/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/mana_regen.json",
+          "destination": "config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/mana_regen.json"
+        },
+        {
+          "source": "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/spell_damage.json",
+          "destination": "config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/spell_damage.json"
+        },
+        {
+          "source": "development/experiments/goety-arcane-brew-integrated209/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/goety_arcane_brews.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/goety_arcane_brews.json"
+        }
+      ]
+    }
+  }
+}

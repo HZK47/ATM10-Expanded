@@ -1,0 +1,17 @@
+{
+  "name": "Goety Arcane Brews",
+  "icon": "ars_nouveau:magebloom",
+  "category": "atm10expanded:native_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Brew with Soul Energy",
+      "text": "Use a heated Goety Brew Cauldron. A Sourceberry Bush adds three minutes of Mana Regeneration for 25 extra souls and no extra capacity. Magebloom adds 90 seconds of Spell Damage for 50 extra souls and two capacity."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choose strength or time",
+      "text": "Longer brews can reach eight minutes at level I. Use one strength augment for level II, which lasts up to three minutes. Further strength augments can help other effects in a mixed brew."
+    }
+  ]
+}

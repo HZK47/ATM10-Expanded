@@ -1,0 +1,47 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxseekerplague"
+version="0.1.0"
+displayName="ATM10 Expanded Seeker Bow Delivery"
+description="Allows one native Plague Bringer opportunity on a manually fired, fully drawn, paid Seeker Bow arrow."
+
+[[mixins]]
+config="atmxseekerplague.mixins.json"
+
+[[dependencies.atmxseekerplague]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxseekerplague]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxseekerplague]]
+modId="twilightforest"
+type="required"
+versionRange="[4.8.3345]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.atmxseekerplague]]
+modId="tombstone"
+type="required"
+versionRange="[9.5.6]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.atmxseekerplague]]
+modId="atmxplaguehit"
+type="required"
+versionRange="[0.1.3]"
+ordering="AFTER"
+side="BOTH"

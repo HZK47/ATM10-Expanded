@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.211
+
+- Delivers one paid Plague Bringer charge through a fully drawn Twilight Forest Seeker Bow arrow and its accepted direct hit.
+- Adds two Goety cauldron brews for Ars Mana Regeneration and Spell Damage, clamped to the native Ars strong amplifier.
+- Repairs the optional Mobility rail fluid dock so only Survival-authority players book transfers and inspection returns detached copies.
+
 ## Integrated.210
 
 - Adds five dimension-scoped structure loot paths under the existing End progression index.

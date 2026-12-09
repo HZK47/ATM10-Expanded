@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "goety"},
+    {"type": "neoforge:mod_loaded", "modid": "ars_nouveau"}
+  ],
+  "type": "goety:brewing",
+  "ingredient": {"item": "ars_nouveau:magebloom"},
+  "effect": "ars_nouveau:spell_damage",
+  "soulCost": 50,
+  "capacityExtra": 2,
+  "duration": 1800
+}

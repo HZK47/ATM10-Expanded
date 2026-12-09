@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "goety"},
+    {"type": "neoforge:mod_loaded", "modid": "ars_nouveau"}
+  ],
+  "type": "goety:brewing",
+  "ingredient": {"item": "ars_nouveau:sourceberry_bush"},
+  "effect": "ars_nouveau:mana_regen",
+  "soulCost": 25,
+  "capacityExtra": 0,
+  "duration": 3600
+}

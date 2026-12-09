@@ -1,0 +1,32 @@
+{
+  "name": "ATM10 Expanded Rail Fluid Dock Custody (Integrated.210 Mobility)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "rail-fluid-dock-custody": {
+      "depends_on": [
+        "steam-n-rails",
+        "rail-portable-item-custody"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "ftbchunks": "2101.1.24",
+        "ftbteams": "2101.1.12",
+        "ftblibrary": "2101.1.39"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxrailfluidcustody",
+          "version": "0.1.1",
+          "side": "server",
+          "path": "testing/verify-goety-rail-211/rail-fluid-build/atmx-rail-fluid-dock-custody-0.1.1.jar",
+          "sha256": "dd5bff2d4e53fd4fadfc77650db76c563be71bd2227f338fb82b8ea942ebc7bd",
+          "source": "development/experiments/rail-fluid-dock-integrated210-compat"
+        }
+      ]
+    }
+  }
+}

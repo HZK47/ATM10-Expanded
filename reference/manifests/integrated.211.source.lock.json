@@ -1,0 +1,73 @@
+{
+  "archive_pairs": {
+    "0.1.0-dev.integrated.211-mobility.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "1b1df54f62ae64b5c91498f5b56425e86571659064f0e23b17ae03f8ff07893d",
+        "ATM10-Expanded-Server.zip": "563d47d1090eaeec53d055ac30c44a17b1c6edfe91d0a6a8f58966ce0e7a7138"
+      },
+      "locked_server_jars": 806,
+      "shared_lock_sha256": "337a5af1d7a9b56e51775fca0a9efe29e8471c3c75a114feae69f0ba26eb875c"
+    },
+    "0.1.0-dev.integrated.211-skyfall.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "75b14e2e2cbeed0e5d0ae6907d6ebb8106dc429432bbabb899f08f102170d44b",
+        "ATM10-Expanded-Server.zip": "0973a82c644aa8b83f95e54c8710e935b71c31cced1c412bb01914e416f5e7b5"
+      },
+      "locked_server_jars": 789,
+      "shared_lock_sha256": "7fa884cfd47dc989f38a621ae28f271135293eed6f02766f8c9dcd0eb16f57aa"
+    },
+    "0.1.0-dev.integrated.211-stellar.1": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "d97bc121d4e3e70b6200f5be80052a91871b55565870a952a4b38627bc5457ab",
+        "ATM10-Expanded-Server.zip": "c5131fdd497bd4ef5fe9f4b5e6a7a702a338bd74e63426fbe3afe190465efb43"
+      },
+      "locked_server_jars": 788,
+      "shared_lock_sha256": "3dc382d8910c96741c3279bcc1f17a6726eceab34fab666a4f01705919ab997c"
+    },
+    "0.1.0-dev.integrated.211": {
+      "archive_sha256": {
+        "ATM10-Expanded-Client.zip": "34ea0d6449639ca8852ca51d758cc0380871f09f4b7345d5ef817aa2a5d4acba",
+        "ATM10-Expanded-Server.zip": "5c999a5816c48de7fced6df2ad6490abf2c12184a63b19c20c9459fcd39540fb"
+      },
+      "locked_server_jars": 787,
+      "shared_lock_sha256": "36bd9e7ea135bc1794ad3da06f30a75676f746bef78442060726a830c2415b03"
+    }
+  },
+  "checkpoint": "0.1.0-dev.integrated.211",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "previous_source_lock": "reference/manifests/integrated.210.source.lock.json",
+  "public_source_sha256": {
+    "development/experiments/goety-arcane-brew-integrated209/ArcaneBrewBoundaryFixture.java": "dd308bb051834e2e0978fd54860af6696c9cda2352ae2dfa81841aaf1f1a1fe2",
+    "development/experiments/goety-arcane-brew-integrated209/ArcaneBrewLimits.java": "0d90f991afef632eff298526a3b1a9b974a60cbcf15c0c5982edc97cab95b8d4",
+    "development/experiments/goety-arcane-brew-integrated209/BrewCauldronOutputMixin.java": "ac13c3c45ce019edd1a8ed606d072f171012d7bdf62f97114504561c6610d631",
+    "development/experiments/goety-arcane-brew-integrated209/README.md": "b5dac8c338f5a3bb0efde01cb8ed726f9544d10ff42231c34e58fba9caeba0d2",
+    "development/experiments/goety-arcane-brew-integrated209/atmxgoetyarcanebrews.mixins.json": "eba539cd3ea4c7e9c7ae3c9a2162b0ac6c34f9b856b2a990522b9eeb50f778e3",
+    "development/experiments/goety-arcane-brew-integrated209/build.py": "52475ad1938f461de829dd65f85ef85ff02cd1a9f8d92fa26d2e423411e9caa5",
+    "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/mana_regen.json": "90fc777b87bc59ae4c6c8cbf3d7d6c9dde8bd7d60784ece308ac690b6a89c4e9",
+    "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/data/atmx_goety_arcane_brews/recipe/brewing/spell_damage.json": "190ff5b80c96ffb5ef046774be9382473e082e6a83321ebb6c92f1a0003cdfa5",
+    "development/experiments/goety-arcane-brew-integrated209/config/openloader/packs/atmx_goety_arcane_brews/pack.mcmeta": "58ad633bfd9e32cd99f19db619ca7320c95a1f5c628cf9a008ed5fbf1ed91899",
+    "development/experiments/goety-arcane-brew-integrated209/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/goety_arcane_brews.json": "b9b4542052354ecc1028fc24d56e40034f8f089fc9552716eb4f03de088d6143",
+    "development/experiments/goety-arcane-brew-integrated209/neoforge.mods.toml": "74eebc5c5d3d06b23778fdcc0f96dfcd2893b1cf777da01d687878b6ba4ad735",
+    "development/experiments/goety-arcane-brew-integrated209/proposed-plan-integrated210.json": "57287a72f8d5298965567cec7ea33cda255cd980fb14671fe92c1dc1d2d03177",
+    "development/experiments/plague-seeker-bow-delivery/NativeFixture.java": "c9d5821ebfe1fa43f7b0bed7429fb5c60320ac7f3262217d430f649831ca5c8a",
+    "development/experiments/plague-seeker-bow-delivery/README.md": "c4d746d4fb51e8e46398c3d6ff15fbdcba26a916350302d540f2c038df555337",
+    "development/experiments/plague-seeker-bow-delivery/SeekerDelivery.java": "175ea579f167a689e62ba1560e003239d5d8630eecc3577e3adfa30f8e04db18",
+    "development/experiments/plague-seeker-bow-delivery/atmxseekerplague.mixins.json": "aa6b06241a7dd5bdcd86be47f9b247d7240046960b989139b73da5cad0307d44",
+    "development/experiments/plague-seeker-bow-delivery/build.py": "238b85bb75d1b1921de52fe13d351c44f06c6089d15682c77646774f0b48cff7",
+    "development/experiments/plague-seeker-bow-delivery/mixin/BowDrawMixin.java": "0cde8ecd601a6413e67b488b2f40e5bab5a294b659b86fafdf4875e873f5095e",
+    "development/experiments/plague-seeker-bow-delivery/mixin/ManualReleaseMixin.java": "8782374e42bf756eabc18d22f8453c2d5cbf3ed8f21f9d07f9f0638d8f1a864c",
+    "development/experiments/plague-seeker-bow-delivery/mixin/NativePlagueImpactMixin.java": "5fe7bd4502a1784e2b20f9277071bf135fc671477a208c46f436b820d5a9e166",
+    "development/experiments/plague-seeker-bow-delivery/mixin/ProjectileSpawnMixin.java": "69562fa050d7594e0e8a367bfe8a059e25a684ee0d14a5d46ebd9ebf35714ff7",
+    "development/experiments/plague-seeker-bow-delivery/mixin/SeekerArrowCarrierMixin.java": "f0cc870af1f54db354386f72326a0a8317bae90f2055715e5a127fa91e5ae7de",
+    "development/experiments/plague-seeker-bow-delivery/neoforge.mods.toml": "b9d8c840bbb29dc10e9504c84618893e744ce27d7f0697a70863631c0d56c089",
+    "development/experiments/plague-seeker-bow-delivery/proposed-plan-integrated211.json": "ebb9e66030edc3598b668a26c72ba8ce23bf88110353462b54f320ef3475a9ef",
+    "development/experiments/rail-fluid-dock-integrated210-compat/LinkedFluidHandler.java": "f0a48643696e2d08ec0ebc98af66c31565f9ed468ee05a24a648979149b123a9",
+    "development/experiments/rail-fluid-dock-integrated210-compat/NativeCustodyFixture.java": "67e222f122b0c2acf70fbae5f1f69e09afdfa2d8779cf100aff208f7afc0ac7d",
+    "development/experiments/rail-fluid-dock-integrated210-compat/README.md": "4b7cd082dfd62d6798ea9a15132c96e5cf22451eb0d2e273d6eb01b098b30ce5",
+    "development/experiments/rail-fluid-dock-integrated210-compat/RailFluidDockBooking.java": "a6330b900d904d71dd258741919a83c14036d4c5d484c3ff862bfaba9053acc0",
+    "development/experiments/rail-fluid-dock-integrated210-compat/build.py": "ab7fe1f3923225a673e437156349d797415478b30fdec4aa18f968064b4e2610",
+    "development/experiments/rail-fluid-dock-integrated210-compat/proposed-plan-mobility.json": "0f82aa5454f5fea00f4102154ec06fd71acae2af8f9e62b1fe13f06c53ca61fe"
+  },
+  "verification": "Exact archive and detached validation passed. Installation and gameplay remain open."
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.atmx.seekerplague.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ManualReleaseMixin",
+    "BowDrawMixin",
+    "ProjectileSpawnMixin",
+    "SeekerArrowCarrierMixin",
+    "NativePlagueImpactMixin"
+  ]
+}
