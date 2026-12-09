@@ -1,0 +1,71 @@
+{
+  "name": "ATM10 Expanded native chunk-provider closure, part A (proposed, not integrated)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "ae2-spatial-anchor-ticket-hold": {
+      "requires": {
+        "ae2": "19.2.19"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxae2anchorhold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-a/ae2-spatial-anchor-ticket-hold/atmx-ae2-spatial-anchor-ticket-hold-0.1.0.jar",
+          "sha256": "d478279bd2219a31bf5cc2f0e9314725657b456e937c754d8f3e87e963efd5df",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-a/ae2-spatial-anchor-ticket-hold"
+        }
+      ]
+    },
+    "compact-machines-chunkloader-hold": {
+      "requires": {
+        "compactmachines": "7.0.81"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxcmchunkhold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-a/compact-machines-chunkloader-hold/atmx-compact-machines-chunkloader-hold-0.1.0.jar",
+          "sha256": "3dea23446393b320eadf376dfdb7be700ac84dc94f998d94e513a325fe23df12",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-a/compact-machines-chunkloader-hold"
+        }
+      ]
+    },
+    "steves-carts-chunk-loader-hold": {
+      "requires": {
+        "stevescarts": "1.2.18"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxsccarthold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-a/steves-carts-chunk-loader-hold/atmx-steves-carts-chunk-loader-hold-0.1.0.jar",
+          "sha256": "42e8136c17d7e9fd351fda703136cac7ca440c30372764bc979fb9e4fbcc4de2",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-a/steves-carts-chunk-loader-hold"
+        }
+      ]
+    },
+    "ars-additions-permanence-hold": {
+      "requires": {
+        "ars_nouveau": "5.13.5",
+        "ars_additions": "1.21.1-21.3.0"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxarspermhold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-a/ars-additions-permanence-hold/atmx-ars-additions-permanence-hold-0.1.0.jar",
+          "sha256": "e2ae67069e8da9d445085a5ae79b76e16db328829d718217dc2c052c3585434e",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-a/ars-additions-permanence-hold"
+        }
+      ]
+    }
+  }
+}

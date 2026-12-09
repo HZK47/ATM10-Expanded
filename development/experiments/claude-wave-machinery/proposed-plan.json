@@ -1,0 +1,81 @@
+{
+  "name": "PROPOSED (lane machinery, not a shared plan): mechanical endgame roles and rail fluid dock custody",
+  "note": "The lead decides placement. Both components target the Integrated.205 mobility variant. mechanical-endgame-roles also fits the base variant (it needs create-new-age and factory-must-grow, which both variants select). rail-fluid-dock-custody belongs with the mobility rail companions.",
+  "parent_package": {
+    "version": "0.1.0-dev.integrated.205-mobility.1",
+    "server_sha256": "see reference/audits/integrated-development-candidate-205-mobility-1.json",
+    "release_lock_sha256": "35897888f3ea84a9bfb1543a44928445647593a4227e2c787c8433d82590bdf3"
+  },
+  "components": {
+    "mechanical-endgame-roles": {
+      "depends_on": [
+        "create-new-age",
+        "factory-must-grow"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "openloader": "21.1.5",
+        "powah": "6.2.10",
+        "allthemodium": "3.2.1",
+        "oritech": "1.2.13",
+        "pneumaticcraft": "8.2.24"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_machinery_roles/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_spirited_crystal.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_spirited_crystal.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_blazing_crystal.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_blazing_crystal.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_allthemodium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_allthemodium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_vibranium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_vibranium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_unobtainium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_unobtainium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/c/tags/item/plates/plastic.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/c/tags/item/plates/plastic.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/pneumaticcraft/tags/item/plastic_sheets.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/pneumaticcraft/tags/item/plastic_sheets.json"
+        }
+      ]
+    },
+    "rail-fluid-dock-custody": {
+      "depends_on": [
+        "steam-n-rails",
+        "rail-portable-item-custody"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "ftbchunks": "2101.1.24",
+        "ftbteams": "2101.1.12",
+        "ftblibrary": "2101.1.39"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxrailfluidcustody",
+          "version": "0.1.0",
+          "path": "testing/claude-wave-machinery/rail-fluid-dock-custody-build/atmx-rail-fluid-dock-custody-0.1.0.jar",
+          "sha256": "4e718d07c2d27d7d1f0babe398c0ffb22f6601c999149034cfe162a6d4505e39",
+          "side": "server",
+          "source": "development/experiments/claude-wave-machinery/rail-fluid-dock-custody"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.atmx.ae2anchorhold.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["SpatialAnchorTicketMixin"],
+  "injectors": {"defaultRequire": 1}
+}

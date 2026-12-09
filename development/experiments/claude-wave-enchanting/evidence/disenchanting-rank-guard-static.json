@@ -1,0 +1,57 @@
+{
+  "table_sha256": "bdb4f294f968b0e5bb75fe4b9bfe65563add01da2e34df81ba6c65fb7e77dc9c",
+  "guard_sha256": "46f4224e3c7a0a0a384dea4306dbb8b25201624210bd348abb57cc8ea0e5ed0b",
+  "results": [
+    {
+      "check": "pinned Dis-Enchanting Table 5.0.2 bytes",
+      "passed": true
+    },
+    {
+      "check": "static canDisenchant(ItemStack)Z exists at the relocated NeoForge name",
+      "passed": true
+    },
+    {
+      "check": "createResult asks canDisenchant and resets before either book writer",
+      "passed": true
+    },
+    {
+      "check": "tickServer asks canDisenchant before the private disenchant",
+      "passed": true
+    },
+    {
+      "check": "only the block entity calls its private disenchant",
+      "passed": true
+    },
+    {
+      "check": "tickServer is the single call site of the private disenchant",
+      "passed": true
+    },
+    {
+      "check": "the menu and block entity are the only enchanted-book writers",
+      "passed": true
+    },
+    {
+      "check": "canDisenchant callers",
+      "passed": true,
+      "callers": [
+        "core/world/block/entity/DisenchantingTableBlockEntity",
+        "core/world/block/entity/DisenchantingTableBlockEntity$2",
+        "core/world/inventory/DisenchantingMenu",
+        "core/world/inventory/DisenchantingTableMenu",
+        "core/world/inventory/DisenchantingTableMenu$1"
+      ]
+    },
+    {
+      "check": "companion Mixin config lists the handler",
+      "passed": true
+    },
+    {
+      "check": "handler names the exact relocated target and descriptor",
+      "passed": true
+    },
+    {
+      "check": "companion requires the exact Dis-Enchanting Table version",
+      "passed": true
+    }
+  ]
+}

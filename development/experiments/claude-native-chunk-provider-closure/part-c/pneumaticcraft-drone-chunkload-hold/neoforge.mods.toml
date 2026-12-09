@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxpncdronehold"
+version="0.1.0"
+displayName="ATM10 Expanded PneumaticCraft Drone Chunkload Hold"
+
+[[mixins]]
+config="atmxpncdronehold.mixins.json"
+
+[[dependencies.atmxpncdronehold]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpncdronehold]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxpncdronehold]]
+modId="pneumaticcraft"
+type="required"
+versionRange="[8.2.24]"
+ordering="AFTER"
+side="SERVER"

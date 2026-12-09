@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.212
+
+- Closes the remaining free native chunk-ticket providers: AE2 Spatial Anchor, Compact Machines chunkloader upgrade, Steve's Carts loader module, Ars Additions Arcane Permanence, NuclearCraft, four Goety block loaders, stationary Goety servants and PneumaticCraft drones and controllers. Saved tickets of validator-less controllers retire at startup.
+- Guards disenchanting against rank laundering and caps Wandering Trader enchanted loot to the native ceiling.
+- Adds mechanical endgame role data for Create factories.
+
 ## Integrated.211
 
 - Delivers one paid Plague Bringer charge through a fully drawn Twilight Forest Seeker Bow arrow and its accepted direct hit.

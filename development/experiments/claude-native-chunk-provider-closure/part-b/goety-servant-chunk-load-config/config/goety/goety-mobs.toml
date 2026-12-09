@@ -1,0 +1,5 @@
+# ATM10 Expanded (part B chunk-provider closure): stationary Goety servants no longer keep chunks loaded.
+# Only these two keys are set; NeoForge fills every other key of this COMMON config with its native default.
+[Servants]
+	stayingServantChunkLoad = false
+	guardingServantChunkLoad = false

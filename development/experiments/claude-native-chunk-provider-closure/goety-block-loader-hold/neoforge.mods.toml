@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxgoetyblockhold"
+version="0.1.0"
+displayName="ATM10 Expanded Goety Block Loader Hold"
+
+[[mixins]]
+config="atmxgoetyblockhold.mixins.json"
+
+[[dependencies.atmxgoetyblockhold]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxgoetyblockhold]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxgoetyblockhold]]
+modId="goety"
+type="required"
+versionRange="[3.2.3]"
+ordering="AFTER"
+side="SERVER"

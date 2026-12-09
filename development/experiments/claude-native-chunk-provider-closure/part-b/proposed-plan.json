@@ -1,0 +1,68 @@
+{
+  "name": "ATM10 Expanded native chunk-provider closure part B (Claude, proposed, not packaged)",
+  "parent": {
+    "version": "0.1.0-dev.integrated.210",
+    "client_sha256": "facea6c618c83d83d560f08e5caf62a169d0e3cf39207f189b263e217aedc269",
+    "server_sha256": "8badb8074983cfd863b00c640043c9de72328907c34f4bceb594f5a645a03b39"
+  },
+  "components": {
+    "nuclearcraft-multitool-preload-lease": {
+      "requires": {
+        "nuclearcraft": "1.3.14"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxncmultitoollease",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-b/atmx-nc-multitool-preload-lease-0.1.0.jar",
+          "sha256": "2d8328256ddd2999c6aa73cc4e70bdbcc6cc38d67eb3f871f61a638ef1eb4668",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-b/nuclearcraft-multitool-preload-lease"
+        }
+      ],
+      "overlays": []
+    },
+    "goety-block-chunk-load-hold": {
+      "requires": {
+        "goety": "3.2.3"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxgoetyblockhold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-b/atmx-goety-block-chunk-load-hold-0.1.0.jar",
+          "sha256": "d89274b5ed746287188e8fb586ca094491be1647b7f5a3a737d1d3bd0ec381eb",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-b/goety-block-chunk-load-hold"
+        }
+      ],
+      "overlays": []
+    },
+    "goety-servant-chunk-load-config": {
+      "requires": {
+        "goety": "3.2.3"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-b/goety-servant-chunk-load-config/config/goety/goety-mobs.toml",
+          "destination": "config/goety/goety-mobs.toml",
+          "side": "server",
+          "upstream_sha256": null,
+          "upstream_basis": "No goety-mobs.toml exists in ServerFiles-8.6.zip, All-the-Mods-10-8.6.zip, any Integrated.210 server/client package or its lock overlay maps (asserted by build.py); Goety 3.2.3 compiled defaults are the shipped values. Rebase to a full file once a permitted disposable boot generates it."
+        }
+      ]
+    },
+    "pneumaticcraft-offline-chunkload-config": {
+      "requires": {
+        "pneumaticcraft": "8.2.24"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-b/pneumaticcraft-offline-chunkload-config/config/pneumaticcraft-common.toml",
+          "destination": "config/pneumaticcraft-common.toml",
+          "upstream_sha256": "a619019a9583d3167483ce166a0ecaf879a1db47e343cb611c2d0ecab87de899"
+        }
+      ]
+    }
+  }
+}

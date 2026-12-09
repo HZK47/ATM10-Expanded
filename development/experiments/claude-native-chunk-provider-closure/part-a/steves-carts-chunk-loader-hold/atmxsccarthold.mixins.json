@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.atmx.sccarthold.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["CartTicketHold", "ChunkLoaderModuleHold", "TicketControllerHold"],
+  "injectors": {"defaultRequire": 1}
+}

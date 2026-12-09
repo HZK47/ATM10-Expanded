@@ -1,0 +1,43 @@
+{
+  "name": "ATM10 Expanded native chunk-provider closure, part C (proposed, not integrated)",
+  "parent": {
+    "version": "0.1.0-dev.integrated.210",
+    "client_sha256": "facea6c618c83d83d560f08e5caf62a169d0e3cf39207f189b263e217aedc269",
+    "server_sha256": "8badb8074983cfd863b00c640043c9de72328907c34f4bceb594f5a645a03b39"
+  },
+  "components": {
+    "nuclearcraft-bomb-ticket-retirement": {
+      "requires": {
+        "nuclearcraft": "1.3.14"
+      },
+      "depends_on": [
+        "nuclearcraft-multitool-preload-lease"
+      ],
+      "compiled": [
+        {
+          "mod_id": "atmxncbombretire",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-c/nuclearcraft-bomb-ticket-retirement/atmx-nuclearcraft-bomb-ticket-retirement-0.1.0.jar",
+          "sha256": "7332f1ecc7c697faa391b05c9bc300821e225fb92441595bafa407a6beda45d0",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-c/nuclearcraft-bomb-ticket-retirement"
+        }
+      ]
+    },
+    "pneumaticcraft-drone-chunkload-hold": {
+      "requires": {
+        "pneumaticcraft": "8.2.24"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxpncdronehold",
+          "version": "0.1.0",
+          "side": "server",
+          "path": "testing/claude-native-chunk-provider-closure-c/pneumaticcraft-drone-chunkload-hold/atmx-pneumaticcraft-drone-chunkload-hold-0.1.0.jar",
+          "sha256": "c06a614231e27c4b64d82a66fb0f29fd9ab04b1aec7a6dd4f052fbcc7818fc56",
+          "source": "development/experiments/claude-native-chunk-provider-closure/part-c/pneumaticcraft-drone-chunkload-hold"
+        }
+      ]
+    }
+  }
+}

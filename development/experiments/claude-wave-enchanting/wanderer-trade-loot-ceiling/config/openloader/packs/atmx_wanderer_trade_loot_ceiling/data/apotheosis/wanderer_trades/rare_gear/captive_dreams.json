@@ -1,0 +1,69 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "apothic_spawners"
+        }
+    ],
+    "type": "apotheosis:tiered_trade",
+    "trades": {
+        "summit": {
+            "type": "placebo:basic_trade",
+            "input_1": {
+                "count": 1,
+                "id": "minecraft:diamond_sword"
+            },
+            "input_2": {
+                "count": 45,
+                "id": "minecraft:emerald"
+            },
+            "output": {
+                "components": {
+                    "minecraft:custom_name": "{\"color\":\"#ADD8E6\",\"italic\":false,\"translate\":\"name.apotheosis.captive_dreams\"}",
+                    "minecraft:enchantments": {
+                        "levels": {
+                            "apothic_spawners:capturing": 3,
+                            "minecraft:looting": 3,
+                            "minecraft:mending": 1,
+                            "minecraft:sharpness": 5,
+                            "minecraft:unbreaking": 3
+                        }
+                    }
+                },
+                "count": 1,
+                "id": "minecraft:diamond_sword"
+            },
+            "rare": true,
+            "xp": 500
+        },
+        "pinnacle": {
+            "type": "placebo:basic_trade",
+            "input_1": {
+                "count": 1,
+                "id": "minecraft:diamond_sword"
+            },
+            "input_2": {
+                "count": 45,
+                "id": "minecraft:emerald"
+            },
+            "output": {
+                "components": {
+                    "minecraft:custom_name": "{\"color\":\"#ADD8E6\",\"italic\":false,\"translate\":\"name.apotheosis.captive_dreams\"}",
+                    "minecraft:enchantments": {
+                        "levels": {
+                            "apothic_spawners:capturing": 3,
+                            "minecraft:looting": 3,
+                            "minecraft:mending": 1,
+                            "minecraft:sharpness": 5,
+                            "minecraft:unbreaking": 3
+                        }
+                    }
+                },
+                "count": 1,
+                "id": "minecraft:diamond_sword"
+            },
+            "rare": true,
+            "xp": 500
+        }
+    }
+}

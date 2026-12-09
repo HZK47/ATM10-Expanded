@@ -1,0 +1,400 @@
+{
+  "apotheosis_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+  "files": {
+    "data/apotheosis/wanderer_trades/rare_gear/arachnids_fear.json": "8a1e32a27796c4469071f43e8d0a2956bcf8b13b00c4f60abc95c3f329f50e43",
+    "data/apotheosis/wanderer_trades/rare_gear/bonesplitter.json": "3fb1dca0bcd84b50272f10dd93079a796e767218d616e5464f61a45f3b1b62f7",
+    "data/apotheosis/wanderer_trades/rare_gear/captive_dreams.json": "9f6a158b7c19a30a15bac92c2de665f7466973fff6b687f275ae90effb1b41d8",
+    "data/apotheosis/wanderer_trades/rare_gear/eternal_vigilance.json": "1b5fa7ce28e1bb8b509207728e10d7516db058c94034778b9cf0338384e3f108",
+    "data/apotheosis/wanderer_trades/rare_gear/greatplate_of_eternity.json": "b7ad55666ac288119720fab06300a29e74cd4b9d692835f8e8dd2ed610887365",
+    "data/apotheosis/wanderer_trades/rare_gear/rune_forged_greaves.json": "6b24e9cc2b497e94daa75f1074070be34f929afc85aef57a89b244ec3f8b5a15",
+    "data/apotheosis/wanderer_trades/rare_gear/stonebreaker.json": "bbc87ed23cca96559eb44e9b83f82edaa02f804161104a7684639f32828a236b",
+    "data/apotheosis/wanderer_trades/rare_gear/thunder_forged_legguards.json": "bed76062de2c23d0bee4a1692ef3cdce794346a0da415ddc4da8ce119a0797dc",
+    "data/apotheosis/wanderer_trades/rare_gear/timeworn_visage.json": "46bdc6a6400753a66a5f9b8a59eacc6ab699b9dd64638cba463b58b48e7912e8",
+    "data/apotheosis/wanderer_trades/rare_gear/treecapitator.json": "62425397a1ea092e98e3c6fa387b9c65f45e4a1e8876084d8ac1a20e6ebeda8f",
+    "pack.mcmeta": "38bea3670cdcb828f09204ce631f94c3c590106a7dae8b010f40b5a6b77c8bca"
+  },
+  "changed_trades": 10,
+  "changed_ranks": 60,
+  "changes": {
+    "data/apotheosis/wanderer_trades/rare_gear/arachnids_fear.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:bane_of_arthropods",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:fire_aspect",
+        "original_rank": 5,
+        "admitted_rank": 2
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:bane_of_arthropods",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:fire_aspect",
+        "original_rank": 5,
+        "admitted_rank": 2
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/bonesplitter.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:sharpness",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:sharpness",
+        "original_rank": 10,
+        "admitted_rank": 5
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/captive_dreams.json": [
+      {
+        "tier": "summit",
+        "enchantment": "apothic_spawners:capturing",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:looting",
+        "original_rank": 4,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "apothic_spawners:capturing",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:looting",
+        "original_rank": 4,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/eternal_vigilance.json": [
+      {
+        "tier": "summit",
+        "enchantment": "apothic_enchanting:life_mending",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "apothic_enchanting:scavenger",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:sharpness",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "apothic_enchanting:life_mending",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "apothic_enchanting:scavenger",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:looting",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:sharpness",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/greatplate_of_eternity.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:projectile_protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:projectile_protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/rune_forged_greaves.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:feather_falling",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:feather_falling",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/stonebreaker.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:fortune",
+        "original_rank": 4,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:fortune",
+        "original_rank": 4,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/thunder_forged_legguards.json": [
+      {
+        "tier": "summit",
+        "enchantment": "apothic_enchanting:rebounding",
+        "original_rank": 10,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "apothic_enchanting:rebounding",
+        "original_rank": 10,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/timeworn_visage.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:respiration",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:protection",
+        "original_rank": 5,
+        "admitted_rank": 4
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:respiration",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ],
+    "data/apotheosis/wanderer_trades/rare_gear/treecapitator.json": [
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:efficiency",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "summit",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:efficiency",
+        "original_rank": 10,
+        "admitted_rank": 5
+      },
+      {
+        "tier": "pinnacle",
+        "enchantment": "minecraft:unbreaking",
+        "original_rank": 5,
+        "admitted_rank": 3
+      }
+    ]
+  }
+}

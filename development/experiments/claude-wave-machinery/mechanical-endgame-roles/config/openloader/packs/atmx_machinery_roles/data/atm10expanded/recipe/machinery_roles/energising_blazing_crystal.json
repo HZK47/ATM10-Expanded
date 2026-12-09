@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_new_age"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "create_new_age:energising",
+  "energy_needed": 120000,
+  "ingredients": [
+    {
+      "tag": "c:rods/blaze"
+    }
+  ],
+  "results": [
+    {
+      "id": "powah:crystal_blazing"
+    }
+  ]
+}

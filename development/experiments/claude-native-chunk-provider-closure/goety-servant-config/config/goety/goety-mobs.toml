@@ -1,0 +1,13 @@
+# ATM10 Expanded (native chunk-provider closure): Goety servants keep chunks loaded only while following their owner.
+# Partial COMMON config. NeoForge fills every key not listed here with Goety 3.2.3's compiled default.
+[Servants]
+	stayingServantChunkLoad = false
+	guardingServantChunkLoad = false
+	followingServantChunkLoad = true
+
+	[Servants."Natural Servants"]
+		blackBeastChunkLoad = false
+
+	[Servants."Illager Servants"]
+		illagerServantChunkLoadMark = false
+		illagerServantChunkLoadRaid = false

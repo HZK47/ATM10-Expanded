@@ -1,0 +1,44 @@
+{
+  "name": "ATM10 Expanded Integrated.211 enchanting sources (proposed by lane enchanting)",
+  "note": "Rebased onto the preview.20 parent. atmxexceptional is supplied by exceptional-industrial-enchanting through depends_on, so it is not repeated in requires.",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "disenchanting-rank-guard": {
+      "depends_on": [
+        "exceptional-industrial-enchanting"
+      ],
+      "requires": {
+        "disenchanting_table": "5.0.2",
+        "atm10anvils": "0.1.0"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxdisenchantguard",
+          "version": "0.1.0",
+          "path": "testing/claude-wave-enchanting/disenchanting-rank-guard-build/atmx-disenchanting-rank-guard-0.1.0.jar",
+          "sha256": "46f4224e3c7a0a0a384dea4306dbb8b25201624210bd348abb57cc8ea0e5ed0b",
+          "side": "both",
+          "source": "development/experiments/claude-wave-enchanting/disenchanting-rank-guard"
+        }
+      ]
+    },
+    "wanderer-trade-loot-ceiling": {
+      "depends_on": [],
+      "requires": {
+        "apotheosis": "8.9.0",
+        "apothic_enchanting": "1.6.4",
+        "openloader": "21.1.5"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-wave-enchanting/wanderer-trade-loot-ceiling/config",
+          "destination": "config"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "ATM10 Expanded Integrated.211 mechanical endgame roles (proposed by lane machinery)",
+  "note": "Rail fluid dock custody is intentionally excluded. Fits every Integrated.210 variant.",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "mechanical-endgame-roles": {
+      "depends_on": [
+        "create-new-age",
+        "factory-must-grow"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "openloader": "21.1.5",
+        "powah": "6.2.10",
+        "allthemodium": "3.2.1",
+        "oritech": "1.2.13",
+        "pneumaticcraft": "8.2.24"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_machinery_roles/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_spirited_crystal.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_spirited_crystal.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_blazing_crystal.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/energising_blazing_crystal.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_allthemodium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_allthemodium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_vibranium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_vibranium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_unobtainium.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/atm10expanded/recipe/machinery_roles/crushing_raw_unobtainium.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/c/tags/item/plates/plastic.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/c/tags/item/plates/plastic.json"
+        },
+        {
+          "source": "development/experiments/claude-wave-machinery/mechanical-endgame-roles/config/openloader/packs/atmx_machinery_roles/data/pneumaticcraft/tags/item/plastic_sheets.json",
+          "destination": "config/openloader/packs/atmx_machinery_roles/data/pneumaticcraft/tags/item/plastic_sheets.json"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxsccartchunkhold"
+version="0.1.0"
+displayName="ATM10 Expanded Steve's Carts Chunk Loader Hold"
+
+[[mixins]]
+config="atmxsccartchunkhold.mixins.json"
+
+[[dependencies.atmxsccartchunkhold]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxsccartchunkhold]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atmxsccartchunkhold]]
+modId="stevescarts"
+type="required"
+versionRange="[1.2.18]"
+ordering="AFTER"
+side="SERVER"

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.atmx.pncchunkhold.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["DroneEntityMixin", "DynamicChunkLoaderMixin", "ForcedChunksMixin", "ProgrammableControllerMixin"],
+  "injectors": {"defaultRequire": 1}
+}

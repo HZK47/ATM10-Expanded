@@ -1,0 +1,45 @@
+{
+  "name": "PROPOSED (claude-wave-enchanting): Dis-Enchanting rank guard and rare Wandering Trader loot ceiling",
+  "note": "Proposal for the lead. Lane agents do not edit development/packaging. Copy the two component entries into the next integrated plan and keep the Integrated.205 parent pins.",
+  "parent": {
+    "version": "0.1.0-dev.integrated.205",
+    "server_sha256": "ba953289d315d19d580bf2c5c9397b482a3c28959f65cdd8b42208312dadd4f4",
+    "client_sha256": "e4a7e19b1822c54b9524439bb92ec5a14a530c43e313f8428c9f2058e3e2cce5"
+  },
+  "components": {
+    "disenchanting-rank-guard": {
+      "depends_on": [
+        "exceptional-industrial-enchanting"
+      ],
+      "requires": {
+        "disenchanting_table": "5.0.2",
+        "atmxexceptional": "0.2.1",
+        "atm10anvils": "0.1.0"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxdisenchantguard",
+          "version": "0.1.0",
+          "path": "testing/claude-wave-enchanting/disenchanting-rank-guard-build/atmx-disenchanting-rank-guard-0.1.0.jar",
+          "sha256": "46f4224e3c7a0a0a384dea4306dbb8b25201624210bd348abb57cc8ea0e5ed0b",
+          "side": "both",
+          "source": "development/experiments/claude-wave-enchanting/disenchanting-rank-guard"
+        }
+      ]
+    },
+    "wanderer-trade-loot-ceiling": {
+      "depends_on": [],
+      "requires": {
+        "apotheosis": "8.9.0",
+        "apothic_enchanting": "1.6.4",
+        "openloader": "21.1.5"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-wave-enchanting/wanderer-trade-loot-ceiling/config",
+          "destination": "config"
+        }
+      ]
+    }
+  }
+}

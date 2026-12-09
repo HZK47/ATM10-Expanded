@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tfmg:plastic_sheet",
+      "required": false
+    }
+  ]
+}
