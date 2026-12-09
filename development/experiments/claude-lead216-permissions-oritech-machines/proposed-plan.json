@@ -1,0 +1,28 @@
+{
+  "name": "ATM10 Expanded Oritech Machine Claim Boundary",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "oritech-machine-claims": {
+      "requires": {
+        "oritech": "1.2.13",
+        "ftbchunks": "2101.1.24",
+        "ftbteams": "2101.1.12",
+        "ftblibrary": "2101.1.39"
+      },
+      "compiled": [
+        {
+          "mod_id": "atmxoritechmachineclaims",
+          "version": "0.1.0",
+          "path": "testing/claude-lead216-permissions/oritech-machine-claims/atmx-oritech-machine-claims-0.1.0.jar",
+          "side": "server",
+          "sha256": "a9c4f98d46d720c462689c0ac75c3cd04419ef0b9a45411f61aab7db203e17f9",
+          "source": "development/experiments/claude-lead216-permissions-oritech-machines"
+        }
+      ]
+    }
+  }
+}

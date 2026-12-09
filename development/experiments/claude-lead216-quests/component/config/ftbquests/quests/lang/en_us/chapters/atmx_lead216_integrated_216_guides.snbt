@@ -1,0 +1,52 @@
+{
+  chapter.04032BEE382732BE.title: "Integrated.216 Guides"
+  chapter.04032BEE382732BE.chapter_subtitle: ["Optional guides to Oritech frame machines and Laser Arm claims, the fission bomb section hold, the armor ward Field Manual entry and the CraftOS Create stress monitor."]
+  quest.33E0DBAFBA8C4910.title: "Frame Machines Respect Claims"
+  quest.33E0DBAFBA8C4910.quest_subtitle: "Destroyer, Placer and Fertilizer"
+  quest.33E0DBAFBA8C4910.quest_desc: [
+    "The Oritech Destroyer, Placer and Fertilizer work every cell inside a machine frame. A frame built in the wilderness can enclose someone else's claim, so these machines now skip a cell when its chunk is claimed, it is not the machine's own claimed chunk, the owning teams differ and the target team's block-edit mode is not public."
+    "A machine in the wilderness counts as no team, and allies are not exempt. A team that wants other teams' machines to work in its land sets block edits to public. A skipped cell reports no work, so the head moves on as over an empty cell. The check is active only while FTB Chunks piston protection is on."
+  ]
+  task.6A0C6C8844C5CF2B.title: "Have a Destroyer Block"
+  task.015C437123EF7044.title: "Have a Placer Block"
+  task.469248536BB5D472.title: "Have a Fertilizer Block"
+  quest.1C4F7B194741DC26.title: "Hunter Mode Stops at Claims"
+  quest.1C4F7B194741DC26.quest_subtitle: "Laser Arm with hunter addons"
+  quest.1C4F7B194741DC26.quest_desc: [
+    "With hunter addons, an Enderic Laser damages living entities far outside its own chunk. It now refuses a target standing in another team's claim under the same rule as the frame machines. The laser drops that target and loads the next one without spending energy."
+    "The creeper behavior follows the same rule, so creepers in foreign claims are not powered. The rule reads loaded claim data only. Tick the checkmark once you have read this."
+  ]
+  task.28CE42D5BEED4710.title: "Have a Hunter Addon"
+  task.48BB7AC9CBEAC83F.title: "Understood"
+  quest.1DA7FBB0804044EC.title: "The Laser Arm Claim Rule"
+  quest.1DA7FBB0804044EC.quest_subtitle: "Block targets"
+  quest.1DA7FBB0804044EC.quest_desc: [
+    "An Enderic Laser no longer takes a block target inside another team's claim. The ray cast, the area queue and the Target Designator all pass one check, so a protected block is skipped like an out-of-range one and the Designator reports an invalid target."
+    "A target saved before the land was claimed is dropped without spending energy. The rule is the same as for vanilla pistons under FTB Chunks. Tick the checkmark once you have read this."
+  ]
+  task.11E78162CC8316E6.title: "Have an Enderic Laser"
+  task.408FEC46AF277DAC.title: "Understood"
+  quest.5376748F206D112C.title: "Fission Bombs Keep Sector Records Honest"
+  quest.5376748F206D112C.quest_subtitle: "Section hold"
+  quest.5376748F206D112C.quest_desc: [
+    "A primed NuclearCraft fission bomb used to replace a whole loaded chunk section at once outside protected chunks, with no block-change hook firing. A surveyed Stellar sector inside the crater could then stay marked valid while its structure was gone."
+    "The server now clears the cells of the discarded section through the normal block setter just before the swap, so the sector records are invalidated. The crater itself is unchanged. Tick the checkmark once you have read this."
+  ]
+  task.770B985CD6642052.title: "Understood"
+  quest.645E507F78853862.title: "Read About Armor Wards and Maces"
+  quest.645E507F78853862.quest_subtitle: "Field Manual, Operations"
+  quest.645E507F78853862.quest_desc: [
+    "The Field Manual entry Armor Wards and Mace Sockets, in Operations, lays out one ward per armor piece: Radiation Attenuation and Corrosion Ward on the helmet, Arcane Ward on the chestplate, Impact Ward on Elytra, Shock Ward on leggings and Frost Ward on boots. Elytra and chestplate share the chest slot."
+    "It also covers the shared 85% protection cap and says that the Allthemodium, Vibranium and Unobtainium maces reach 4, 6 and 8 sockets while the vanilla mace stays at 2. Tick the checkmark once you have read the entry."
+  ]
+  task.73A6D4BE276288EF.title: "Read the Field Manual entry"
+  quest.483FD3F29748EF19.title: "Watch Stress from CraftOS"
+  quest.483FD3F29748EF19.quest_subtitle: "atmx_create_stress"
+  quest.483FD3F29748EF19.quest_desc: [
+    "Attach exactly one Stressometer, and at most one Speedometer, to a computer. Run atmx_create_stress with a side or none and an optional warn level from 50 to 100 (default 90). Once per second it reads stress, capacity and speed, prints changes and drives an optional redstone alarm."
+    "The alarm turns on at the warn level and off 5 points below. An unreadable or detached gauge turns it on, and Ctrl+T drops it. The program only reads. Tick the checkmark once the monitor is running."
+  ]
+  task.25982494991299FE.title: "Have a Stressometer"
+  task.15022F00485CEF89.title: "Have a Computer"
+  task.78167612C1F2E321.title: "Monitor running"
+}

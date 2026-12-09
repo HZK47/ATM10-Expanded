@@ -1,0 +1,22 @@
+{
+  "name": "Kanthal by Arc and Frost",
+  "icon": "modern_industrialization:kanthal_ingot",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Two ways to Kanthal",
+      "text": "Kanthal coils let the Electric Blast Furnace reach 128 EU/t. Modern Industrialization mixes Kanthal dust, melts it at 32 EU/t and cools it in a Vacuum Freezer or Heat Exchanger. A slower second route uses an Immersive Engineering Arc Furnace and a PneumaticCraft Heat Frame."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arc Furnace alloy",
+      "text": "Load Stainless Steel Dust with one Chromium Dust and one Aluminum Dust as additives. Each batch makes two Kanthal Hot Ingots and Slag in 400 ticks for 409,600 RF. The mixer turns the same three dusts into three, so it stays the bulk choice."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Heat Frame quench",
+      "text": "Store hot ingots in a chest with a Heat Frame on it and keep the frame below 0 °C (273 K) with ice, a Heat Sink or a Vortex Tube. Each hot ingot becomes one Kanthal Ingot, with no bonus. Hot ingots from either furnace work."
+    }
+  ]
+}

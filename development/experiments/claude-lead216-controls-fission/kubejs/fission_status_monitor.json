@@ -1,0 +1,22 @@
+{
+  "name": "Watch a Fission Reactor from CraftOS",
+  "icon": "mekanismgenerators:fission_reactor_logic_adapter",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Attach the Reactor",
+      "text": "Place a Computer next to a Fission Reactor Logic Adapter, or use a Wired Modem. A reactor Port also works. Attach exactly one. Mekanism supplies the peripheral, so no claim or grant is needed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Run the Monitor",
+      "text": "$(thing)atmx_fission_status back 1000$() prints status, temperature, damage, coolant, waste and fuel when they change. The back side goes high above 1000 K (400 to 1200), at any damage, below 25% coolant, above 80% waste or when the reactor is force disabled. Use $(thing)none$() to read without an alarm."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Warning Only",
+      "text": "The program only reads. It never scrams, starts or changes the burn rate. If the reactor cannot be read, the alarm turns on. Meltdowns are disabled on this server, so an over-limit reactor shuts itself down, but the alarm is an operator warning, not protection. Keep your own scram wiring."
+    }
+  ]
+}

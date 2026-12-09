@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.oritechmachineclaims.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "AcceleratorClaimMixin",
+    "BlackHoleClaimMixin",
+    "PumpClaimMixin",
+    "TreefellerClaimMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "works_fission_control_room",
+  "title": "Fission Control Room",
+  "category": "reactors",
+  "progression": "late",
+  "approach": "south",
+  "detail": "Windowed control room shell with a spruce console desk, fitting points for computers and a monitor wall.",
+  "setup": "Build it within sight of the reactor hall. Place two Advanced Computers, a Speaker and a Wired Modem on the console pads, and raise a 4 by 2 Advanced Monitor in the keep volume. Link the modem to the reactor ports yourself. The shell is not containment.",
+  "joins": [],
+  "stations": [
+    {
+      "name": "Reactor computer",
+      "item": "computercraft:computer_advanced",
+      "position": [
+        2,
+        2,
+        2
+      ],
+      "pad": "minecraft:spruce_planks"
+    },
+    {
+      "name": "Alarm speaker",
+      "item": "computercraft:speaker",
+      "position": [
+        3,
+        2,
+        2
+      ],
+      "pad": "minecraft:spruce_planks",
+      "adjacent": "Reactor computer"
+    },
+    {
+      "name": "Backup computer",
+      "item": "computercraft:computer_advanced",
+      "position": [
+        9,
+        2,
+        2
+      ],
+      "pad": "minecraft:spruce_planks"
+    },
+    {
+      "name": "Network modem",
+      "item": "computercraft:wired_modem_full",
+      "position": [
+        8,
+        2,
+        2
+      ],
+      "pad": "minecraft:spruce_planks",
+      "adjacent": "Backup computer"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Operator floor",
+      "min": [
+        1,
+        1,
+        4
+      ],
+      "max": [
+        10,
+        3,
+        7
+      ],
+      "floor": "minecraft:polished_deepslate"
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        5,
+        1,
+        9
+      ],
+      "max": [
+        7,
+        3,
+        9
+      ]
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Monitor wall",
+      "min": [
+        4,
+        2,
+        2
+      ],
+      "max": [
+        7,
+        3,
+        2
+      ]
+    }
+  ],
+  "palette": {
+    "B": "minecraft:blue_concrete",
+    "D": "minecraft:deepslate_tiles",
+    "P": "minecraft:spruce_planks",
+    "S": "minecraft:stone_bricks",
+    "T": "minecraft:tinted_glass",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "d": "minecraft:polished_deepslate",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dddddddddddd",
+        "dBBBBBBBBBBd",
+        "dddddddddddd"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S.PPPPPPPP.S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "DSTTTTTTTTSD",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "DSTTTTTTTTSD",
+        "S..........S",
+        "S..........S",
+        "S..h....h..S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSD...DSSD"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "DSSSDSSSDSSD",
+        "S..........S",
+        "S..........S",
+        "S..c....c..S",
+        "D..........D",
+        "S..........S",
+        "S..........S",
+        "S..........S",
+        "D..........D",
+        "DSSSDSSSDSSD"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD",
+        "DDDDDDDDDDDD"
+      ]
+    }
+  ]
+}

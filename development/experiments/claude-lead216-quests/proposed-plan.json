@@ -1,0 +1,33 @@
+{
+  "name": "ATM10 Expanded Lead 216 Quests",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "lead216-quests-216": {
+      "requires": {
+        "ftbquests": "2101.1.38"
+      },
+      "depends_on": [
+        "computercraft-create-stress-monitor",
+        "field-manual-armor-wards-and-mace-sockets",
+        "lead211-quests-215",
+        "nuclearcraft-fission-void-observer",
+        "oritech-frame-claims",
+        "oritech-laser-claims"
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-quests/component/config/ftbquests/quests/chapters/atmx_lead216_integrated_216_guides.snbt",
+          "destination": "config/ftbquests/quests/chapters/atmx_lead216_integrated_216_guides.snbt"
+        },
+        {
+          "source": "development/experiments/claude-lead216-quests/component/config/ftbquests/quests/lang/en_us/chapters/atmx_lead216_integrated_216_guides.snbt",
+          "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_lead216_integrated_216_guides.snbt"
+        }
+      ]
+    }
+  }
+}

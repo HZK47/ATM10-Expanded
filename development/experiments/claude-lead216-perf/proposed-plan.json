@@ -1,0 +1,26 @@
+{
+  "name": "ATM10 Expanded Client Render Fast Paths (Amendments lanterns and hooks, Supplementaries buntings)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "client-render-fast-paths": {
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-perf/config/amendments-client.toml",
+          "destination": "config/amendments-client.toml",
+          "sha256": "3a28ba8670d4cb785a64534c0c43f3d9216a54fa0dad6c621e31c4dbc09cdeba",
+          "upstream_sha256": "46708e35c59c5883215daaa48226990c1b08fac468732cc4a453fb332ba831a4"
+        },
+        {
+          "source": "development/experiments/claude-lead216-perf/config/supplementaries-client.toml",
+          "destination": "config/supplementaries-client.toml",
+          "sha256": "c6440a9f07a04c5a4a5c787a405c1fee3799c4e3d11cecf084ca47774b857640",
+          "upstream_sha256": "6e80b6be5f121f6aefb4438502d5e9ab006d6b10503292757ddf0f1a7dbdc1d6"
+        }
+      ]
+    }
+  }
+}

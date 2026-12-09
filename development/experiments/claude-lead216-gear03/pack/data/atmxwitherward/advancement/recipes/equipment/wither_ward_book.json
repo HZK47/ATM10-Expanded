@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_skull": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wither_skeleton_skull"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "atmxwitherward:wither_ward_book"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_skull",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "atmxwitherward:wither_ward_book"
+    ]
+  }
+}

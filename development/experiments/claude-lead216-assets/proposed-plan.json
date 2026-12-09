@@ -1,0 +1,93 @@
+{
+  "name": "ATM10 Expanded Works Sectors (proposed by claude-lead216-assets)",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-assets-works-sectors": {
+      "depends_on": [
+        "field-manual"
+      ],
+      "requires": {
+        "create": "6.0.10",
+        "structurize": "1.0.839-1.21.1",
+        "minecolonies": "1.1.1420-1.21.1-snapshot",
+        "patchouli": "1.21.1-93-NEOFORGE"
+      },
+      "overlays": [
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/decorations/civic/works_quest_hub_kiosk.blueprint",
+          "destination": "blueprints/atmx_works_sectors/decorations/civic/works_quest_hub_kiosk.blueprint",
+          "sha256": "bc843430f5f2b9a2c37b1a61becd7d787f199042b6e105ec08a6c665fe2ef3bf"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/decorations/logistics/works_vault_depot.blueprint",
+          "destination": "blueprints/atmx_works_sectors/decorations/logistics/works_vault_depot.blueprint",
+          "sha256": "4363524b924fb9e5d196a9077cebd9cebe958dd117b09205f98a917e16cf866a"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/decorations/processing/works_ore_processing_bay.blueprint",
+          "destination": "blueprints/atmx_works_sectors/decorations/processing/works_ore_processing_bay.blueprint",
+          "sha256": "605f15ce8f0557c0b93bfdfb749aeb736b927e99bcffc1de3d6d0fb79fe515a9"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/decorations/rail/works_train_platform.blueprint",
+          "destination": "blueprints/atmx_works_sectors/decorations/rail/works_train_platform.blueprint",
+          "sha256": "0fed702f35bf975cb1f5c79f50b4ba878951c8940dc3dddc1bbaa0fba0d46959"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/decorations/reactors/works_fission_control_room.blueprint",
+          "destination": "blueprints/atmx_works_sectors/decorations/reactors/works_fission_control_room.blueprint",
+          "sha256": "41cea9140faab33c8cba6ed6882cc1bce697de19618ef23bfb0ed6b0290bd315"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/icon.png",
+          "destination": "blueprints/atmx_works_sectors/icon.png",
+          "sha256": "f448a5feb5377bc600f43b1bd0a95d3ddb127abd471c316b36e2ea04451c8c5a"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/blueprints/atmx_works_sectors/pack.json",
+          "destination": "blueprints/atmx_works_sectors/pack.json",
+          "sha256": "d982b2e58c2503bcb74495c8a4c2fd913bb9d04aa2ae0bf99559a0bef9ec9fcf"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/config/atm10expanded/works_sectors.json",
+          "destination": "config/atm10expanded/works_sectors.json",
+          "sha256": "f4c3a225d3b8bfa52df4144103fba0a14b162991fc2b0bc0d079d0f6b29ff19b"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/works_sectors.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/works_sectors.json",
+          "sha256": "79753df17edccac5e5768ee899b20cd2a63d30545cff1278af5b4e78fc822b4c"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/schematics/atmx_works_fission_control_room.nbt",
+          "destination": "schematics/atmx_works_fission_control_room.nbt",
+          "sha256": "61382e9a6e9f7a3fc0061e40e6620d79fd84c565687f43f59e10917a922623e3"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/schematics/atmx_works_ore_processing_bay.nbt",
+          "destination": "schematics/atmx_works_ore_processing_bay.nbt",
+          "sha256": "51a81ec5d83468ebb4e64febdf764ef9c08d23a4ff66fb18b6732ef22ee7ef65"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/schematics/atmx_works_quest_hub_kiosk.nbt",
+          "destination": "schematics/atmx_works_quest_hub_kiosk.nbt",
+          "sha256": "f6cd14a7257b4af25e31b9d6eec9eea402e104dac3363b15d119f18a0902abb7"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/schematics/atmx_works_train_platform.nbt",
+          "destination": "schematics/atmx_works_train_platform.nbt",
+          "sha256": "10291cfec167cd1bce9bc5931a9da7b1e8fbd8f8e4f05617f955a4910cdc0403"
+        },
+        {
+          "source": "testing/claude-lead216-assets/build/schematics/atmx_works_vault_depot.nbt",
+          "destination": "schematics/atmx_works_vault_depot.nbt",
+          "sha256": "24c3af89887ac06fdbfdce8cd12bd173af78bd8717153347f2e942b5fb5f7d7b"
+        }
+      ]
+    }
+  }
+}

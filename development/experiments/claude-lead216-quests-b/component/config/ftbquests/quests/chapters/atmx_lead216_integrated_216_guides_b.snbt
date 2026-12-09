@@ -1,0 +1,59 @@
+{
+  filename: "atmx_lead216_integrated_216_guides_b"
+  group: "7151F58F79E0DD2D"
+  id: "02D65C0EA42D09E9"
+  icon: { id: "simplyswords:diamond_cutlass" }
+  order_index: 206
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "1CC73752B9FEBEBB", linked_quest: "2748ACEAB96A5F60", x: 0.0d, y: 0.0d }
+  ]
+  quests: [
+    {
+      id: "06DB3CF38178FC9E"
+      icon: { id: "minecraft:diamond" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["2748ACEAB96A5F60"]
+      tasks: [
+        { id: "3AF086B206E2A654", type: "checkmark" }
+      ]
+    }
+    {
+      id: "69DC401508AB51D9"
+      icon: { id: "simplyswords:iron_cutlass" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "6CFD1CD9E8A75897", type: "item", item: { id: "simplyswords:iron_cutlass" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "78911EB85B3D3B50", type: "item", item: { id: "immersiveengineering:component_steel" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "4FF9D5DEF8E95A0F", type: "item", item: { id: "minecraft:diamond_block" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "69DE488D5D17BA04"
+      icon: { id: "simplyswords:diamond_cutlass" }
+      x: 6.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["69DC401508AB51D9"]
+      tasks: [
+        { id: "31887BB254AB7758", type: "item", item: { id: "simplyswords:diamond_cutlass" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "5256FE0CFBB78A94"
+      icon: { id: "minecraft:lantern" }
+      x: 3.0d
+      y: 6.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "61B6A75FF496B1CD", type: "checkmark" }
+      ]
+    }
+  ]
+}

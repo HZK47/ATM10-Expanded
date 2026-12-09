@@ -1,0 +1,87 @@
+{
+  filename: "atmx_lead216_integrated_216_guides"
+  group: "7151F58F79E0DD2D"
+  id: "04032BEE382732BE"
+  icon: { id: "oritech:laser_arm_block" }
+  order_index: 205
+  progression_mode: "flexible"
+  quest_links: [
+    { id: "30AB647C48E39BB1", linked_quest: "01C0DC225CB25A0C", x: 0.0d, y: 0.0d }
+    { id: "31AB0143A809F119", linked_quest: "35BC118040E7428F", x: 0.0d, y: 3.0d }
+    { id: "035FCBC7170DBE5D", linked_quest: "48BE7DAC5082044D", x: 0.0d, y: 12.0d }
+  ]
+  quests: [
+    {
+      id: "33E0DBAFBA8C4910"
+      icon: { id: "oritech:destroyer_block" }
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["01C0DC225CB25A0C"]
+      tasks: [
+        { id: "6A0C6C8844C5CF2B", type: "item", item: { id: "oritech:destroyer_block" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "015C437123EF7044", type: "item", item: { id: "oritech:placer_block" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "469248536BB5D472", type: "item", item: { id: "oritech:fertilizer_block" }, count: 1L, consume_items: false, only_from_crafting: false }
+      ]
+    }
+    {
+      id: "1C4F7B194741DC26"
+      icon: { id: "oritech:machine_hunter_addon" }
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      dependencies: ["33E0DBAFBA8C4910"]
+      tasks: [
+        { id: "28CE42D5BEED4710", type: "item", item: { id: "oritech:machine_hunter_addon" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "48BB7AC9CBEAC83F", type: "checkmark" }
+      ]
+    }
+    {
+      id: "1DA7FBB0804044EC"
+      icon: { id: "oritech:laser_arm_block" }
+      x: 3.0d
+      y: 3.0d
+      optional: true
+      dependencies: ["35BC118040E7428F"]
+      tasks: [
+        { id: "11E78162CC8316E6", type: "item", item: { id: "oritech:laser_arm_block" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "408FEC46AF277DAC", type: "checkmark" }
+      ]
+    }
+    {
+      id: "5376748F206D112C"
+      icon: { id: "nuclearcraft:pu_239_bomb" }
+      x: 3.0d
+      y: 6.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "770B985CD6642052", type: "checkmark" }
+      ]
+    }
+    {
+      id: "645E507F78853862"
+      icon: { id: "minecraft:netherite_helmet" }
+      x: 3.0d
+      y: 9.0d
+      optional: true
+      dependencies: []
+      tasks: [
+        { id: "73A6D4BE276288EF", type: "checkmark" }
+      ]
+    }
+    {
+      id: "483FD3F29748EF19"
+      icon: { id: "create:stressometer" }
+      x: 3.0d
+      y: 12.0d
+      optional: true
+      dependencies: ["48BE7DAC5082044D"]
+      tasks: [
+        { id: "25982494991299FE", type: "item", item: { id: "create:stressometer" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "15022F00485CEF89", type: "item", item: { id: "computercraft:computer_normal" }, count: 1L, consume_items: false, only_from_crafting: false }
+        { id: "78167612C1F2E321", type: "checkmark" }
+      ]
+    }
+  ]
+}

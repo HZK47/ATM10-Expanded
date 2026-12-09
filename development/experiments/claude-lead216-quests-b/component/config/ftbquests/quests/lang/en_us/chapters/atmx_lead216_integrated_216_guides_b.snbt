@@ -1,0 +1,33 @@
+{
+  chapter.02D65C0EA42D09E9.title: "Integrated.216 Guides II"
+  chapter.02D65C0EA42D09E9.chapter_subtitle: ["Optional guides to the Iron Furnaces gem fuel hold, the Simply Swords Iron-to-Diamond refits and the client render fast paths."]
+  quest.06DB3CF38178FC9E.title: "Gems Are Not Generator Fuel"
+  quest.06DB3CF38178FC9E.quest_subtitle: "Iron Furnaces hold"
+  quest.06DB3CF38178FC9E.quest_desc: [
+    "Diamond, Emerald, Netherite Ingot and Nether Star no longer burn in an Iron Furnaces Blasting Generator. Farmed Mystical Agriculture essence turns into these items with no recurring input, so they could otherwise grow free fuel at 125,000 to 1,000,000 FE each."
+    "Crafting, trade, other uses and the other generator fuels are unchanged. Fuel already inside a generator keeps its saved burn. Tick the checkmark once you have read this."
+  ]
+  task.3AF086B206E2A654.title: "Understood"
+  quest.69DC401508AB51D9.title: "Refit an Iron Simply Swords Weapon"
+  quest.69DC401508AB51D9.quest_subtitle: "Smithing Table upgrade"
+  quest.69DC401508AB51D9.quest_desc: [
+    "At a vanilla Smithing Table, put an Immersive Engineering Steel Mechanical Component in the template slot, an Iron Simply Swords weapon in the base slot and a Block of Diamond in the addition slot. All three are consumed and you receive the matching Diamond weapon. This covers 13 weapon types, such as the Cutlass and Rapier. The Sai and the Backported Spears have their own refits."
+    "The refit costs 6 or 7 diamonds more than a fresh craft. You pay that premium to keep the donor weapon's enchantments, wear, name and repair cost. Fresh recipes and the Netherite upgrades are unchanged. The Field Manual entry in Operations covers it too."
+  ]
+  task.6CFD1CD9E8A75897.title: "Have an Iron Cutlass"
+  task.78911EB85B3D3B50.title: "Have a Steel Mechanical Component"
+  task.4FF9D5DEF8E95A0F.title: "Have a Block of Diamond"
+  quest.69DE488D5D17BA04.title: "Hold the Diamond Weapon"
+  quest.69DE488D5D17BA04.quest_subtitle: "Keep your enchantments"
+  quest.69DE488D5D17BA04.quest_desc: [
+    "Take the finished weapon from the Smithing Table. A fresh diamond craft is cheaper if the donor is nearly spent."
+  ]
+  task.31887BB254AB7758.title: "Have a Diamond Cutlass"
+  quest.5256FE0CFBB78A94.title: "Faster Lanterns, Hooks and Buntings"
+  quest.5256FE0CFBB78A94.quest_subtitle: "Client render options"
+  quest.5256FE0CFBB78A94.quest_desc: [
+    "Three client options are now on: Amendments fast lanterns and fast hooks, and Supplementaries fast buntings. Wall lanterns, tripwire hooks and buntings draw as plain block models, which removes animated block-entity render cost in large builds."
+    "The cost is that lanterns lose their swing, hooks show held items static and buntings lose their sway. Nothing else changes, and you can switch them back in the mod config screens. Tick the checkmark once you have read this."
+  ]
+  task.61B6A75FF496B1CD.title: "Understood"
+}

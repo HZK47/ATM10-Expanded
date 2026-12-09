@@ -1,5 +1,13 @@
 # Source checkpoints
 
+## Integrated.216
+
+- Holds the Iron Furnaces gem and nether star generator fuels and the Industrial Foregoing Mycelial Nether Star generator recipe, which replantable Mystical Agriculture essence made free.
+- Adds read-only CraftOS Mekanism fission reactor and Induction Matrix monitors with fail-safe redstone alarms.
+- Adds paid Iron-to-Diamond refits for 13 Simply Swords weapons, Wither Ward I and an optional Kanthal Arc Furnace route.
+- Extends the claim rule to the Oritech Treefeller, Pump, Black Hole and escaped particles, cuts Mekanism radiation reach to 16 blocks and keeps bosses out of capture items.
+- Adds five works sectors, two guide chapters, Undergarden, Twilight Forest and Aether Eye routes, client render fast paths and the Powah Nitro Advanced class.
+
 ## Integrated.215
 
 - Applies the FTB claim rule to Oritech Destroyer, Placer and Fertilizer frame cells and to Laser Arm hunter mode.

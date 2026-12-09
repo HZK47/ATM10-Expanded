@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "tag": "c:dusts/chromium"
+    },
+    {
+      "tag": "c:dusts/aluminum"
+    }
+  ],
+  "energy": 409600,
+  "input": {
+    "tag": "c:dusts/stainless_steel"
+  },
+  "results": [
+    {
+      "count": 2,
+      "id": "modern_industrialization:kanthal_hot_ingot"
+    }
+  ],
+  "slag": {
+    "tag": "c:slag"
+  },
+  "time": 400
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ATM10 Expanded Induction Status Monitor",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "computercraft-induction-status-monitor": {
+      "requires": {
+        "computercraft": "1.120.2",
+        "openloader": "21.1.5",
+        "mekanism": "10.7.19"
+      },
+      "depends_on": [
+        "computercraft-provider-selection",
+        "field-manual"
+      ],
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-controls-induction/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_induction_status_monitor/pack.mcmeta",
+          "sha256": "a2d4706698c9442b6405c40b843aa220b51642ff2134ecb2860a8b4c18dcabbe"
+        },
+        {
+          "source": "development/experiments/claude-lead216-controls-induction/atmx_induction_status.lua",
+          "destination": "config/openloader/packs/atmx_induction_status_monitor/data/computercraft/lua/rom/programs/atmx_induction_status.lua",
+          "sha256": "1552a9a52b8d351198173e12b6d2d7b6cc0f7c19836ce942d305e7f0abcebc1f"
+        },
+        {
+          "source": "development/experiments/claude-lead216-controls-induction/kubejs/induction_status_monitor.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/induction_status_monitor.json",
+          "sha256": "b1844b1a6d44b3d949e8f2bed0757b6496b1fb87dec1a19ea233da820123454a"
+        }
+      ]
+    }
+  }
+}

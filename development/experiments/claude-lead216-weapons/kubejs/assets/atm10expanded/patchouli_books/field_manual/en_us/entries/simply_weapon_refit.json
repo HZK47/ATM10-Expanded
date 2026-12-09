@@ -1,0 +1,16 @@
+{
+  "name": "Simply Swords Weapon Refits",
+  "icon": "simplyswords:diamond_longsword",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You can upgrade an iron Simply Swords weapon to diamond without losing its enchantments or wear. This works for the Longsword, Katana, Rapier, Cutlass, Twinblade, Warglaive, Claymore, Glaive, Halberd, Scythe, Greataxe, Greathammer and Chakram. Use a Smithing Table. Put a Steel Mechanical Component from Immersive Engineering on the left, the iron weapon in the middle and a Block of Diamond on the right."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Paid Retention",
+      "text": "The table consumes all three. The upgrade costs more diamonds than crafting a fresh diamond weapon. You pay that extra to keep the enchantments and work already on your weapon. Fresh diamond weapons keep their usual recipes, and Netherite still uses its upgrade template. The Iron Sai has its own one-diamond refit."
+    }
+  ]
+}

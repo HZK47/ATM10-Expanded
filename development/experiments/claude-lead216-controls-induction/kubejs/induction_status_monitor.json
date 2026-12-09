@@ -1,0 +1,22 @@
+{
+  "name": "Watch an Induction Matrix from CraftOS",
+  "icon": "mekanism:induction_port",
+  "category": "atm10expanded:operations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Attach the Port",
+      "text": "Place a Computer next to an Induction Port of a formed Induction Matrix, or use a Wired Modem. Attach exactly one port. Mekanism supplies the peripheral, so no claim or grant is needed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Run the Monitor",
+      "text": "$(thing)atmx_induction_status back 20$() prints stored energy, capacity and the last input and output rate when they change. The back side goes high below 20% charge (1 to 95) and drops at 25%. Use $(thing)none$() to read without an alarm. Values are in Mekanism joules."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Safe Defaults",
+      "text": "The program only reads. If the matrix is unformed, detached or unreadable, the alarm turns on. Hold Ctrl+T to stop it, which drops the alarm. The alarm only warns, so wire it to a lamp or speaker and keep your own backup power."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "works_ore_processing_bay",
+  "title": "Ore Processing Bay",
+  "category": "processing",
+  "progression": "early",
+  "approach": "south",
+  "detail": "Compact roofed Create bay: a milling and washing line on the north wall, a clear gray walkway and a marked doorway.",
+  "setup": "Fit the machine line on the yellow pads along the north wall: Millstone, two Crushing Wheels with one empty cell between them for the wheel controller, and an Encased Fan, then belts or chutes inside the keep volume. Lanterns hang over the gray walkway. Stand Depots or Basins in keep space; the walkway stays clear.",
+  "joins": [],
+  "stations": [
+    {
+      "name": "Millstone",
+      "item": "create:millstone",
+      "position": [
+        2,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "West Crushing Wheel",
+      "item": "create:crushing_wheel",
+      "position": [
+        5,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "East Crushing Wheel",
+      "item": "create:crushing_wheel",
+      "position": [
+        7,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Washing Encased Fan",
+      "item": "create:encased_fan",
+      "position": [
+        9,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete"
+    },
+    {
+      "name": "Output Depot",
+      "item": "create:depot",
+      "position": [
+        10,
+        1,
+        2
+      ],
+      "pad": "minecraft:yellow_concrete",
+      "adjacent": "Washing Encased Fan"
+    }
+  ],
+  "clear_areas": [
+    {
+      "name": "Walkway",
+      "min": [
+        1,
+        1,
+        6
+      ],
+      "max": [
+        11,
+        3,
+        9
+      ],
+      "floor": "minecraft:gray_concrete"
+    },
+    {
+      "name": "Doorway",
+      "min": [
+        5,
+        1,
+        10
+      ],
+      "max": [
+        7,
+        3,
+        11
+      ],
+      "floor": "minecraft:gray_concrete"
+    }
+  ],
+  "keep_volumes": [
+    {
+      "name": "Machine line",
+      "min": [
+        1,
+        1,
+        1
+      ],
+      "max": [
+        11,
+        3,
+        4
+      ]
+    }
+  ],
+  "palette": {
+    "A": "minecraft:polished_andesite",
+    "C": "minecraft:gray_concrete",
+    "G": "minecraft:glass",
+    "P": "minecraft:spruce_planks",
+    "S": "minecraft:stone_bricks",
+    "Y": "minecraft:yellow_concrete",
+    "a": "minecraft:andesite",
+    "c": "minecraft:chain[axis=y,waterlogged=false]",
+    "h": "minecraft:lantern[hanging=true,waterlogged=false]"
+  },
+  "layers": [
+    {
+      "y": 0,
+      "rows": [
+        "AAAAAAAAAAAAA",
+        "AAAAAAAAAAAAA",
+        "AAYAAYAYAYYAA",
+        "AAAAAAAAAAAAA",
+        "AAAAAAAAAAAAA",
+        "AAAAAAAAAAAAA",
+        "ACCCCCCCCCCCA",
+        "ACCCCCCCCCCCA",
+        "ACCCCCCCCCCCA",
+        "ACCCCCCCCCCCA",
+        "AAAAACCCAAAAA",
+        "AAAAACCCAAAAA"
+      ]
+    },
+    {
+      "y": 1,
+      "rows": [
+        "SaaaSaaaSaaaS",
+        "a...........a",
+        "a...........a",
+        "a...........a",
+        "S...........S",
+        "a...........a",
+        "a...........a",
+        "a...........a",
+        "S...........S",
+        "a...........a",
+        "a...........a",
+        "SaaaS...SaaaS"
+      ]
+    },
+    {
+      "y": 2,
+      "rows": [
+        "SaaaSaaaSaaaS",
+        "a...........a",
+        "G...........G",
+        "a...........a",
+        "S...........S",
+        "a...........a",
+        "G...........G",
+        "a...........a",
+        "S...........S",
+        "G...........G",
+        "a...........a",
+        "SaaaS...SaaaS"
+      ]
+    },
+    {
+      "y": 3,
+      "rows": [
+        "SaaaSaaaSaaaS",
+        "a...........a",
+        "G...........G",
+        "a...........a",
+        "S...........S",
+        "a.h...h...h.a",
+        "G...........G",
+        "a...........a",
+        "S...........S",
+        "G...........G",
+        "a...........a",
+        "SaaaS...SaaaS"
+      ]
+    },
+    {
+      "y": 4,
+      "rows": [
+        "SaaaSaaaSaaaS",
+        "a...........a",
+        "a...........a",
+        "a...........a",
+        "S...........S",
+        "a.c...c...c.a",
+        "a...........a",
+        "a...........a",
+        "S...........S",
+        "a...........a",
+        "a...........a",
+        "SaaaSaaaSaaaS"
+      ]
+    },
+    {
+      "y": 5,
+      "rows": [
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP"
+      ]
+    }
+  ]
+}

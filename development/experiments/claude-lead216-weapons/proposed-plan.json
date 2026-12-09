@@ -1,0 +1,83 @@
+{
+  "name": "ATM10 Expanded Simply Swords Iron Weapon Refits",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "components": {
+    "claude-lead216-weapons": {
+      "depends_on": [
+        "simply-swords",
+        "field-manual"
+      ],
+      "requires": {
+        "immersiveengineering": "12.4.2-194",
+        "openloader": "21.1.5",
+        "patchouli": "1.21.1-93-NEOFORGE"
+      },
+      "overlays": [
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_chakram.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_chakram.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_claymore.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_claymore.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_cutlass.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_cutlass.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_glaive.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_glaive.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_greataxe.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_greataxe.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_greathammer.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_greathammer.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_halberd.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_halberd.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_katana.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_katana.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_longsword.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_longsword.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_rapier.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_rapier.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_scythe.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_scythe.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_twinblade.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_twinblade.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_warglaive.json",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/data/atmx_simply_refit/recipe/refit_iron_warglaive.json"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/config/openloader/packs/atmx_simply_weapon_refit/pack.mcmeta",
+          "destination": "config/openloader/packs/atmx_simply_weapon_refit/pack.mcmeta"
+        },
+        {
+          "source": "development/experiments/claude-lead216-weapons/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/simply_weapon_refit.json",
+          "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/simply_weapon_refit.json"
+        }
+      ]
+    }
+  }
+}
