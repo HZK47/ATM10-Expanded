@@ -1,0 +1,52 @@
+{
+	filename: "atmx_leviathan_abyssal_trial"
+	id: "7220060EE11A491A"
+	group: "7151F58F79E0DD2D"
+	icon: { id: "minecraft:heart_of_the_sea" }
+	order_index: 44
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "5881CA4F8EC83D6F", linked_quest: "05850541675B2493", x: 0.0d, y: 0.0d }
+		{ id: "24A28FEF33EB05DB", linked_quest: "45FBEABEBA7CC09E", x: 3.0d, y: 0.0d }
+		{ id: "330AE6FA54DC9F83", linked_quest: "1C5EA7D62BAF2108", x: 6.0d, y: 0.0d }
+		{ id: "0A8C62CA2FD8C23A", linked_quest: "746DE905D45A396C", x: 9.0d, y: 0.0d }
+	]
+	quests: [
+		{
+			id: "4BCA4711B55DADDB"
+			icon: { id: "allthetweaks:atm_star" }
+			optional: true
+			dependencies: ["05850541675B2493", "746DE905D45A396C"]
+			tasks: [{ id: "DF262C7D0E342DF9", type: "advancement", advancement: "cataclysm:kill_leviathan", criterion: "ignis" }]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "3D6B76B315518E9C"
+			icon: { id: "cataclysm:abyssal_sacrifice" }
+			optional: true
+			dependencies: ["4BCA4711B55DADDB"]
+			tasks: [{ id: "32EB8239EEC52306", type: "item", item: { id: "cataclysm:abyssal_sacrifice" }, count: 1L, consume_items: false, only_from_crafting: false }]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "47A593436F872877"
+			icon: { id: "minecraft:shield" }
+			optional: true
+			dependencies: ["3D6B76B315518E9C"]
+			tasks: [{ id: "3EC9DCA26EA4BEC4", type: "checkmark" }]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "00D7AEB22E63C90F"
+			icon: { id: "minecraft:heart_of_the_sea" }
+			optional: true
+			dependencies: ["47A593436F872877"]
+			tasks: [{ id: "C7919DC6D15A6AE7", type: "advancement", advancement: "atmxleviathantrial:abyssal_victory", criterion: "witnessed" }]
+			x: 9.0d
+			y: 3.0d
+		}
+	]
+}

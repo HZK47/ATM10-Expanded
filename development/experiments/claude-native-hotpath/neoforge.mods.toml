@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atmxfsmoveexit"
+version="0.1.1"
+displayName="ATM10 Expanded Functional Storage Move Early Exit"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[mixins]]
+config="atmxfsmoveexit.mixins.json"
+
+[[dependencies.atmxfsmoveexit]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxfsmoveexit]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.266]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.atmxfsmoveexit]]
+modId="functionalstorage"
+type="required"
+versionRange="[1.21.1-1.5.8]"
+ordering="AFTER"
+side="SERVER"

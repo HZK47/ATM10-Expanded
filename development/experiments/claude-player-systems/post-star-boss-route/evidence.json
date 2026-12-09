@@ -1,0 +1,212 @@
+{
+  "component": "claude-player-systems/post-star-boss-route",
+  "candidate": "testing/packaged-candidates/0.1.0-dev.integrated.200",
+  "candidate_sha256": {
+    "ATM10-Expanded-Server.zip": "e58adf8b7670d67cd5a06a0ec921e4196b793dd251933f1f46915c15b9023f81",
+    "ATM10-Expanded-Client.zip": "0f3e44dc706404c2de6dad035e3babbed9002d0fedc8c968b9594c83152edd21"
+  },
+  "cataclysm_jar_sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
+  "file_sha256": {
+    "config/ftbquests/quests/chapters/atmx_leviathan_abyssal_trial.snbt": "257211f83ab629feffdd22a01fe17fb531ae906693d29b4fa3d2190da7a966d5",
+    "config/ftbquests/quests/lang/en_us/chapters/atmx_leviathan_abyssal_trial.snbt": "5047be52f21e4d1cea7f104723d1443875f2cb10233d41a21ad36d0b9f7c8eb9",
+    "config/ftbquests/quests/chapters/atmx_after_atm_star.snbt": "25bef3dcf57bef813ca84612205fcfe144e2a05a60b8f336b86e32429d99eb4d",
+    "config/ftbquests/quests/lang/en_us/chapters/atmx_after_atm_star.snbt": "884ab0a6a5dee5bf24c71246ab2ec2eabb2b30107ca6717d685c190fd2b7af46",
+    "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_overview.json": "b30ed306a6c0518f958ffb92a3f14626f5d95d7c1b6765ad5ed335e8005506c2",
+    "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/categories/boss_routes.json": "4ebdd0530c60af60ae79e3b621a746c5356de4071a99251b62ecdb6cae0daddd",
+    "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_post_star.json": "8f7bc52136bd6fe05403a7d85ed257ce3ce61890ebc5658f702ec3046dc79df4"
+  },
+  "evidence_kind": "offline static checks; no Minecraft launch",
+  "results": [
+    {
+      "check": "successor target present in both archives: config/ftbquests/quests/chapters/atmx_leviathan_abyssal_trial.snbt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "successor target present in both archives: config/ftbquests/quests/lang/en_us/chapters/atmx_leviathan_abyssal_trial.snbt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "successor target present in both archives: config/ftbquests/quests/chapters/atmx_after_atm_star.snbt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "successor target present in both archives: config/ftbquests/quests/lang/en_us/chapters/atmx_after_atm_star.snbt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "successor target present in both archives: kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_overview.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "successor target present in both archives: kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/categories/boss_routes.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "new file does not overwrite anything: kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_post_star.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "new FTB IDs are unique across base book and Integrated.200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "every other FTB ID already exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "only the two checkmark task IDs are retired",
+      "ok": true,
+      "detail": "1734492378D17CE0, 6882B50D86B17818"
+    },
+    {
+      "check": "all dependencies and quest links resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task DF262C7D0E342DF9 has an English title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task 32EB8239EEC52306 has an English title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task 3EC9DCA26EA4BEC4 has an English title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task C7919DC6D15A6AE7 has an English title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "quest 4BCA4711B55DADDB has title and description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "quest 3D6B76B315518E9C has title and description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "quest 47A593436F872877 has title and description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "quest 00D7AEB22E63C90F has title and description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Cataclysm JAR matches pinned 3.33 hash",
+      "ok": true,
+      "detail": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
+    },
+    {
+      "check": "cataclysm:kill_leviathan has criterion 'ignis' for the_leviathan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "both native Abyssal Sacrifice recipes exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "guide lists exactly the native recipe ingredients",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Abyssal Trial companion ships",
+      "ok": true,
+      "detail": "overlay/mods/atmx-leviathan-abyssal-trial-0.1.1.jar"
+    },
+    {
+      "check": "trial companion defines abyssal_victory with criterion 'witnessed'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "trial companion registers atmxleviathanchallenge arm/status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Sunken City mastery companion ships and registers atmxleviathan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "paid Ignis rematch ships and registers enroll/status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "category atm10expanded:boss_routes exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "category successor changes only its description",
+      "ok": true,
+      "detail": "description"
+    },
+    {
+      "check": "boss_route_overview.json is in boss_routes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "boss_route_overview.json links resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "boss_route_overview.json uses only macros already in the book",
+      "ok": true,
+      "detail": "l"
+    },
+    {
+      "check": "boss_route_overview.json pages fit the existing maximum",
+      "ok": true,
+      "detail": "292 <= 476"
+    },
+    {
+      "check": "boss_route_post_star.json is in boss_routes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "boss_route_post_star.json links resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "boss_route_post_star.json uses only macros already in the book",
+      "ok": true,
+      "detail": "bold, l"
+    },
+    {
+      "check": "boss_route_post_star.json pages fit the existing maximum",
+      "ok": true,
+      "detail": "366 <= 476"
+    }
+  ],
+  "passed": true
+}

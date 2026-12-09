@@ -1,5 +1,10 @@
 # Source checkpoints
 
+## Integrated.202
+
+- Links the post-Star Leviathan Abyssal Trial to the ATM Star follow-up quest chapter and Boss Routes Field Manual.
+- Adds a dedicated Functional Storage optimization for failed transfers into a full target.
+
 ## Integrated.201
 
 - Adds a renewable Rogdorium apiary after native Undergarden acquisition and a guide to Create rotation powering Refined Storage.

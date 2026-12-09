@@ -1,0 +1,102 @@
+{
+  "parent_plan": "integrated-development-candidate-200",
+  "component_replacements": {
+    "abyssal-trial-quests": {
+      "previous_sha256": "f7147a60cf13cffa8f7ccf8d906a07dfe54decf829e58561a685510c3b083c1c",
+      "definition": {
+        "requires": {
+          "ftbquests": "2101.1.38",
+          "ftbquestslangsplitter": "1.0.7"
+        },
+        "depends_on": [
+          "leviathan-abyssal-trial"
+        ],
+        "overlays": [
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/config/ftbquests/quests/chapters/atmx_leviathan_abyssal_trial.snbt",
+            "destination": "config/ftbquests/quests/chapters/atmx_leviathan_abyssal_trial.snbt"
+          },
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/config/ftbquests/quests/lang/en_us/chapters/atmx_leviathan_abyssal_trial.snbt",
+            "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_leviathan_abyssal_trial.snbt"
+          }
+        ]
+      }
+    },
+    "endgame-route": {
+      "previous_sha256": "ffff6c1bdcdc95475f43328b4195046fb86bb8c06ba145b2c561754f94d63d53",
+      "definition": {
+        "depends_on": [
+          "starter-route",
+          "star-fabrication"
+        ],
+        "requires": {
+          "ftbquests": "2101.1.38",
+          "ftbquestslangsplitter": "1.0.7"
+        },
+        "overlays": [
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/config/ftbquests/quests/chapters/atmx_after_atm_star.snbt",
+            "destination": "config/ftbquests/quests/chapters/atmx_after_atm_star.snbt"
+          },
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/config/ftbquests/quests/lang/en_us/chapters/atmx_after_atm_star.snbt",
+            "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_after_atm_star.snbt"
+          },
+          {
+            "source": "development/experiments/quest-navigation/endgame-route/config/ftbquests/quests/chapters/atmx_first_atm_star.snbt",
+            "destination": "config/ftbquests/quests/chapters/atmx_first_atm_star.snbt"
+          },
+          {
+            "source": "development/experiments/quest-navigation/endgame-route/config/ftbquests/quests/lang/en_us/chapters/atmx_first_atm_star.snbt",
+            "destination": "config/ftbquests/quests/lang/en_us/chapters/atmx_first_atm_star.snbt"
+          }
+        ]
+      }
+    },
+    "field-manual-boss-routes": {
+      "previous_sha256": "d6101b8b607395b9ec90585393665a828b8b7c2c0dce6e8c15dc2b3b2f370cbb",
+      "definition": {
+        "depends_on": [
+          "field-manual"
+        ],
+        "requires": {
+          "patchouli": "1.21.1-93-NEOFORGE",
+          "kubejs": "2101.7.2-build.381",
+          "twilightforest": "4.8.3345",
+          "cataclysm": "3.33"
+        },
+        "overlays": [
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/categories/boss_routes.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/categories/boss_routes.json"
+          },
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_overview.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_overview.json"
+          },
+          {
+            "source": "development/experiments/claude-player-systems/post-star-boss-route/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_post_star.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_post_star.json"
+          },
+          {
+            "source": "development/experiments/boss-tier-routing/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_end.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_end.json"
+          },
+          {
+            "source": "development/experiments/boss-tier-routing/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_ignis.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_ignis.json"
+          },
+          {
+            "source": "development/experiments/boss-tier-routing/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_twilight.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_twilight.json"
+          },
+          {
+            "source": "development/experiments/boss-tier-routing/kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_wither.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/boss_route_wither.json"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Choose a Boss Route",
+  "icon": "minecraft:shield",
+  "category": "atm10expanded:boss_routes",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Choose by readiness",
+      "text": "These routes are optional. Enter the $(l:atm10expanded:boss_route_twilight)Twilight Forest$(/l) for structure fights, or gather Nether Fortress supplies for $(l:atm10expanded:boss_route_wither)the Wither$(/l). Each branch has its own native progress. Neither branch is required for the other."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Plan the later fights",
+      "text": "$(l:atm10expanded:boss_route_ignis)Ignis$(/l) is a late Nether challenge you can pursue before the End. $(l:atm10expanded:boss_route_end)The dragon and Ruined Citadel$(/l) need legitimate End access. The ATM Star is not a prerequisite for any of these routes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Check your own progress",
+      "text": "Use the relevant native advancement tab for your character's progress. Team quests and shared drops can help the party equip itself. Their completion alone does not establish personal boss kill credit. Keep a retreat route before committing a summon."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "After the ATM Star",
+      "text": "Once your world has its first ATM Star, $(l:atm10expanded:boss_route_post_star)the Abyssal Trial$(/l) offers a harder Leviathan with an earlier phase and a Heart of the Sea rebate. It also lists the repeatable rematches for bosses you have already beaten."
+    }
+  ]
+}

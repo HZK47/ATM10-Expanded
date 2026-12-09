@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.atmx.fsmoveexit.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["MoveItemsEarlyExitMixin"],
+  "injectors": {"defaultRequire": 1}
+}

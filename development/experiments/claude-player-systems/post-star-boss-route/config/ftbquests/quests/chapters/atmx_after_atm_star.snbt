@@ -1,0 +1,17 @@
+{
+	filename: "atmx_after_atm_star"
+	group: "7151F58F79E0DD2D"
+	id: "2B1289A63C15C6D4"
+	icon: { id: "allthetweaks:atm_star_block" }
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "6A39A13FD8E830E8", linked_quest: "6C16670D16113DE9", x: 0.0d, y: 0.0d }
+		{ id: "3BC433398BA10F0B", linked_quest: "405D2571E61694FD", x: 2.0d, y: 0.0d }
+		{ id: "5C1DB691C708F67E", linked_quest: "73201E591C2A40CC", x: 4.0d, y: 0.0d }
+		{ id: "0DA6764A91FC99AC", linked_quest: "5436157FDFC9633E", x: 6.0d, y: 0.0d }
+		{ id: "68EDE78F8BF52E0B", linked_quest: "51DE3157DE3E57B8", x: 0.0d, y: 2.0d }
+		{ id: "AD1EB884B976F47D", linked_quest: "4BCA4711B55DADDB", x: 0.0d, y: 4.0d }
+	]
+	quests: []
+}
