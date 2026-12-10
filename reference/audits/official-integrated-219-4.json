@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0-dev.integrated.219.4",
+  "archive_directory": "testing/packaged-candidates/0.1.0-dev.integrated.219.4",
+  "archive_sha256": {
+    "ATM10-Expanded-Client.zip": "1391185f40b945353836cee10157e615025f08dbc8228e97c9c26d119a961f4a",
+    "ATM10-Expanded-Server.zip": "687f38a2bc3a2dfbef9a88e375f50dc1a3aaab7e61745d8138759f1006398b11"
+  },
+  "shared_lock_sha256": "875f27086c27bfcc20e27dfccb7f6385537d3a875cedebfa3e483ff13fd3ce33",
+  "dedicated_smoke": {
+    "version": "0.1.0-dev.integrated.219.4",
+    "boots": 2,
+    "shared_lock": "875f27086c27bfcc20e27dfccb7f6385537d3a875cedebfa3e483ff13fd3ce33",
+    "tcp": "PASSED",
+    "world_save": "PASSED",
+    "graceful_shutdown": "PASSED"
+  },
+  "curseforge_import": "NOT TESTED",
+  "quest_audit": {
+    "status": "PASSED",
+    "unique_quests": 5039,
+    "client_server_match": true
+  },
+  "operational_checks": {
+    "whitelist_live_update": "PASSED IN HOST FIXTURE",
+    "three_hour_retention": "PASSED IN HOST FIXTURE",
+    "debug_incident_capture": "PASSED IN HOST FIXTURE",
+    "terra_responses": "PASSED WITH SYNTHETIC INPUT"
+  }
+}

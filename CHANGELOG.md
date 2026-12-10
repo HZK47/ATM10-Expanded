@@ -1,5 +1,11 @@
 # Source checkpoints
 
+## Integrated.219.4
+
+- Combines Base, Stellar, Mobility, and Skyfall in one pair.
+- Corrects the Ponder dependency, colony settlement split package, Skyfall selector, MixinExtras declarations, and paid-lamp scheduler hook.
+- Adds Windows server operations, live whitelist updates, and optional local log review. The dedicated server passed two boots and a save and restart.
+
 ## Integrated.218
 
 - Adds the Field Manual page for the paid HNN Spider route.

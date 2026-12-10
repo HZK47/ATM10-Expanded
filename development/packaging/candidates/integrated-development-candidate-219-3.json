@@ -1,0 +1,118 @@
+{
+  "name": "ATM10 Expanded Integrated.219.3",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-219-2"
+  ],
+  "component_replacements": {
+    "laserio-energy-ingress": {
+      "previous_sha256": "ab42f62266fa2ae456d9b1cebad745646f99a313451163269fef97b08d24e65a",
+      "definition": {
+        "depends_on": [
+          "powah-cable-face-budgets"
+        ],
+        "requires": {
+          "laserio": "1.9.11"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxlaserfe",
+            "version": "0.1.5",
+            "path": "testing/integrated-219-3-adapters/atmx-laserio-energy-ingress-0.1.5.jar",
+            "sha256": "4c375175607a1ca9bc0ef8fa23e0f1ddeb83aa2551387cb0e8d8b6ea6b68b6f1",
+            "side": "both",
+            "source": "development/experiments/laserio-stocker-fill-validated-cap"
+          }
+        ]
+      }
+    },
+    "skyfall-claim-safe-adapter": {
+      "previous_sha256": "d5a54631bafbe931f60e1b7a39088a789a24de66d518a0e1b5ecf7fbcf049604",
+      "definition": {
+        "depends_on": [
+          "mace-skyfall",
+          "field-manual"
+        ],
+        "requires": {
+          "ftbchunks": "2101.1.24",
+          "ftblibrary": "2101.1.39",
+          "ftbteams": "2101.1.12",
+          "kubejs": "2101.7.2-build.381"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxskyfallclaims",
+            "version": "0.1.2",
+            "path": "testing/integrated-219-3-adapters/atmx-skyfall-claims-0.1.2.jar",
+            "sha256": "e679b68bfbd59668a5d1adb4a2dc56cfcb558afcc490120854a224bfc924e3f7",
+            "side": "server",
+            "source": "development/experiments/skyfall-native-downburst"
+          }
+        ],
+        "overlays": [
+          {
+            "source": "development/experiments/skyfall-native-downburst/skyfall_claims.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/skyfall_claims.json"
+          }
+        ]
+      }
+    },
+    "finite-source-reservoir": {
+      "previous_sha256": "95c25ee5b87be4a73a97725ba409aa6dc69dbec7c8100ca625d4ae8e4360e830",
+      "definition": {
+        "requires": {
+          "ars_nouveau": "5.13.5",
+          "ars_creo": "5.4.0",
+          "create": "6.0.10",
+          "openloader": "21.1.5",
+          "ars_additions": "1.21.1-21.3.0"
+        },
+        "depends_on": [
+          "finite-survival-power"
+        ],
+        "compiled": [
+          {
+            "mod_id": "atmxsourcereservoir",
+            "version": "0.1.0",
+            "path": "testing/finite-source-reservoir-build/atmx-finite-source-reservoir-0.1.0.jar",
+            "sha256": "498a166d02c356e3b49f1dcfd2e23f6c8359161e6c5a770935f574c73ffc1a1a",
+            "side": "both",
+            "source": "development/experiments/finite-source-reservoir"
+          },
+          {
+            "mod_id": "atmxcreofinitesource",
+            "version": "0.1.0",
+            "path": "testing/ars-creo-finite-moving-source-build/atmx-ars-creo-finite-moving-source-0.1.0.jar",
+            "sha256": "96fa2a76b7ea68d1c0382e45ae6af0441660a8fb658d35447c0540f0d183b767",
+            "side": "both",
+            "source": "development/experiments/ars-creo-finite-moving-source"
+          },
+          {
+            "mod_id": "atmxpaidsource",
+            "version": "0.1.0",
+            "path": "testing/integrated-219-3-adapters/atmx-paid-source-withdrawal-0.1.0.jar",
+            "sha256": "a0d1b2b53edade29900f8349ea9b15dd294053b21df1b05c7838b38d38eea049",
+            "side": "both",
+            "source": "development/experiments/paid-source-withdrawal"
+          }
+        ],
+        "overlays": [
+          {
+            "source": "testing/finite-source-reservoir-build/overlay/config/openloader/packs/atmx_finite_source_reservoir/pack.mcmeta",
+            "destination": "config/openloader/packs/atmx_finite_source_reservoir/pack.mcmeta",
+            "sha256": "f956bab64da9e01a44c47453328a4ff405fe4fa208deb185f260eddb49bd05e5"
+          },
+          {
+            "source": "testing/finite-source-reservoir-build/overlay/config/openloader/packs/atmx_finite_source_reservoir/data/ars_nouveau/loot_table/blocks/creative_source_jar.json",
+            "destination": "config/openloader/packs/atmx_finite_source_reservoir/data/ars_nouveau/loot_table/blocks/creative_source_jar.json",
+            "sha256": "81aa468e933cb61c412d55fc8d5c2edfbcd6cf36d17afd48ad6ed062102944b1"
+          }
+        ]
+      }
+    }
+  }
+}

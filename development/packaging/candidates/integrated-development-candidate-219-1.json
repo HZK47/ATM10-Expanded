@@ -1,0 +1,34 @@
+{
+  "name": "ATM10 Expanded Integrated.219.1",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-219"
+  ],
+  "component_replacements": {
+    "personal-schematic-review": {
+      "previous_sha256": "a984fcd027cdee604cfb797c20ab3d6ed2a521c7ad260e64b65813fd2b267add",
+      "definition": {
+        "requires": {
+          "create": "6.0.10",
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxpersonalschematicreview",
+            "version": "0.1.2",
+            "path": "testing/construction-personal-upload-build/atmx-personal-schematic-review-0.1.2.jar",
+            "side": "server",
+            "sha256": "7b7725c3ed87ed90cf1cd10001a76c4f68215648d3a3272ee76e65ee0c1cd643",
+            "source": "development/experiments/construction-personal-upload"
+          }
+        ]
+      }
+    }
+  }
+}

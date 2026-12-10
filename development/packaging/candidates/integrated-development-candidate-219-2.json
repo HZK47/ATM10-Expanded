@@ -1,0 +1,36 @@
+{
+  "name": "ATM10 Expanded Integrated.219.2",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-219-1"
+  ],
+  "component_replacements": {
+    "colony-paid-delivery-authority": {
+      "previous_sha256": "af816e0ab5d954936c5aaa76ec198b4b2128b6b6435730b81005d7682704a437",
+      "definition": {
+        "depends_on": [
+          "colony-request-core"
+        ],
+        "requires": {
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxcolonysettlement",
+            "version": "0.1.17",
+            "path": "testing/colony-oak-ack-exact-saved-request-build/module-isolation/atmx-colony-paid-delivery-0.1.17.jar",
+            "sha256": "64b22df221a23980b715ed376ebb0a487085643df7fe9da3dbab808e0efb85de",
+            "side": "server",
+            "source": "development/experiments/colony-oak-ack-exact-saved-request"
+          }
+        ]
+      }
+    }
+  }
+}

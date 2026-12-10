@@ -1,0 +1,157 @@
+{
+  "name": "ATM10 Expanded Integrated.219",
+  "parent": {
+    "version": "0.1.0-preview.20",
+    "client_sha256": "b3fd5f4071614ed107e4f1f777456e9200ade2198d5b8244b221ecce3b1e588d",
+    "server_sha256": "d3e663f519348190521fa8a46e3aa0717f7d35f6a8542053a8ed2d784a1b887f"
+  },
+  "plans": [
+    "integrated-development-candidate-218-stellar-1",
+    "high-seas",
+    "selective-vehicles",
+    "aeronautics-nested-custody",
+    "aeronautics-return-custody",
+    "aeronautics-automatic-split-custody",
+    "aeronautics-docking-custody",
+    "aeronautics-docking-energy-custody",
+    "aeronautics-docking-fluid-custody",
+    "aeronautics-berth-authority",
+    "aeronautics-detached-constraint",
+    "high-seas-hull-lifetime",
+    "aeronautics-resident-throttle",
+    "aeronautics-resident-steering",
+    "aeronautics-portable-engine",
+    "train-schedule-publication",
+    "rail-portable-item-custody",
+    "rail-fluid-dock-custody",
+    "mace-skyfall",
+    "claim-safe-skyfall-updraft"
+  ],
+  "component_replacements": {
+    "aeronautics-return-custody": {
+      "previous_sha256": "294ac4fdbe9123af81877ba67b5e0ecb22b518d2e813f0b2f277ae1c91cf5091",
+      "definition": {
+        "depends_on": [
+          "aeronautics-nested-custody"
+        ],
+        "requires": {
+          "create": "6.0.10",
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxaeroreturn",
+            "version": "0.1.3",
+            "path": "testing/aeronautics-ordinary-terrain-build/atmx-aeronautics-return-custody-0.1.3.jar",
+            "sha256": "1b9269b8876208171b70ccb900440c376cafa017d731e98a4e251c84b5f49d74",
+            "side": "server",
+            "source": "development/experiments/aeronautics-ordinary-terrain"
+          }
+        ]
+      }
+    },
+    "aeronautics-berth-authority": {
+      "previous_sha256": "54fbe8eb31b98803b6b8be6c4b9dbb0130726745cb3e2b2b49a566e9ca9a2afc",
+      "definition": {
+        "depends_on": [
+          "aeronautics-docking-fluid-custody"
+        ],
+        "requires": {
+          "create": "6.0.10",
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxaeroberth",
+            "version": "0.1.1",
+            "path": "testing/aeronautics-ordinary-terrain-build/atmx-aeronautics-berth-authority-0.1.1.jar",
+            "sha256": "07496f9a1643987eb71cf43994fd6cdc210985f9b8eecd8c83b8fc191da6a8c9",
+            "side": "server",
+            "source": "development/experiments/aeronautics-ordinary-terrain"
+          }
+        ]
+      }
+    },
+    "aeronautics-resident-throttle": {
+      "previous_sha256": "d116383f8a14f9736e84624ebd7a95f5f7540111524c44b8a332bf5a4edecbd1",
+      "definition": {
+        "depends_on": [
+          "aeronautics-return-custody"
+        ],
+        "requires": {
+          "ftbchunks": "2101.1.24"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxaerothrottle",
+            "version": "0.1.2",
+            "path": "testing/aeronautics-ordinary-terrain-build/atmx-aeronautics-resident-throttle-0.1.2.jar",
+            "sha256": "098a62e24ac0089bf4b783bb5928e5523a5cd181efbc024fbaa768f98247b1d1",
+            "side": "server",
+            "source": "development/experiments/aeronautics-ordinary-terrain"
+          }
+        ]
+      }
+    },
+    "rail-portable-item-custody": {
+      "previous_sha256": "a8fa3421a2261bd42a39321545f5fdfdebe9d597379a37c1a34bd897da2aa2a4",
+      "definition": {
+        "depends_on": [
+          "rail-stone-freight",
+          "steam-n-rails"
+        ],
+        "requires": {
+          "create": "6.0.10",
+          "ftbchunks": "2101.1.24",
+          "ftbteams": "2101.1.12",
+          "ftblibrary": "2101.1.39"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxrailitemcustody",
+            "version": "0.1.1",
+            "path": "testing/rail-claimed-item-booking-build/atmx-rail-portable-item-custody-0.1.1.jar",
+            "sha256": "bf3b934e184909ef9173f6c27f31c5fa6de31e1a91244fa36f95dfe5eaab5cde",
+            "side": "server",
+            "source": "development/experiments/rail-claimed-item-booking"
+          }
+        ]
+      }
+    },
+    "skyfall-claim-safe-adapter": {
+      "previous_sha256": "d866903ef0a1643fe8144a857d9f32af3f7c5cfe155adc90a1360bd043771055",
+      "definition": {
+        "depends_on": [
+          "mace-skyfall",
+          "field-manual"
+        ],
+        "requires": {
+          "ftbchunks": "2101.1.24",
+          "ftblibrary": "2101.1.39",
+          "ftbteams": "2101.1.12",
+          "kubejs": "2101.7.2-build.381"
+        },
+        "compiled": [
+          {
+            "mod_id": "atmxskyfallclaims",
+            "version": "0.1.2",
+            "path": "testing/skyfall-native-downburst-012-build/atmx-skyfall-claims-0.1.2.jar",
+            "sha256": "5861dd15b8b96215c3365e1b155a87391aa16ca2d71c87ed738ca1601ef6dd27",
+            "side": "server",
+            "source": "development/experiments/skyfall-native-downburst"
+          }
+        ],
+        "overlays": [
+          {
+            "source": "development/experiments/skyfall-native-downburst/skyfall_claims.json",
+            "destination": "kubejs/assets/atm10expanded/patchouli_books/field_manual/en_us/entries/skyfall_claims.json"
+          }
+        ]
+      }
+    }
+  }
+}

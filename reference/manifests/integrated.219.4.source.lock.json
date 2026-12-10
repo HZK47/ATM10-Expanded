@@ -1,0 +1,31 @@
+{
+  "checkpoint": "0.1.0-dev.integrated.219.4",
+  "local_verified_source_commit": "46b084433186f4a97e20a944df4b20293892940c",
+  "publication": "Reviewed source projection onto the existing public branch.",
+  "archive_sha256": {
+    "ATM10-Expanded-Client.zip": "1391185f40b945353836cee10157e615025f08dbc8228e97c9c26d119a961f4a",
+    "ATM10-Expanded-Server.zip": "687f38a2bc3a2dfbef9a88e375f50dc1a3aaab7e61745d8138759f1006398b11"
+  },
+  "shared_archive_lock_sha256": "875f27086c27bfcc20e27dfccb7f6385537d3a875cedebfa3e483ff13fd3ce33",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266",
+  "server_validation": "Two dedicated boots, save, shutdown, restart and independent Windows status passed.",
+  "client_validation": "Package and shared-quest checks passed. Live client join was not verified.",
+  "public_source_sha256": {
+    "development/experiments/chunk-activity/redstone-mode/paid-native-lamp/native-backlog-priority/repair_219_dispatch.py": "5e2197a23854f81c3682a1c8fc7eda3c35f3c654241ab38f068dbbf376c3d5b2",
+    "development/experiments/colony-oak-ack-exact-saved-request/relocate_module.py": "b7c57b58041c828939074389ce618c4f8020ccaaef29f50b5ede96805304eff7",
+    "development/experiments/construction-personal-upload/build.py": "f29873c3ccebe1911aec258d00fecfb7785f0f63d2dd354f6767eab8b46d9cfe",
+    "development/experiments/construction-personal-upload/neoforge.mods.toml": "3d327123b42cd6c32e0801024a5508a7be2f83c2b3805df352b0f89d46e86c63",
+    "development/experiments/skyfall-native-downburst/repair_219_mixins.py": "c3749b47a049bee1b91001556e4992ff7f203c68d59bccefdc190d1c6f8987ad",
+    "development/packaging/candidates/integrated-development-candidate-219-1.json": "0e5e6048d26aa9ec9167c1a0b6308191f77aa1f555eb54f4d725d37e15270308",
+    "development/packaging/candidates/integrated-development-candidate-219-2.json": "cecd39ef5d813296492977bd374de692f4f7419e19e5199c630aea1037d05f36",
+    "development/packaging/candidates/integrated-development-candidate-219-3.json": "ab7acb12e605d271adcf193d6ffbd781da081464240784d5251bb5abe2f4cef3",
+    "development/packaging/candidates/integrated-development-candidate-219-4.json": "7ce3047b3a858171baf4d91391aebc237b3b2a84ec9dd3cfebb5262f934bd267",
+    "development/packaging/candidates/integrated-development-candidate-219.json": "0da3769e33f01c5ad19ef06018a2ba80d15767b16bbbe70cecac5a0d75cfee7f",
+    "reference/OFFICIAL_SERVER.md": "8ad411958cdd3134e6995e916d79fe56fca5acf22684e183e570ae5f1fa950f7",
+    "reference/audits/official-integrated-219-4.json": "37dd22f82ffe3ea06926e8bda17406c09629398a9c2762275a7920f744d111b4",
+    "server/ops/README.md": "cc1a60e99fb0fcc709b363d503099c07c8388329940da60e41dbaa761bd78494",
+    "server/ops/Start-Server.ps1": "6c7e0ee1d42fe928ee167a3f18afd19897cbcf6ec52d018a2ff29922821df3c1",
+    "server/ops/server_host.py": "ff64353a2032a42bf0d90db4bace4f1458471d1ede54722b44567e3d62938552"
+  }
+}
